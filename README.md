@@ -1,6 +1,6 @@
 # AirM3Gpu
 
-Experimental clean-room bring-up and reverse-engineering work for Apple M3 / T8122 J615 G15G C0 on Linux.
+Experimental bring-up and reverse-engineering work for Apple M3 / T8122 J615 G15G C0 on Linux.
 
 This repository is the canonical public research checkpoint. Compilable Linux implementation history lives in `geocausa/linux`; raw proprietary and machine-local evidence remains private.
 
