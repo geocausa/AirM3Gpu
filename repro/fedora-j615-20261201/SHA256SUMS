@@ -1,6 +1,9 @@
 4220212761588f114fb0447be8113efe819ebe7db9f0264936a617d0b87e9cd2  ./build-boot-payload.py
 c258d05e81e3d98c244362d00549f92d9f3dec85fdfa49e79924592b92b97dd8  ./desktop-reference/kwin-dispatch
 06b9b6124f931d42055a6e84826309c249379fc8cab161c2e626856ee14460c8  ./desktop-reference/kwin-override.conf
+622bdd08f214969246e79eb94ef1d1d6e47d91fd8120ec4a91462097a33eafc4  ./desktop-reference/pattern-display900.py
+05498f7b021c0b7ef4af2f5fd609991a7e8a1fbf75d6c163d1b026a8cc5dd8de  ./desktop-reference/pattern-endurance900.py
+9620a438ebfff2de13ae57e2cc740d68d66d14d2ebb0797dcad5d2e0f9fba0ed  ./desktop-reference/pattern-endurance.py
 e44daaa5398d052a1387e1cfe6837cca7117f8ee8b2673824bc2590026f97567  ./desktop-reference/pattern-fullscreen.py
 a1975a016ac3126c49bac301812048b467a863a63b81213dce70564a3434a3e4  ./desktop-reference/pattern-long.py
 2b668231e34b1a6864282487278047c965a72c8af0d817cba13bbcdfe41b4824  ./desktop-reference/pattern.py
@@ -32,8 +35,15 @@ f456c5cbdffd935db624ab10774fdfb790f38621a42610d40fcbbaba8b2b0734  ./m1n1/added/t
 6ad69cc3ca44f24a56900176d5eb1c5b99aef36909a3389d3784aa4bd686f8e4  ./m1n1/tracked.patch.gz
 fdf47db4e9a3b410952a2d413b75167c649f40f5d9c92c9648b43f5d72e3c088  ./mesa/clang-narrowing.patch.gz
 09c8bf96e6ce517e0809d6ec9da4966c824c9d489afbea2c0d8081b91c3a0c1d  ./README.md
+198c09ab7e542df32dd27a9f2a8b74f0c79d74500b967971be5c7357eb8e2632  ./recovery-reference/check-display900.py
 97e64ed01382e2a2329ef114addf74973902bcfb00c094905da1351d2368d29d  ./recovery-reference/controller.py
 ea5581051d0ebb22b2cdce4588bd8677f6078140757d83834beb296fbc5ac59a  ./recovery-reference/kde8-collect.sh
+58a7aeba90c80cfa1802920c5cafdc0c4e35492479c50bb70ded76e4c109587f  ./recovery-reference/kde8-display900-collect.sh
+e48592dad025602a0492ac483c3ce86368116515bca96045c9e917171e329b0d  ./recovery-reference/kde8-display900-load.sh
+7bd716466942bbe7289ad119fa9df13df36ca7be8d9c0f38b63532e10ba61201  ./recovery-reference/kde8-endurance900-collect.sh
+44619a845efe0ae7ea8bba285a1ad6680fe3aa3ac98cf69ff76bda76b323d24a  ./recovery-reference/kde8-endurance900-load.sh
+88cd71149327839c583d4822e75c2bb0ca09d4bd8172a320b122dfdacb7d72fa  ./recovery-reference/kde8-endurance-collect.sh
+1315e2faac9ac87600c234d3f66dce4c8f911897cd1f973edacf31e3a11b5c57  ./recovery-reference/kde8-endurance-load.sh
 4082f42a66f8f4fff08a7d614f3673b4235e4badf13edb21a7952339aef6413c  ./recovery-reference/kde8-load.sh
 8405b5f6acf3f3b70c62bb61cca06a25f6e1fa15f932ceb20a373a245476cd9d  ./recovery-reference/m3-fedora-firstboot-restore.service
 db90b5e08218a506c8ce3b898ee6b9aa663a51dfa0118a984aff283a373baa53  ./recovery-reference/m3-fedora-firstboot-return.service

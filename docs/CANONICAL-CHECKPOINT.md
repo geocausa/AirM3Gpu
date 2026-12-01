@@ -1,6 +1,6 @@
 # Canonical project checkpoint — J615 / G15
 
-> **Current frontier, 2026-12-01:** Fedora J615 hardware acceleration, all eight performance states and 60-second concurrent cap8 KDE workload qualified. Read [reproduction](FEDORA-J615-REPRODUCTION.md), [results](FEDORA-J615-QUALIFICATION.md) and [recovery](FEDORA-J615-RECOVERY.md) first. The older Ubuntu material below is historical. Next: boot reliability, longer endurance, DCP/EDID, suspend and broader graphics validation.
+> **Current frontier, 2026-12-01:** Fedora J615 hardware acceleration, all eight performance states and 15-minute segmented display-on concurrent cap8 KDE workload qualified. Read [reproduction](FEDORA-J615-REPRODUCTION.md), [results](FEDORA-J615-QUALIFICATION.md) and [recovery](FEDORA-J615-RECOVERY.md) first. The older Ubuntu material below is historical. Next: boot reliability, longer endurance, DCP/EDID, suspend and broader graphics validation.
 
 Updated: **2026-10-26**
 

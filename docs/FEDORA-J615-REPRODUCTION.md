@@ -173,7 +173,11 @@ Use the private GLVND Mesa prefix and candidate-only environment generator/dispa
 
 Packaged KWin has CAP_SYS_NICE and enters secure-exec, ignoring LD_LIBRARY_PATH; the lab used **root-owned capability-free copies** of KWin and its wrapper in a private libexec path, with a candidate-gated dispatch and systemd user-service ExecStart override. Do not strip the capability from the packaged binary. Verify that the stock dispatch takes the original wrapper, and the stock environment generator is silent. Review the provided scripts, permissions and SELinux labels. The collector launches graphical.target after native cap8 qualification, confirms hardware renderer via qdbus-qt6 org.kde.KWin /KWin supportInformation, private mapped Vulkan/EGL/GBM libraries, and native DRM state. It renders the included full-screen animated Qt pattern and counts four expected colour regions at 2880x1800. Use full-screen capture, not active-window capture (the latter selected the wrong window in one trial). Screenshots stay local; delete after counting. This is compositor readback plus DRM state, not independent optical panel validation.
 
-The final collector runs a 60-second native Vulkan workload alongside the animated Qt client, with the same temperature/timeout guard and verifies the concurrent-only firmware journal and KWin renderer afterwards. A complete run must fit within the original 180-second return deadline. If there is insufficient time, skip the workload and recover. Stock return must verify the original boot image, stock entry, no pending next_entry/controller state, original KWin and network.
+The original combined collector runs a 60-second native Vulkan workload alongside the animated Qt client, with the same temperature/timeout guard and verifies the concurrent-only firmware journal and KWin renderer afterwards. A complete run must fit within the original 180-second return deadline. If there is insufficient time, skip the workload and recover. Stock return must verify the original boot image, stock entry, no pending next_entry/controller state, original KWin and network.
+
+### Extended display-on endurance
+
+See the [endurance reference](FEDORA-J615-ENDURANCE.md) for the tested five-minute and segmented fifteen-minute variants, scoped display inhibition, frame and scanout verification, and temporary recovery deadlines. The original 60-second collector and 180-second timer remain the default reference. Never lengthen a live candidate timer.
 
 ## 5. Evidence and honest limits
 
