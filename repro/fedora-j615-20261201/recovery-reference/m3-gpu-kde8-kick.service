@@ -1,0 +1,11 @@
+[Unit]
+Description=Start KDE only after cap8 native GPU checks pass
+After=m3-gpu-perf-collect.service
+Requires=m3-gpu-perf-collect.service
+ConditionKernelCommandLine=asahi.t8122_pstate_cap=8
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c 'grep -q "PASS: native Vulkan" /home/workhorse/Projects/m3-gpu/logs/performance-ladder-20261201/cap8-$(cat /proc/sys/kernel/random/boot_id)/collector.log && systemctl --no-block start graphical.target'
+[Install]
+WantedBy=multi-user.target

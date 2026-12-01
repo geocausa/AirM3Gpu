@@ -1,0 +1,17 @@
+[Unit]
+Description=Restore verified Fedora boot assets immediately after M3 experiment boot
+DefaultDependencies=no
+After=local-fs.target systemd-remount-fs.service
+Before=sysinit.target shutdown.target
+Conflicts=shutdown.target
+RequiresMountsFor=/boot /boot/efi /var/lib/hostfabric/m3-fedora-firstboot-20261201
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /var/lib/hostfabric/m3-fedora-firstboot-20261201/controller.py early
+TimeoutStartSec=60
+RemainAfterExit=yes
+
+[Install]
+WantedBy=sysinit.target

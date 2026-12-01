@@ -1,0 +1,5 @@
+# Fedora J615 2026-12-01 source checkpoint
+
+Start with [the reproduction guide](../../docs/FEDORA-J615-REPRODUCTION.md), [qualification results](../../docs/FEDORA-J615-QUALIFICATION.md) and [recovery adaptation](../../docs/FEDORA-J615-RECOVERY.md). SHA256SUMS covers this source bundle. Compressed files are source patches/configuration only; no compiled binaries or firmware. Reference controller/collector scripts contain original lab path conventions and require local adaptation, as documented. Do not run them unmodified on a different machine. The offline boot composer refuses nonmatching inputs and live boot destinations.
+
+The kernel patch is the exact source delta from signed Fedora SRPM reconstruction; the kernel source-delta JSON gives individual change hashes, while verify-kernel-tree.py compares canonical full-tree fingerprints (original full per-file manifests retained locally). m1n1 tracked.patch.gz plus added/ contains the exact reviewed source delta. The Mesa patch applies to pinned public source. Source/test copyrights and SPDX notices remain with their respective files.

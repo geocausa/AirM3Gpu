@@ -43,3 +43,6 @@ As of 2026-10-25 the public checkpoint is consolidated through E1099, while the 
 ## Anti-stale rule
 
 Before new work, fetch both repositories and read `docs/CANONICAL-CHECKPOINT.md`. Branch names and old handoffs are historical evidence, not proof of the latest frontier. When a new experiment materially changes the frontier, update the canonical checkpoint and handoff in the same checkpoint commit; do not leave the conclusion only in CI stdout or a machine-local scratch file.
+
+## 2026-12-01 Fedora checkpoint
+The Fedora 7.3.4 source delta is versioned directly in the canonical project under repro/fedora-j615-20261201, against the exact signed Fedora SRPM rather than the older Ubuntu implementation branch. See FEDORA-J615-REPRODUCTION.md. The earlier geocausa/linux branch remains a public historical source lineage, not the Fedora build authority. The m1n1 and Mesa source deltas and recovery references are preserved alongside it.

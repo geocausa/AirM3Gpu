@@ -1,0 +1,10 @@
+[Unit]
+Description=Independent bounded M3 test return to original Fedora kernel
+After=m3-fedora-firstboot-restore.service
+RequiresMountsFor=/boot /boot/efi
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /var/lib/hostfabric/m3-fedora-firstboot-20261201/controller.py return
+TimeoutStartSec=75

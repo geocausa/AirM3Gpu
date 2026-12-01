@@ -1,0 +1,7 @@
+#!/bin/sh
+if [ "$(id -u)" = 1000 ] && [ "$(uname -r)" = 7.3.4-m3-fedora734-port-probe ] && grep -Eq "(^| )asahi\.t8122_pstate_cap=(1|8)( |$)" /proc/cmdline; then
+  PATH=/usr/local/libexec/m3-gpu-lab:$PATH
+  export PATH
+  exec /usr/local/libexec/m3-gpu-lab/kwin_wayland_wrapper "$@"
+fi
+exec /usr/bin/kwin_wayland_wrapper "$@"

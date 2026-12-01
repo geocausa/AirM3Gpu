@@ -1,0 +1,14 @@
+[Unit]
+Description=Bounded cap8 KDE and concurrent GPU qualification
+After=m3-fedora-firstboot-restore.service display-manager.service
+Requires=m3-fedora-firstboot-restore.service
+ConditionKernelCommandLine=asahi.t8122_pstate_cap=8
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /var/lib/hostfabric/m3-fedora-firstboot-20261201/kde8-collect.sh
+TimeoutStartSec=140
+TimeoutStopSec=5
+KillMode=control-group
+[Install]
+WantedBy=graphical.target

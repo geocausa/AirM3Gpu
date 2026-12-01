@@ -1,0 +1,20 @@
+{
+  "src/gfx_fw_image_info.h": "e978bafe41a943c9d3b6f58719c9275cd606f9032b6b9a5b0432be6b41b154ec",
+  "src/kboot_gpu26.c": "4d7e27baab0b32dc700426f027ec0559c6b0b56c30440d87e39a050a1a85911e",
+  "src/kboot_gpu_t8122.c": "78578cac02cad41523bcdf5b63f47a790e1495cd6310193db19014ae855abd0a",
+  "src/kboot_gpu_t8122.h": "853ee32562ab20df33be9db1e4f4e9f2e2c6b43b29a289ae78eb72a157249545",
+  "src/kboot_gpu_t8122_power.c": "26b6f8c220f6c337231edcb9e0c3072b5c9d5147113e1bc98d34df81be9c4995",
+  "src/kboot_gpu_t8122_power.h": "0895333376b4a9f7d8b4477eb8f046d4e10aa6fd60d7a79c81fb95c193b65635",
+  "src/t8122_25g83.h": "4bce1706e9511b1e16d9322f9a9f1553780ceb22a731a3c3991e3fe96401c80f",
+  "tests/g15_host/memory.h": "42db613bda7b53c923aa1d19952ff30917ad5b86b4b19fe0ea66aadfd5772c70",
+  "tests/g15_host/utils.h": "b74bc1bdb35957ce201f62eae41118be7f5bfea8a2bb64f6721806400c88dbd3",
+  "tests/kboot_gpu_g15_host.c": "d39388ad06c531c11c680b3245577558b0ac3dea796e980c5e73c0b2630571d4",
+  "tests/run-kboot-gpu-g15.sh": "36d581d505ab883bdaf085c6cd64bbdb46178f2d5ddbdf10c9c35eb238046b66",
+  "tests/run-t8122-full-start.sh": "fb58a78ccec786e902677ed4a86c634b2e878e0b2bd0b149501114117a29a899",
+  "tests/run-t8122-gpu-diagnostics.sh": "30f597ec3970dea501f70c69e2ed6a1bc6f772e9adc46a36bae801cfc71c60ac",
+  "tests/t8122_full_identity.c": "f456c5cbdffd935db624ab10774fdfb790f38621a42610d40fcbbaba8b2b0734",
+  "tests/t8122_full_start.c": "18c540bd343501fb0b5d5165161be8eddbb9cb1992bfdc8fcc0d278da85a45b1",
+  "tests/t8122_gpu_diagnostics.c": "097a1bbc20a5b0c6b0fb0634a8108b74c016eb268c53ad0f7a6f659f91aa4f27",
+  "tests/t8122_powered_identity.c": "77cc7ed99c5e8609ac0c597b483007401d3bb1a472523abd7673ee42aaaf09fb",
+  "tests/test_gfx_fw_image_info.c": "79ebe55fa47e2f4979b44dc303d477053454e8ab0225dc24808c453bdcfc7b8e"
+}

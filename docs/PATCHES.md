@@ -1018,3 +1018,6 @@ Patch 0077 validation performed on 2026-08-30:
 - containment: empty QueueInfo/ReleaseResource/uncertain-publication markers empty, strict fault evidence empty, >3 minute candidate uptime;
 - recovery: golden kernel restored and sacrificial module/initrd returned byte-for-byte to baseline;
 - no RunCompute/custom GPU command.
+
+## 2026-12-01 Fedora J615 source cohort
+See ../repro/fedora-j615-20261201/README.md and FEDORA-J615-REPRODUCTION.md for the pinned Fedora 7.3.4 source delta, m1n1 2.0.1 source delta, Mesa integration/aurora patch and exact source/artifact fingerprints. This is the newer Fedora build path; the historical patch bases above are retained.

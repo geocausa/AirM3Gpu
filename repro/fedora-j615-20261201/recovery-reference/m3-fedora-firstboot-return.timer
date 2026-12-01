@@ -1,0 +1,11 @@
+[Unit]
+Description=Automatic return to original Fedora after bounded GPU trial
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+
+[Timer]
+OnActiveSec=180s
+AccuracySec=1s
+Unit=m3-fedora-firstboot-return.service
+
+[Install]
+WantedBy=timers.target

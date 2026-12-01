@@ -1,5 +1,7 @@
 # Current G15 Bring-up State
 
+> **Current frontier, 2026-12-01:** Fedora J615 hardware acceleration, all eight performance states and 60-second concurrent cap8 KDE workload qualified. Read [reproduction](FEDORA-J615-REPRODUCTION.md), [results](FEDORA-J615-QUALIFICATION.md) and [recovery](FEDORA-J615-RECOVERY.md) first. The older Ubuntu material below is historical. Next: boot reliability, longer endurance, DCP/EDID, suspend and broader graphics validation.
+
 Research state: **2026-10-26**
 
 Target: MacBook Air M3 J615 / T8122 / G15G C0. Exact reference: macOS 14.8.3 / 23J220.

@@ -1,0 +1,15 @@
+[Unit]
+Description=Bounded native Apple M3 compute/render readback
+After=m3-fedora-firstboot-restore.service network.target
+Requires=m3-fedora-firstboot-restore.service
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /var/lib/hostfabric/m3-fedora-firstboot-20261201/controller.py test
+TimeoutStartSec=140
+TimeoutStopSec=15
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target

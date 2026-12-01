@@ -1,0 +1,22 @@
+[Unit]
+Description=Bounded M3 GPU thermal performance ladder collector
+After=m3-fedora-firstboot-restore.service m3-fedora-firstboot-test.service
+Requires=m3-fedora-firstboot-restore.service
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=2
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=3
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=4
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=5
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=6
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=7
+ConditionKernelCommandLine=|asahi.t8122_pstate_cap=8
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /var/lib/hostfabric/m3-fedora-firstboot-20261201/perf-collect.sh
+TimeoutStartSec=130
+TimeoutStopSec=5
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target

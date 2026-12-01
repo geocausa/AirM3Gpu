@@ -1,0 +1,2455 @@
+[
+  {
+    "path": "arch/arm64/boot/dts/apple/t8122-gpu.dtsi",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d4fa9c4e6853b690a371ba5b433352218f5b033db6d92cd6a0f668e128a685d4"
+    ]
+  },
+  {
+    "path": "arch/arm64/boot/dts/apple/t8122-j615.dts",
+    "baseline": [
+      "file",
+      "1c2435bdf999826ce9227fd59693ed115ff42db3afdea903b530ddbafa62f59b"
+    ],
+    "candidate": [
+      "file",
+      "eff66eb964544ee532cd09cd9a545264d02ace09d3d39e034c2e1c9e0133d16a"
+    ]
+  },
+  {
+    "path": "arch/arm64/mm/flush.c",
+    "baseline": [
+      "file",
+      "f7567b42c1e85e46a5facca80d4df3a86bbf70df11371a318064956230127324"
+    ],
+    "candidate": [
+      "file",
+      "6b578bd20c72df8a1793fb68a566d3e0f69e1767214e75216f2c011c9d9c9040"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/apple/dcp.c",
+    "baseline": [
+      "file",
+      "7c829601a0be6cae088628dbdb8104816a56d0e8370cd504172b477f2af629f1"
+    ],
+    "candidate": [
+      "file",
+      "2c40c0c5c1ebef56976dd9bbfa8f0e2c46f15e985b60a0b81f2af5847ab2fd5a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/apple/plane.c",
+    "baseline": [
+      "file",
+      "3f050ccc74692a22b851eb9c51666b12c9fcac230d1f94cc2c90a6cee12a681f"
+    ],
+    "candidate": [
+      "file",
+      "df5f91d98b5848e3fd1616033bebffce97c1bb38bf1ab18fe0bf9081c999c529"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/Kconfig",
+    "baseline": [
+      "file",
+      "e65c112a4202ef897436c7decd024ea929130cf5afed8e66feb114f3573ef476"
+    ],
+    "candidate": [
+      "file",
+      "2696802fc3bb16c79668c5418ee7157125ad41505eb2ade6bdb02e5a2435a08a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/Makefile",
+    "baseline": [
+      "file",
+      "2e0e1fe5948c4db5fc77b541300aafbc99f02b949100e27a74610edc942b0c0a"
+    ],
+    "candidate": [
+      "file",
+      "d30b8af8b0fd0993062398d44ac05171011001efc2ca8c17344d2d26d1c18e5e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/asahi.rs",
+    "baseline": [
+      "file",
+      "1e600a4022351d32fc4a79146f0d7874f22fef3a5f2e2fe4d704ecaad5d74e52"
+    ],
+    "candidate": null
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/asahi_core.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "5544dcb53b848d86eb4cef5e72aec389bb501d541896c2e9cc94700619bf3eca"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/channel.rs",
+    "baseline": [
+      "file",
+      "697920a4fb89378b10dadd3343406f612d1a2c1cfc866de004a0635cd2d0f28b"
+    ],
+    "candidate": [
+      "file",
+      "509da4d6955036a56d138a30e9058d910ddbd31dceb2c0794e01c0273a58cdfe"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/cleanup.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "5459101d7ac67ed1a5a8536639f58c685133fe98e98e19976b39a87c128b3246"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/debug.rs",
+    "baseline": [
+      "file",
+      "44ea623f27d211660571c3b7c3e65cfabf6d4f264c3f7613d2df57925032edf4"
+    ],
+    "candidate": [
+      "file",
+      "41781dc3fcc6c257531c30b72d5ac1d274308c07d40c3e12f58b15de04c938e3"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/driver.rs",
+    "baseline": [
+      "file",
+      "4b10602874297dbe1e7deccd236ce4919477145d878ee395c9dc56247f70e7e7"
+    ],
+    "candidate": [
+      "file",
+      "65643ece77ac1be4a2ade798c6266d2073b6bd1f8f3128e74ed59182c0301b7c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/file.rs",
+    "baseline": [
+      "file",
+      "79abd394b871ec53b0fe5d0115b513d4da35245e88a2e6cb62c5645946f4d6a6"
+    ],
+    "candidate": [
+      "file",
+      "cf11f85e3369c3b11db7e360d74e196fd3d21bf8278e2cde1bd9ecada0854714"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/float.rs",
+    "baseline": [
+      "file",
+      "17e707584e128d757f633a1cf45e2a25a7bed7735cf745dcf9a460b39d0303af"
+    ],
+    "candidate": [
+      "file",
+      "cf4f4d4c5b2625ad36a31569893e7a065dbbba9d7bafab058cbb6b6053e676ec"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/SOURCES.json",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ea10d3a5348bf75a4ff67c7043e30208776f117c0192309c77b9a3a7f9db66d5"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/adopt.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "402d4740514f32a358d96e83ee2db4f8924f7594e627a641c53feeb306786c92"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/adt.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "94822398a6a696cb63ecd1c776c49015b4694fc2e3e6bf51e122329c7fc9f4d6"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/board.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "77b5645e253c1f8a4d93433a9a2780d8e2f21e47ed18a24ab4c3ab622a952705"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/board/blob.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c6eb3fa93491a3e6edbce93208d5f045a0e0aa7b3749996188e6f966652efa64"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/board/data.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "7c5ff1077ca3296cbfc9e7144294162b6dea78a3774c38eeed4b0f59a14d7a5c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/board/record.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "16dd17f4bd303e2e3b3355299940ee3b881eeee7a75c7385e2213b1cfb205c1b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/board/template.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "286872f5474a67534f214e83e659253299f85143f3dc59035fa80894022e2549"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/board/words.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "e36a45697f1cd5766e61bc5b91ccffc9eb6f6f77bb129823b59110c7ad53c5ee"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/boot.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "84236270e9dd8cb4c095f849fe882a849bf2903091a9f0f3e2148d4bb19bad0e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/channel.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "02e43c93a65c6f68e38c70d20e8cec60602a70e9443dd4d3179a24c2985a18f0"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/command.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0fd26dfc393211e5946afadc4ab62277428cde531ccb3aa8308fad943222158e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/encode.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "00038a17299c025038813f915d1649526b851f52b931a022ccb4c3690f9d806d"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/engine.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "78babbd36ca03299d6927627b8d1c39916a9ff1e7d3225ef789d92e3a9241924"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/event.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "adab76833cbe5fee9aaa5c2056be21d4f1d6a7bb93e6058bf03843b4d27c0051"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fence.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ec5341ad87753a4f6fdf66d90e858e8c544a05d36d2c1f09f9728ec2bce5d1e0"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fw/buffer.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "fece6e310b7598c7d7b38c3021f5db1e624d3e7c17f2f900a018426de67c430e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fw/channels.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "7394e6d4d20c8808da53baea15beac0faecbfb95f38c603913e1f25145df3d05"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fw/graph.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b08b7b712fec39f4158f3a2ff5a9875a4ced935bff24d9a0c231ac859acec63e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fw/initdata.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2dc2ecae448918c810c1df55009ab0e940ce6186e669179d3c3d6c3148ddec7a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fw/mod.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "7d400dc9970de53e5ddbe84097af1ba29d7ce4b2088d04460f244da8ea6f9b34"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/fw/work.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0b439dd78d741a41cd126bdb19ceb77cac87ceb9142d637d4bed2c473c9997f2"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/gate.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "98d692dabe3027575fcfefaab66441e6ce31cb059015ac2dd35a17736564d499"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/glue.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c8f8336bf51d9dd2b3ed1f200a3c7052c3e8e45eb7ae44b0bfcb7ccf445dc86e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/graph.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "110d0e261c996f0f5690f4102eb24edbd201e28d29319ae873d515bcf148a295"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/hw.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "aa043d11bad177a0aa38755d14159786ee3313c4f8432f5ed56d6967882d9f01"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/hw/t6031.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "39ca39a4003e68e0fa0b6a324acd0ed0c3e009dd4b63bd02f299766ca906eb7e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/identity.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ec62cabbb636770aedb807c1e7a3d7eaf280fd4986930ed916f1a5211d967f78"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/identity/lookup.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "39fe9148a087622c24fcd8c01fa671f38e8d61a1267bbf3b1c33a11c4d1bd5b1"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/identity/matching.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2be4435a1c8d9749e41d7ec702cacf232b1d1ea592c893c119a5ddfad88bf6a0"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/initdata.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "41d8cc6b5297be8502f47b8aa0a1dbdd60d23088c7976bc8c9e2b3bfcd373315"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/job.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a2d1cbd2b97c2d43a3f0d901143ae3869c1e0f268e0cbf33110b00d8e314ba91"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/mod.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "025ad77cbe2c7d1c82a92689e275562569fb5e8d58938d427b44142a7fdd4870"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/object.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8a18128bb8921b703a0d316b8e91f2baad8c9d245a8d69fdac2512078409cde5"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/object/geometry.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "9b32bc7b7268b69dbf2f44e4294ffb179e732ef0ea742ea936ff1fc1d7481fd6"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/params.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "3569a048505d44f41997b706c81e8c47a22cf02e0e646fecdd1f9bf849017a12"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/poll.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "50c7a6fbbb2bf3fe307a75f2e2ff8b5c38e73ca428d3e3004bb5afb75a5c092e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/pools.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "539a5f3b39b4cfa19aa682a4febd99eb7400db46891bc44b5ac41d8211ee9443"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/pools/growth.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "403e4441ededd6b8a92576aae5438eab68103238fec6a8028a3ccc700c323a1c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/power.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d2afcee7be8c63ff6ab35d90c606142e43a49e0c5af79356031dddbc5e9c95bd"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/power/idle.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4928ecf7699b3ca85ff5143eb6e996efd40d47321e29a238a02c8873bc9f102c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/power/pstate.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b3617edad99a448c62448110eed00255a045d99961c779a3d783681a08d564f3"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/queue.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "56e90ec383d0cf43019a7c1828864ac9d4f064fff1e89b5896be8c6bab1851be"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/recovery.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4a0259a395edee577f86d39e2763849a46ade38098fe433b64d0472530fe446e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/recovery/logic.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "af3246e31dc117bd9069ac7efe0c59f62c31f2fe9b424687411a62cd0e042bec"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/recovery/seams.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4d307ac44cf797f0bb1475bcead05689f52a8dff06300c120f3025fdfe4f49bb"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/regs.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "69d9a07c8059f0bdf5ec1d72cae231d0a5becaa70f40422f063b5c1ee739838a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/slots.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b61df3ccf5a13d56e2492f8a8099fb917e69d664839d70592cc891383a10f222"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/timestamp.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ea32c38453c16f2cef659f1f6cd27e65f5fdd16a091ecc93711bd6bf8c9a1301"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/uat.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "793432a7dd0fff9292282c3f9a9ab733c2c8a2b4d4b961c02c2b56c234bc19dd"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/uat_glue.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6e847a0ba369d18464807454e1f58da83c4308e9313d840693ce15ecc852adee"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/vm.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "428c164b175392b801db3499454b7f6e6878a0f33fbf03c32d3d5d7b3c8f69be"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g15/wire.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "64e7bb454976d0067a5616e238281d4417a11d2958fb43b26f17a9342f73b63c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/buffer.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "fefd4010d5407e9b60b0fd74fc4510da6f3549b709f518086e68ff711d5b563b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/buffer/target.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b3a1d9175bedbc198b5aca4fa099a8aff5e2d72772f5b242dc47dc672e4da09b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/channel.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f480c0814096613c71d1362c72dc533d6966362c983fadf5ce95bcbf726cb65a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/command.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "cfbd8c3d3c2b3d7d8c140eb2bb7400bd86baf38cc513f08db057e2e11fc2082b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/completion.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "cc536d986b9df3bf8b7ccd920426fbb267921eafc78f181e3580722225296bad"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/completion/publication.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "7eddc7954d1b9af4c19f4bb4297ead04c8a501c56ac9c25450fe9eb7f8a88d6b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/context.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "fb9d83d24fd21c3501581e01ac641abaa73f33c89a06f4f7758675363e17f31c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/context/identity.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "63df786634c03a0e3e255b113ba59ba06d9c9614926fbb9fee5149bb17e92566"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/dependency.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4a5941c4a5e02d991f227cb68d969f4584ac0c67998703b236db3bc691af2e39"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/event.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2595b6e75012b3cad4fec11c7ae2b04581067b885c227804560f47170765c174"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/feed.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4473f5aa13cfb9ac40d1f4a466df0052b9c5a9ad4a0f5a3f47083f0527c9af0e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fence.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "5c1e790697c3a62bd8fde6082d70152e6017f44895ab4ed00f2e12817da48a0d"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/freelist.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f685b5982ad99205667170fb5131b05c3a8b146abd22bad886a7115d5e964a96"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/buffer.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a7ec5bce7568b30623d3c75bf8b59e6540bc0d7eaa5f92e3b6417067f10b46ca"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/channels.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b3fda930041cf091d99a9c658898527b2ef9010012017367e268fa3097353565"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/compute.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f4cd3f95b74b40a4524faac6b12dfaf4b3db3088113db103ccd940b91c44c6ae"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/compute_pool.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0c676f07381f9a9f3667b65b3a2050baf0b36d534cf1455d40235bc43a32d6cd"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/context.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a43bafe28f72caa15dca89d66a9c9cce4d4eec5e53751c19b703cd73cc82feba"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/freelist.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8d2905db564fc36d3f65db96e6f005d5973a29eb3cf7eea0dbff13691ba46cbf"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/initdata.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d131fe47ce6bcf1f2a2cfdf33516a6b230789dd64ccebb69cdfbc748669505bc"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/kick.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c2aab0677a064ec728bdc028d57e139cce591a2b5c0443327f79c6bfc64bc65c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/mod.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "1ac0c4952a43c75b099738b0c039d79805d3e926a5a897cb830aafb4e93d2aca"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/qos.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "9ea499fdffd0012d9d164557c631b7a31abf20047beb5131e06508fe128bba1e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/queue.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0477a62d8f246e91ef8c6a796be8a45aa85a51881ef8e1ee4c8058e08a9c1bcc"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/render.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "5b14b36653c94f95bd30977e64b3e571f4213764bc9a1e8f88ac83b48e5c5afc"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/render/storage.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c0cfa18915e7017f267d2d0901361385d29ca81c6324a67274e4922ac0e11d30"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/fw/render_rt.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "369be387fbe2a3920cc698c6ec205859506278d8a1b8c834cc5be4d50e354459"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/hazard.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0e90b1ccaf818e128e38d4633b573a8b838216b09b3c718b325c65ecee2dcb52"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/ids.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "139cc1be70c7e2b2a0451c6934ddb5e7cc37622347768ed6406b3d8bb9a63be2"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/initdata.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "50c9e2dcefadff8bc749bee55c12c35ece7c0f1bb656bc03aef1f6ac4f6e9df0"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/job.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2b866882d7dac2eb3fafd56f24c100c9b46ce1efbdbbf6d980bf7ac655fb5b3c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/kick.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "cb157665431be9fefb908da2a3533fdb515d33742086075edafffab27d7efc71"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/mod.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "fa377fa387f4e8bc5b03466c90ee00a1f5a9b3afd0bbc754280f3d17c1cf9f4f"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/object.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8c24a8e07641c71440faa6807c363b79c73829d32dc5a575d354d6e495d861b1"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/power.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "cbfd26f5f546e709033aa11a0759e8df00fbaaab0259a75e161a0359e4227dd2"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/preparation.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "28f5f1870b772149074d735931a1b6bf89fe60d017b302047166d3b6dfc0a2ff"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/qos.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "56a34be80c9f268e678b9db250c3ce346243a8e27e63bb012d497d49f181e6c9"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/admission.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "75629946cd7bdaa42c13e7a6217f71501887bcaa94d9e83384f93727e98c007d"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/compute.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c11a4244bf4fb3155f72d9e2303b2967b6605303dcb1381a280a59926dff0a7b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/compute/exit.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "394a323e2eec630b3719d0523844b740cdcaa0e1433b489fcee1281aecc3e13c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/compute/retirement.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "dc30a4d748217218c2be78cf20750ae9eac9944cecc38e6bf550300cd9719542"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/mod.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d418576f7f024be5ccb0bdf9db7783356263b58db7101c3a7c304a1f6502b321"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a72cba26e5642c2b07682943f39bd7a054e899c6be64f5ff74f48e63b2f5e59e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/dependencies.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "9912c765c1dd8aabea431468b6a463c7767f33250c08e56f1c103361aaa1ad93"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/memory.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "bb83294864ddac5c0e6d7c2f0f792257ef744b5a1923c8e007c8c027f276f1f3"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/observation.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "eb8425f7ca046736ed73318a4622366c8167a3e66828e5f56657c1c3067872f9"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/parked.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "807ba9511dcd4757ba3691d806f2320063a6dbe800a4ad4df0740f6383acc9fe"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/publication.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "97bc214271d9f7c2e7c98302ad62a404132a890ee6965842d5d2b54961aa1e9a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/retirement.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a66241c379a78d2296e2b2cc64cbd458168846f6c148f92e07bc1a92a98f3f68"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/queue/render/warm.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "964cd270cab1e81f350324c33fc0ceb4a5f9f5382b480a53b2a8cdf852477f6e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/recovery.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0483aa319643694173f858ba3ed1ea666ddff4970ed3975302022bd0d33d7a60"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/recovery/attribution.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "493d693d648d63e8de138ad6d2a819ef5ffbdb44403ea8d22c7bc9c601484213"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/recovery/slot.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c42dcb0e787dfda4085431ab2c9527106ed62ae4703304cd08ec2db3e74cf78e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d064a19c765c054a5ec91869a2bb2ef58c9989cfb17f7e5cbc24e22f9c6d27ee"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/backend.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "cd57856fd755d5beb2184ffe58a38d0299bb793510b576096935405783a4833f"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/compute_control.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "35962288a3f201500c1f53752944dc464059188e03b440665c6a75e8a6ca8e79"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/compute_exit.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d63f5d8a52450247ded36e0a5da682431f24aef0ee8b09ae0a4a1909cfc3c7d9"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/compute_replay.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d21f06d456ee22570392332d66c65308b050d0094ad601d0651c629d40288571"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/events.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0952a0f5b2153f901907528f3a3684fd3668e7366271b403def7f8a14753541c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/feed.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "641a4e77822c6b66b33ff1c667ffc6c5da711fb55e27d3e1de2e8a42109623dc"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "91782a2de2030778cff72e4cd3373a4d13ad932176c9310ad8a33b7461fa4952"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/dependencies.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "9b62f7dda6903abf951cb29f98301d971b8e8e8c0f453e4a48122b6bdebbdf59"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/exit.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4cbbc5f74a7a13af927e276a47b66ab25010da8e0a1ab2cd560e055900b8e1cf"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/grow.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8b9dcdf5996cfdef058f9fd2936bd592054248ca5bf3b87cbc7ed633d3a72f4e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/observe.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "94dc32374278e4d4f16208ec3304844d799c9a145ca1e356c90740e8f7c8de25"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/pools.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c82f11322cee0d858eb525e63c4b45283187d615ce576c4b70a4f7cc4983d62b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/prepare.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "70c02a82bc43d0683ef5ebb31b5f77df0f9a9a955051ca25bba09be24be280e8"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/recovery.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "e39568dfbab5ad308625d8004c5b63b7701b6839fc0e0fc292c8e14f35d63968"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/replay.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a8b5c673ce16744376db8b145c73501001d7c359084732b03e79b932a5a2b936"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/settle.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "037a92e548c1533d9c01fb9114f203e96168d05c6ddb5a231a2f42d156f06511"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/submit.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c1298b3687c74ebf9a997af739a0e36f37f77a48164687bdcd53e605c020a601"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/render/teardown.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2430afe70e7642a6ab2bd095070e39f210369c6414218371eb2f14a0506dd9dc"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/runtime/teardown.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "40b3f7077dd60aaa505c3f41b23693c3b4be7f1ecb2a87a7c276df863677bfca"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/status.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f4993249084feec4af0be7305f1b9102668143a148ccfcd498ab74dab66781d8"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/teardown.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "3776fd50e59e80de59412980ffe0eb8f928099b7d6ce93963d983db40d36b3ee"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/timeout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ad57677880fd6267266c9b74610f39ba60ebbbf843fec56ad49f86e46e970b18"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/g17/validation.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "13a2be9e4353d72308a0d0ce9609f549454b1408e648371e8fecdbc6f8ad9789"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/gem.rs",
+    "baseline": [
+      "file",
+      "14b11bb87cca8575c73d56a6709509db30f56bcd93de284acc0d87ee4eb40957"
+    ],
+    "candidate": [
+      "file",
+      "272b63be8306240f9422bdca12359d16fb1944eca53355fc51b2b372867eba4a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/gpu.rs",
+    "baseline": [
+      "file",
+      "c48b57fc465ee5b13fe46ed2e6a4e0fcb780dcf8486995a00cb1e4fb026edd08"
+    ],
+    "candidate": [
+      "file",
+      "80a7b44af2ff6e432c99d8e86646707903bb8ba4fce9b0aa908c75a43c8f61ad"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/hw/mod.rs",
+    "baseline": [
+      "file",
+      "ae16bcc8c83d7180bcadf0630dbece0099991c6498971c82b05d6199a279adc4"
+    ],
+    "candidate": [
+      "file",
+      "64edcc92c87402c3844e17ea311b5422576ecbf7a3fe244d1ec5a771221a1dbb"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/hw/t600x.rs",
+    "baseline": [
+      "file",
+      "9360b1c289d6a6306e282e69c76b8f6b4e827559f6343e656e52fb4739d2ab7c"
+    ],
+    "candidate": [
+      "file",
+      "c2a8f0a508aaadc5fd97306c8c8f8af1add1b3792376627d48d26c58fd71a912"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/hw/t602x.rs",
+    "baseline": [
+      "file",
+      "d540d56a0f9dcc6c71a96828715c5e52dc906b5469e1f5a4323e58990044af60"
+    ],
+    "candidate": [
+      "file",
+      "e26e9672b1f9be36c7c62b3b21f8c119c7f7cb2772455ea88954879c98470b62"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/hw/t8103.rs",
+    "baseline": [
+      "file",
+      "e7cbfa12b2e40fe17e645e48ca56b98d4289773e99fb3c3fb4da13fa6f181e2d"
+    ],
+    "candidate": [
+      "file",
+      "e789d336377c8f07ae1d3473b419061d858aa0a53f2f2f9b6396433d7a76a9c6"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/hw/t8112.rs",
+    "baseline": [
+      "file",
+      "a3bd0424b9fa9b14d592e04260818e5c0be6ffdd7af496726e7c7f2f603fed9e"
+    ],
+    "candidate": [
+      "file",
+      "7136e5f8a9357731299d3c097a61916e01beba0a4798b4a347e5562ab810c639"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/hw/t8140.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ec6742c1f6df674287d0058dc6c4da29fff19b65ea8f7517dc6ed07f0f70f426"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/initdata.rs",
+    "baseline": [
+      "file",
+      "8984149d23fd9458c1f6bbdd3f65a51f0c69bef24200de71d14a6a61ce94880e"
+    ],
+    "candidate": [
+      "file",
+      "9c568d84e36855d8cd90aa6b17e7ef70abf97ecf3b940caf6b2857ddba86fb10"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_attachments.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "627bf62bb8806b32eda627bbd1890cc15d758a9367e7f6f58935dc34422befe7"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_compute.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f94d0a89127f8615471346bade1679f520e7e3d74f624205a02a7bb9f4674e41"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_host_progress.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b2d4ec6bbb3219f9d37323d5c28461eba312b35ab5b8a25d79c34444fe74d25a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_memory.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "da467fa9ee4c1b7b17866f2ec361942148c59c311ed5e5561045e91f43d43fd9"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_memory_stats.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "1aef4b62a4ce97a35dac8da55bf4d819065643a5331e6bfc25b8995dcb2f2ef5"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_render.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4a2885c437e95dd3eb1d4d262e9a0370d955f4a1bcf2eb758c0be4a150c50040"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_render_state.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "a564e796207fdbe68c67e62a3c314fb0d21c48c4b16e954e71409e0750c951a1"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_resources.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "bbe4fa4d511620fec433befd93c95a5e1897bd1d29da889559c6e8980003e093"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_status.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f3db4a63851a5caecc1f1b28c963a4ef82bfeeb79f0ba5e09a27df60c1947d88"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_timing_stats.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "efc348f02842fe5a036ac4dcd8b995da055c08aa13a4dd1a510ad72866fd680c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/agx_uapi.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ba62bbae7fab15c788b4dabf41584b8b0a7136233bdde18c5cab58900df7b1ae"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/g15_raw.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "e0d04fbe92c99efbfb1b412ab7ea5dbe81c15211ee3eaf4978d9e489b894a4ea"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/hw.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0a0d29fbd65cfbf9f60be3288cb7c5d241441482f58c19a3433913fa1b210d18"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/hw/agx3.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d48ab0a6d5c6d4d0e273c63d9ae2770d72605c11a12a15a72c20ffc74668a2ea"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/hw/t8122.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "212b9261d66f3768fa2645254669e1d779a4d767239f8c28a1edb74acb8cba92"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/identity.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "97301cd080382fba2bbd9da2ce8c837c186983cc0d82c7afd2acffcf6502755b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/initdata.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6d16fdd746f6c39506b6d9021bbea1aeb2e52043ba4b119167c619593ddcf003"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_active_power.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "753c72f4cc9312cdb6b157b478cc00953bd181d0edb59307605fc2b69c343f12"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_adt_config.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c9917b609ca57111ef5a8fb7147dccbbb90fd39d3c62120cf649529d79062ad8"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_batch_policy.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f03a20af9354857b8758f0e77ba80193ecdcff481639015b26f333d7061d6d33"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_board.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0ec33d3a21df80cb3377ac06ec619bea42be255ffab038eb8819df9b387b1d3e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_client.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c22265ba2d21324da20a98348d10f83095f61a1e0cbb573e19931d9927673c61"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_command_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f9359af89448557552fef619b9956411692926a826d3135a9840680f9b6a6754"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_completion.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8edc38b44f235e11ebb6e4247baaaa84ccbfa0704dc6e2c60a9fe1224cab446b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_compute.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "3864ccc0a67bab1b07fc68e1294b43b57c9a800ae30158104062893ada3e6591"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_compute_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4075ccb6315dc1f7bcd7503b722e8191f6f88a0c3eede898cfdfec2f88b70aa6"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_compute_sequence.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "b9bc822103b58454abe60db2147f1b3014c1a0700e1f17db8f351a194e8d590d"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_compute_storage.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f0b6e699fcd3c18a707afd71d12bf8d8f134166055240a7bf49e49fa3fc9e342"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_config.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f3ba7f3bb8e25fdcd1379ff77174a09af26cd5f30c6dfac1d3555713911c0376"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_consistent_perf.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "50e2456b824d73d1645b47960b730d0f948227a961d5b8a40f2bde64c3381243"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_coverage.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "32ef6bd16c997ad0467c80bec73e130ce7e683c5eea701a0429c6a30ac6e0472"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_device.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6ffbd2f3e25e9369d95e403985b677ca9044d27219fd10dbc5ae562a016a9b0b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_drm.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "e69e34dbf839494dfa85a52f8bcf82e6a7ad42cdcebe782abc29e070ee29bc6e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_firmware.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "af035c904caf1b292d31b6771fc7a62f40d3bf2a733a42194632e994341f02ba"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_fragment_command.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "9dee60ab06ccccfd6f192fc998c23a29a971c22dc8e597974dedd6308eb69305"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_globals_debug.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "4abe3fe1b8ebe74f79692536f9b107b985127f8348286a2e3170ee8ed1507198"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_init_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f710c45d8248b25c0e0bc59fde51d376116e414db5b48499b35d27deacae8a8b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_init_storage.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "5916e018628ab805e260945c3bf6682ea9fe4cf7e20c8ca05401019274363749"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_memory.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "5ff90400135f444ae783e0ce3f5b3ce59f0487f7f173a64e8d07e0d3d2e91409"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_parameter_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "862be87665e1f12bcfd6fe9f04a8ca0948a95cb5671c203433e99e3622f2b66a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_params.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f2702a7ee00bd68bd9723be4be2d3da921b869d38b776f12ceeda4c388d59a8d"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_pass.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "28647516363d846470ed3a2b31a8a22247061e20336d1b9e76207001d53138ac"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_pass_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "72fa1b79cc43cc826999e69c66cdaf4e8b95b92820944f1c37fa4fdd1f888dfa"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_pool.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ebef5f860a03774d772eef68906b3682d84213c6ebb4322578deb37cbf023911"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_pool_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6840f42ed1f18b59f7c7c30d46cf9ae2c87d2a489ed4067ae5803b083894c409"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_queue_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "c2eb7db29cca9a2146759dd9de75b8c7b865b78096e5d668af79ba90d146eba3"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_render.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "08bf61e882c55de53de28cdd4b90cc2b9f406901978363df57954ad6f2e7eb5c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_render_sequence.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8d0179dd3059e4a10a3e21870a1d4c127c863c4462ef359a0ed39f72b3779e88"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_resources.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "f66611e36ce860a98c6faed1c9bf22bd586eb8ddf4b01d7c5a9537761a39ab9b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_rtkit.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "df255bacbfbb5ef9b99121566942129340d256644d49feae50a52f01f8e16601"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_runtime.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2317a319c67dfe98450323d9bfabe5e1ee576ae3a7254b7fae3a67de09e78def"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_scene_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d3ee9bb1a1670f5067a31ba237ed329102e3bd8a389b5b8c974d9bc9dfb1ed73"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_shared_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6641e50f9ef92bd575416e3271924860f16ab7290b79004db9dc9becfad70936"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_soc.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "8deff92ff2efd9803d3669e83f6800ba393ae2506a2504fa811f8363ae808bbd"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_state_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "593642bb71df0b899f7af1cd6b05613bffbbf09c31e32a4778c35b10541f823c"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_submit.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0ef97ce76900e398d8cc22930c8d6292338f739e647d9bb491a98e71263d6334"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_sync_layout.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "1e428e45f5da42bf78efc585238fcc9054bc2d2b977edf55d0abf47663624595"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_thermal.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "db5c557ab286bb5cd2d0c281ffdd223418298623c2589184b9b6625f55b75709"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_thermal_policy.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "094faa445b33ef54a9cd90c59903b0113c2f8cc528af104deb88b199de088d27"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_tiler_command.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d937e049cfb77c505d0748a6d50320602e86eb34fd40bddf81e2745473328ce5"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/m3_timeline.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "e01e29401c8db2a7e7858cc1929a839ec4043dca863ce2910a3d1505b1378305"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/mod.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "31a1fd936ec4d2a0001c8995b129d2a7c8dfe6a10cde9931cfb1d40ab50021ec"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/t8122_admission.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ee49e96f96c49991513abb2bcabadad5d775c060f814df813aa537b755bf8352"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/t8122_hwdata.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d3584f35bd66517efe26c4f5d21a2b9a00605c7735794bd8cfe1cf3517a83072"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/t8122_knobs.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "7ce43fa7b00fa3c01739c2f571b2b63a45da991059ebd77262beba0f67c1890b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/m3/t8122_start.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ae4e28623559b5f66506a6d5d67b7da33913dd5b74b1fc6153148b80accacf80"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mem.rs",
+    "baseline": [
+      "file",
+      "d99266ff2c6b36f89091446efc32db00aaec539b2b9b5da583170612a3d20d3b"
+    ],
+    "candidate": [
+      "file",
+      "f5099153964db1d4fd5c608ad5b765f3238897bf428be1d2d5041de91a382d8a"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu.rs",
+    "baseline": [
+      "file",
+      "aa7756cf939460e8fe49f617839301d00c64de457f761a75725105303a4d13c9"
+    ],
+    "candidate": [
+      "file",
+      "8e958527d6dc34eae7500366d2985cd23b97945c6f027ab8b4dc65195338f771"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu/bind.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "20e38e3b55ef0029db473601536963dfb18bfecd640718fbf05e217b50d749ac"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu/context.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6ea965f7a4b1990e4d2bc3997a1d2bdd1c472822a80d1cf8ff6f50991aa497ec"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu/lifetime.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "66c0fef3fa6eb6e8ae3ef03dbf35e241ee0ceb067f4a851ac5b719d0f5cb6321"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu/m3.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "d941d13d3a5dfe1d0a9765c1951cb37b812bf6d41c47a55a474261077ad6e712"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu/residency.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "37703bfec27b4cdc88eb70a3b8c51c62a19439a1139ae07d17cc50a380938414"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/mmu/shared.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "eea81d15916813f8c3c2ed069b53ea607703762cc6352f502b3e83df99b0807d"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/object.rs",
+    "baseline": [
+      "file",
+      "7020dcf2347c814d307030364c82f9d69122d1d0f496618b07a0a5f26c1b6265"
+    ],
+    "candidate": [
+      "file",
+      "ea45166047c49d1b1d38cb3dae3b8f1f89eb6cb5388af5ec171c94512200b154"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/pgtable.rs",
+    "baseline": [
+      "file",
+      "9526e52beb93c2ecc013bb55f8e6bcbe01f933891790010f7fdee8f623a6d887"
+    ],
+    "candidate": [
+      "file",
+      "9f86fcb1c51df3e79dc3d6cafdb8959ac077f5c67b216815c00f87f43fa2f3bf"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/queue/mod.rs",
+    "baseline": [
+      "file",
+      "e41c9ca0e1c5af5e6db77f9feea96e5e2f81cf135bf8d204f79a1ccced0063a3"
+    ],
+    "candidate": [
+      "file",
+      "4fd627ac59dc6de1ff37056da0fd848b58c6c0133c66f92d82b3340d2c189a19"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/regs.rs",
+    "baseline": [
+      "file",
+      "a9d00b3bd2dc7243e1deac6dc12424465765d603d73454aa5a59ce33a51b5a76"
+    ],
+    "candidate": [
+      "file",
+      "16f82773cd38c1616e3491d3dc67a900091a42835790473776272f8aa939dd68"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/stats.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "0d4b255e10db1524c34ede94b160707e33c2969b8ffdb722a3399d5fa9357d4e"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/sysfs.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "365645264c2c29a49b446ec557a00899abcb00a45e5090038ae3b72f33284374"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/sysfs.h",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "73bc9fb421516d863ee848233b37a9d6a4fe6ae9a48757c61ede8f5e79152424"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/sysfs_exports.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "7a153d18790e4c27d75f7891197396a1422e93588501bb4d743b05bd2d982ef1"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/util.rs",
+    "baseline": [
+      "file",
+      "9865693ed5bbc946a7d7467be8ae9f6136def383c53af663ab253ff78b8abed9"
+    ],
+    "candidate": [
+      "file",
+      "fcbbeb3765bc8809809c141cdd7732592136cbeaef6844273ee04a9c3b5b81e6"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/asahi/workqueue.rs",
+    "baseline": [
+      "file",
+      "dcaefebfbae9ede22bbd6644948fe70adb5a55f88718a759d28a97964fa985c9"
+    ],
+    "candidate": [
+      "file",
+      "6fafd74c9c06ddb2ca4537b40fdd205b4106369ee84f6d3f93853881e358cdfc"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/drm_gem_shmem_helper.c",
+    "baseline": [
+      "file",
+      "138122d46f4ae7feb7ce4a06f0f93c210619874b3611970b791216d6bef33d96"
+    ],
+    "candidate": [
+      "file",
+      "da647e64289bf570e07c9cca2ad636c593981c70719cd5838466cc85e5764a0b"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/drm_gpuvm.c",
+    "baseline": [
+      "file",
+      "c0398e26d74c65b85fcabd883de2a14c3b1097fbc81de1710b7721c82cf1fac0"
+    ],
+    "candidate": [
+      "file",
+      "e8904e4f6376e2626ac73fb463d285c241e5c02c844a4c6a1ea779d0facf38f1"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/scheduler/sched_entity.c",
+    "baseline": [
+      "file",
+      "cfd5cacb047338ffcd4f02c874483d3742765f213d8318e0a77efccdbe63a735"
+    ],
+    "candidate": [
+      "file",
+      "05ff95e39005e8c805ec7dece3220b9c1897e8afb1c6e98dcc463b550ff91908"
+    ]
+  },
+  {
+    "path": "drivers/gpu/drm/scheduler/sched_main.c",
+    "baseline": [
+      "file",
+      "ded6762dad13cbc8cd16249413b04190f4b64a00013e31a5ee8b154d600bcafd"
+    ],
+    "candidate": [
+      "file",
+      "7a6dc3417441061042999fc1dbe6d51c6f2279175cc0eef841098cc7a897650a"
+    ]
+  },
+  {
+    "path": "drivers/hwmon/macsmc-hwmon-test.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2d08793fceb94bd20b8f1d46488970cba6a478d50b819b596f04dbcfd1a36d6c"
+    ]
+  },
+  {
+    "path": "drivers/hwmon/macsmc-hwmon.c",
+    "baseline": [
+      "file",
+      "8272ac871f4f21e22e4cf90440b90e011f0327dbc5a0202361554d7a9dec0012"
+    ],
+    "candidate": [
+      "file",
+      "9c09bd84096549f281cfa597afaf1f9518cb5097513072837b96f37b89d864d2"
+    ]
+  },
+  {
+    "path": "drivers/pmdomain/apple/pmp-report-start-test.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "15262763f7f438a810055a277472111b61441fce26650610f4e628eb051dafde"
+    ]
+  },
+  {
+    "path": "drivers/pmdomain/apple/pmp-report-validation.h",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "ad54d038485674878ba9ef547fd8fedc56922b28b30c741bd9248e99ffb6d2e1"
+    ]
+  },
+  {
+    "path": "drivers/pmdomain/apple/pmp-report.c",
+    "baseline": [
+      "file",
+      "587cdeaf30a6daddb5053aab20d08845d4a3de0fcd527b4f90db03b70c7ac2fd"
+    ],
+    "candidate": [
+      "file",
+      "9bce7ce060674c2f8443ca69200033e9fd7b128d9a8342192532992d43d32ea1"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/Kconfig",
+    "baseline": [
+      "file",
+      "212280ae4454b4a8419a8815eef27fd9b202969e08e20c8c1b400d7853fe2af0"
+    ],
+    "candidate": [
+      "file",
+      "5ab13768f05179c8a55d5a2971d45aa315ac403819d3965659828a0a756cd7ae"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/Makefile",
+    "baseline": [
+      "file",
+      "434a77b80994fdcfdf48499c61fc6161fa4b66f4a62cc652e58eadda4421e346"
+    ],
+    "candidate": [
+      "file",
+      "16a047ff98dda4d8a46bfa76c9cf775e54a05195358f929c4c8aac663e9a4a1c"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/j615-gpu-pmp-gate.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "6efd32fc8c21824a808d3942cf26a9adddc14bc55740e8fbded5b36c850fa819"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/mailbox.c",
+    "baseline": [
+      "file",
+      "7f501ab286effea3268cd9bcb2d172b48ee27585fb848b0f192d04ed445a50dc"
+    ],
+    "candidate": [
+      "file",
+      "359d14900df9d4b9d952b08eba6c903218850465b3a05372706d357ee2b66485"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/pmp-export.c",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "84c789eb3f08d0aa855d005b59d1a0593c4e360f0db68c5fa12498bcc3b2312e"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/pmp.rs",
+    "baseline": [
+      "file",
+      "902100e30b966c946a7ca863d30f2540f87deaf49adb3991aaeecb4e8ea245db"
+    ],
+    "candidate": [
+      "file",
+      "52c036bfbf0968b319175ddcc3133db02dd6f337a972ccefa2e9fe22de2ff001"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/pmp_bootargs.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "2619b9043e6eaee99ac978211af493972db7e3077d3e216075e45e33572a0d0c"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/pmp_power.rs",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "16a71405a2927c99c3e797495b02dc5df551544149ff378af9c9e12e07404b2e"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/rtkit-crashlog.c",
+    "baseline": [
+      "file",
+      "ae7acbdcc3add8d925264609849eb27224fe88a4aca53d910fb1043b8ec98b26"
+    ],
+    "candidate": [
+      "file",
+      "f1ebf5bb067ce365a41f938b74b54303181fa32ce48b104e61bd5a2e26a4e0b9"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/rtkit-internal.h",
+    "baseline": [
+      "file",
+      "795283968d936a1e09bd7540b0a71c00143a6dac61a556cfcd76f3501f9bbfb0"
+    ],
+    "candidate": [
+      "file",
+      "47839b5d85e5b847fb33dae82022554ced91bbbfd5009ff2b40a4835ce75f413"
+    ]
+  },
+  {
+    "path": "drivers/soc/apple/rtkit.c",
+    "baseline": [
+      "file",
+      "94e50eebb77369b8d0cb54a98f6b5cac0c1cf1448a64b80583f1260c55309c32"
+    ],
+    "candidate": [
+      "file",
+      "6ed7d498e2b5ec96593b2fd93d9e31177200a94799ecbad2bcb14e08fce7e90d"
+    ]
+  },
+  {
+    "path": "drivers/thermal/thermal_core.c",
+    "baseline": [
+      "file",
+      "02361c32fd14175b3e6a9cf917660c36594cd46927fe48acd2c0a8e422f6be45"
+    ],
+    "candidate": [
+      "file",
+      "8aa632f99317562b0ccd9e91fcc79aad668ab225c84aaa58fd6d585432409a9e"
+    ]
+  },
+  {
+    "path": "include/drm/drm_gem_shmem_helper.h",
+    "baseline": [
+      "file",
+      "273f64c4be86363da55c8ca9122cbe34c7e215bdd25cd9844be67f349bdb4493"
+    ],
+    "candidate": [
+      "file",
+      "a6010aec6c9f15947e9c75947de6d3a74025d65f21b2525a68f18b2e9e3c5681"
+    ]
+  },
+  {
+    "path": "include/drm/drm_gpuvm.h",
+    "baseline": [
+      "file",
+      "29c89f976523809fb5a2a2a519abecc44a40b67f30ca7bd5ff50f33fe9b7a455"
+    ],
+    "candidate": [
+      "file",
+      "d93fb7d5e4f201fd159e84b360713d798d1a6194fef68d99015415683b182df3"
+    ]
+  },
+  {
+    "path": "include/drm/gpu_scheduler.h",
+    "baseline": [
+      "file",
+      "87b370cbacdec8d54da13e8b2874f6ad91774c9136f2c1d79917440e10133de7"
+    ],
+    "candidate": [
+      "file",
+      "39da886acad797aecb7610f34ef20959339101b4a6c1005b154ef50d6eec5c66"
+    ]
+  },
+  {
+    "path": "include/linux/soc/apple/mailbox.h",
+    "baseline": [
+      "file",
+      "4ac9fe47a9110c98ad0b5e7a52fc479b1b4d11373f95a4722f1a84ea6915e05d"
+    ],
+    "candidate": [
+      "file",
+      "dcd3ef52cfb112ac77d9392dd1301a6ca857a8ad9bd8c84ea55bbfee36f1f35a"
+    ]
+  },
+  {
+    "path": "include/linux/soc/apple/pmp-report.h",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "e45387b85c2bb4f85c0d3a4a8c46bad4334e6904c486650856346a86a7176f39"
+    ]
+  },
+  {
+    "path": "include/linux/soc/apple/pmp.h",
+    "baseline": null,
+    "candidate": [
+      "file",
+      "dbb934eb1f2bb86676776a7bcf2dd9a68e948fa6ba82d4e6ceebd1f29dafaf8c"
+    ]
+  },
+  {
+    "path": "include/linux/soc/apple/rtkit.h",
+    "baseline": [
+      "file",
+      "617c565202832c15ed8f9e8213c8a77e98c1051151da7ddf7c3e7ec3fa459d61"
+    ],
+    "candidate": [
+      "file",
+      "67683a18ef5d67495c3365d042154b268fd11887fb0cb737dc7465d35a4c44fd"
+    ]
+  },
+  {
+    "path": "include/linux/thermal.h",
+    "baseline": [
+      "file",
+      "9120e63aa5accfe1758f6c93739e20b8c66394032c0d9d73a416b4f133b31e5e"
+    ],
+    "candidate": [
+      "file",
+      "f86d1185ee885b2b1d2a78bb96f2a458608921e80b976a9bc33ab9c23ed26527"
+    ]
+  },
+  {
+    "path": "include/uapi/drm/asahi_drm.h",
+    "baseline": [
+      "file",
+      "69fe416b7294dfec4794217bd11379effd53caff4e86010bb803f1b34bdf5e89"
+    ],
+    "candidate": [
+      "file",
+      "0bed9d45468035f76d5d9d58330664a2685c9c9378e93f1a72f48f9f881a7ccc"
+    ]
+  },
+  {
+    "path": "rust/bindings/bindings_helper.h",
+    "baseline": [
+      "file",
+      "f2789c14b4cb8937caa5f205e96f0e31a18634515e93b36d5df46f0fba8c640a"
+    ],
+    "candidate": [
+      "file",
+      "89574fda7df3072b4c4332da5a38819110f00ce0d1f775135dc4c3ba9aae7439"
+    ]
+  },
+  {
+    "path": "rust/helpers/dma-resv.c",
+    "baseline": [
+      "file",
+      "9121c67d988cd2651268b2f89ecf75454c0d8b37625528e3cb052b2e4cf3c25b"
+    ],
+    "candidate": [
+      "file",
+      "696e6fdde3065bb65d5ae8ba6f946d8eb4428491e2f2fcc976508cf90a07162c"
+    ]
+  },
+  {
+    "path": "rust/helpers/drm.c",
+    "baseline": [
+      "file",
+      "080667b5de4442951b19c8b751badcc2be1e477517af74864dcbcc77ec3d76a5"
+    ],
+    "candidate": [
+      "file",
+      "bdc73d8190bc1d5adcbef44dc2c58845e04680b03371132f3a32770cc8de0459"
+    ]
+  },
+  {
+    "path": "rust/helpers/workqueue.c",
+    "baseline": [
+      "file",
+      "c9b1be5d0696cf42a2d8f667d496b23421dd4180ea89e4caa0ee21335b7ece4d"
+    ],
+    "candidate": [
+      "file",
+      "12d24e2cb32a69cd1c7359dad010cdc0baad59e48fe246801f7b0d9774387d1b"
+    ]
+  },
+  {
+    "path": "rust/kernel/device_id.rs",
+    "baseline": [
+      "file",
+      "98aa10d540df4d4f65d6264f637e67809b8415eecd0f866407ee2477714075e6"
+    ],
+    "candidate": [
+      "file",
+      "fb07adadf1565cdc16a1e0567325c073ff4a1ad6478f13f07ee4c6da1830cb5c"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/driver.rs",
+    "baseline": [
+      "file",
+      "67ce35142676b203258e1a74eba7314f30d859a4cd411ee7b832f7c2c235a07e"
+    ],
+    "candidate": [
+      "file",
+      "bc3d3f65a83ce24c6fb79efa9393e94d210270e994a19100e53fec37085c41ec"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/file.rs",
+    "baseline": [
+      "file",
+      "d1eb1ce584e34cadb5c4420104dd9bf51a1a82921f9fda1a57b1efb896cca107"
+    ],
+    "candidate": [
+      "file",
+      "c3c893d1d0e04a1429de5d4abee5c43109aab861f7274e8c784f54f613b2d71e"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/gem/mod.rs",
+    "baseline": [
+      "file",
+      "576904d9b945367d167aa152446c99d0ec21970f4f8491d964f4669372a5b7d0"
+    ],
+    "candidate": [
+      "file",
+      "21b585c7360abee30676e381dc103b7ad7b67f8a14271c9d4b5c63b2e1d458c3"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/gem/shmem.rs",
+    "baseline": [
+      "file",
+      "aae571517cecdf47b35d220d357f585b6591d16a517c2c8a94da45a75bba66bf"
+    ],
+    "candidate": [
+      "file",
+      "bd6b8d4207b7261cae23266355e485a5d176493055652975c7c36c16159bac8b"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/gpuvm/mod.rs",
+    "baseline": [
+      "file",
+      "3c62d77d8a17ed0b2e5b2a15072a8cb2380430ba6dd51c79310b180125b75b11"
+    ],
+    "candidate": [
+      "file",
+      "fadd516c5d2c8226abdd707233ef7aba7d8e8851bac965e60b6cc1c437217c02"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/gpuvm/va.rs",
+    "baseline": [
+      "file",
+      "f64d3e6f22aaf1211d0a8333bdda5567791b21c86ad93979e6d042657d22e1fb"
+    ],
+    "candidate": [
+      "file",
+      "cb1913b602445fdfbcbd574b7b3606522c620b3063d8d04b74aed72e483aaf97"
+    ]
+  },
+  {
+    "path": "rust/kernel/drm/sched.rs",
+    "baseline": [
+      "file",
+      "1475e811899d86a20b11c9a839332d73cc4c7b070b982b13fdb65684989eb313"
+    ],
+    "candidate": [
+      "file",
+      "8984643449c392472c5ae0b5da9eda44bfb98e427f3091e42ac9fae479b49a69"
+    ]
+  },
+  {
+    "path": "rust/kernel/soc/apple/rtkit.rs",
+    "baseline": [
+      "file",
+      "a7a5e510e5f01462ff7e57733ed3ff4c849bb03c69df80532f643a821d0b6bab"
+    ],
+    "candidate": [
+      "file",
+      "69e7bd96a9756311dc9641fcae39222da30d0c834619f2e0a8e63c331ed60574"
+    ]
+  },
+  {
+    "path": "rust/kernel/sync/completion.rs",
+    "baseline": [
+      "file",
+      "827fd75c3071c1d15810a5b6c7e3b57407ce51bd4a797deb501f0bb12a7ffd01"
+    ],
+    "candidate": [
+      "file",
+      "07c872f6d2b1af85e0e804201c3610679bacfc7ecba1303677efd40cdb51263c"
+    ]
+  },
+  {
+    "path": "rust/kernel/workqueue.rs",
+    "baseline": [
+      "file",
+      "11e94b613bec4ccd8ee1ce81f7b883a0b7ab393a1f5523a05692c791b03ca6b5"
+    ],
+    "candidate": [
+      "file",
+      "998d6bf8c02108811f17c38eb88e0eec29175247e5e47b5761464ed7923c6e78"
+    ]
+  }
+]

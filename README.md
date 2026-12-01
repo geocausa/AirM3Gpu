@@ -4,7 +4,13 @@ Experimental bring-up and reverse-engineering work for Apple M3 / T8122 J615 G15
 
 This repository is the canonical public research checkpoint. Compilable Linux implementation history lives in `geocausa/linux`; raw proprietary and machine-local evidence remains private.
 
-## Current state — 2026-10-26
+## Current state — 2026-12-01: Fedora Asahi KDE and full GPU state ladder
+
+On a physical MacBook Air M3 J615 (G15G C0, 10 cores), the Fedora 7.3.4 port now passes native Vulkan compute/render, hardware-accelerated KDE Plasma (KWin Zink/Honeykrisp), all eight firmware performance states through nominal 1338 MHz, and a 60-second concurrent animated desktop + compute workload. Native 2880x1800@60 DRM state and compositor pixel readback passed; SoC die peaked at 49.2 C during the combined test. Verified stock recovery after each trial. An initial cap7 boot error remains unexplained; long endurance, CTS, gaming, suspend and permanent daily use are not yet qualified.
+
+**Start here:** [Fedora reproducibility guide](docs/FEDORA-J615-REPRODUCTION.md), [hardware results](docs/FEDORA-J615-QUALIFICATION.md), [recovery adaptation](docs/FEDORA-J615-RECOVERY.md), and [pinned source and test bundle](repro/fedora-j615-20261201/). The original Ubuntu/GNOME work below remains historical. This is an experimental source checkpoint, not an installer, and includes no raw Apple firmware, boot images, signing keys or machine-local captures.
+
+## Historical Ubuntu state — 2026-10-26
 
 The physical MacBook Air M3 has crossed real Compute, graphics execution, native Apple DCP/KMS display takeover, simultaneous GPU+display operation, direct GPU-produced DMA-BUF presentation, and compositor-mediated native Wayland presentation.
 
