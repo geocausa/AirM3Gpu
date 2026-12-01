@@ -179,6 +179,10 @@ The original combined collector runs a 60-second native Vulkan workload alongsid
 
 See the [endurance reference](FEDORA-J615-ENDURANCE.md) for the tested five-minute and segmented fifteen-minute variants, scoped display inhibition, frame and scanout verification, and temporary recovery deadlines. The original 60-second collector and 180-second timer remain the default reference. Never lengthen a live candidate timer.
 
+### Selected graphics benchmarks
+
+See [benchmark method and reference scripts](FEDORA-J615-BENCHMARKS.md) for the package versions, exact selected workloads and independent eight-minute return deadline.
+
 ## 5. Evidence and honest limits
 
 See [Fedora qualification](FEDORA-J615-QUALIFICATION.md) for exact numerical results and unresolved issues. A nominal state-8 1338 MHz is the top state of this table, not a measured physical clock nor universal silicon maximum. Thermal readings are from SoC die sensor, not an independent GPU junction sensor. This is one physical unit and bounded trials. No daily-use, suspend/resume, gaming, Vulkan CTS, long-duration thermal, optical panel or broad M3-family qualification is claimed.

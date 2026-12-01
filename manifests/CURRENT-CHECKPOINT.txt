@@ -1,5 +1,5 @@
 AirM3Gpu canonical checkpoint date: 2026-12-01
-Fedora J615: native Vulkan, cap1-8, hardware KDE, 900s segmented display-on concurrent cap8 PASS; stock return verified.
+Fedora J615: native Vulkan, cap1-8, hardware KDE, 900s segmented display-on concurrent cap8 PASS; stock return verified; selected Vulkan/OpenGL benchmark matrix PASS.
 Source: repro/fedora-j615-20261201; see docs/FEDORA-J615-REPRODUCTION.md and FEDORA-J615-QUALIFICATION.md.
 Unresolved: transient early boot error, long endurance, DCP/EDID, CTS/gaming/suspend/daily use.
 

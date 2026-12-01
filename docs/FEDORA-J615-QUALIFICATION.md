@@ -42,6 +42,10 @@ All three segments observed firmware state 8, finite results, correct 4096 compu
 
 Stock Fedora showed the same DCP PMU/default-FB/clock warnings and empty eDP EDID; these are not established regressions of the GPU patch. The original isolated early boot failure remains unexplained.
 
+## Selected graphics benchmarks
+
+All five selected Vulkan/OpenGL suites passed, with hardware M3 renderer and post-load correctness. See [benchmark methods, per-scene scores and limits](FEDORA-J615-BENCHMARKS.md).
+
 ## Limits / next work
 
 - Source reconstruction tested: 96,549 kernel candidate paths, 537 m1n1 sources; clean stage2 bit identical; 75 G15 host tests, 38 CPU tests, 18 ABI facts and 92 Mesa CPU/shim tests. Not full CTS.

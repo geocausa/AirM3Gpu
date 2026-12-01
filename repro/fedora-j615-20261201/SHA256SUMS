@@ -1,4 +1,5 @@
 4220212761588f114fb0447be8113efe819ebe7db9f0264936a617d0b87e9cd2  ./build-boot-payload.py
+b398318e33a8b08b67c3c10d06a6a03af82fbc2c5ec1326436fc4833f2bd06c9  ./desktop-reference/bench-inhibit.py
 c258d05e81e3d98c244362d00549f92d9f3dec85fdfa49e79924592b92b97dd8  ./desktop-reference/kwin-dispatch
 06b9b6124f931d42055a6e84826309c249379fc8cab161c2e626856ee14460c8  ./desktop-reference/kwin-override.conf
 622bdd08f214969246e79eb94ef1d1d6e47d91fd8120ec4a91462097a33eafc4  ./desktop-reference/pattern-display900.py
@@ -37,6 +38,8 @@ fdf47db4e9a3b410952a2d413b75167c649f40f5d9c92c9648b43f5d72e3c088  ./mesa/clang-n
 09c8bf96e6ce517e0809d6ec9da4966c824c9d489afbea2c0d8081b91c3a0c1d  ./README.md
 198c09ab7e542df32dd27a9f2a8b74f0c79d74500b967971be5c7357eb8e2632  ./recovery-reference/check-display900.py
 97e64ed01382e2a2329ef114addf74973902bcfb00c094905da1351d2368d29d  ./recovery-reference/controller.py
+c090a0327358eced3dedaab8c3625961058a594d3d8a77410c09d57066924211  ./recovery-reference/kde8-bench-collect.sh
+dc7bbd4df8ff0c9ca1ffd5af9d843ff0c81ff35fbe8e6cb7b2568f68818f9c45  ./recovery-reference/kde8-bench-load.sh
 ea5581051d0ebb22b2cdce4588bd8677f6078140757d83834beb296fbc5ac59a  ./recovery-reference/kde8-collect.sh
 58a7aeba90c80cfa1802920c5cafdc0c4e35492479c50bb70ded76e4c109587f  ./recovery-reference/kde8-display900-collect.sh
 e48592dad025602a0492ac483c3ce86368116515bca96045c9e917171e329b0d  ./recovery-reference/kde8-display900-load.sh

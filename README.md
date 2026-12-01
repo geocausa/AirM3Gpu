@@ -8,6 +8,8 @@ This repository is the canonical public research checkpoint. Compilable Linux im
 
 On a physical MacBook Air M3 J615 (G15G C0, 10 cores), the Fedora 7.3.4 port now passes native Vulkan compute/render, hardware-accelerated KDE Plasma (KWin Zink/Honeykrisp), all eight firmware performance states through nominal 1338 MHz, and a 15-minute segmented concurrent animated desktop + compute workload with active display verified throughout. Native 2880x1800@60 DRM state and compositor pixel readback passed; 50,121 compute rounds, 50,492 frame submissions, 92 display checks and zero correctness errors; SoC die peaked at 50.3 C. Verified stock recovery after each trial. An initial cap7 boot error remains unexplained; 30/60-minute endurance, CTS, gaming, suspend and permanent daily use are not yet qualified.
 
+Selected real graphics workloads now pass native Vulkan vkmark (1349 at 800x600; 689 at 1080p) and OpenGL 4.6 glmark2 through Zink (518 at 800x600; 359 windowed / 713 offscreen at 1080p). See [benchmark methods and results](docs/FEDORA-J615-BENCHMARKS.md). These are custom selected scenes, not default suite or gaming scores.
+
 **Start here:** [Fedora reproducibility guide](docs/FEDORA-J615-REPRODUCTION.md), [hardware results](docs/FEDORA-J615-QUALIFICATION.md), [recovery adaptation](docs/FEDORA-J615-RECOVERY.md), and [pinned source and test bundle](repro/fedora-j615-20261201/). The original Ubuntu/GNOME work below remains historical. This is an experimental source checkpoint, not an installer, and includes no raw Apple firmware, boot images, signing keys or machine-local captures.
 
 ## Historical Ubuntu state — 2026-10-26
