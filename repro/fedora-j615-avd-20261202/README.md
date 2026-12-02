@@ -80,3 +80,6 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 
 ### GPU postprocessing timing and selected CTS
 [GPU pass timing and conformance](firefox/wsi-performance/pass-timing/) adds a four-pass surfaceless GL workload with complete CPU-reference pixel checks, plus instrumentation-overhead controls (per-pass timestamps add 7–55% wall time) and 50 selected Vulkan CTS cases (48 pass, 2 unsupported, 0 fail). No speculative driver change or macOS parity claim.
+
+### Metal comparator and graphics-only deployment staging
+[macOS comparator, thermal and staging](firefox/wsi-performance/macos-thermal-staging/) provides uncompiled native Metal source for the same four-pass workload, read-only idle/load/idle thermal evidence and a separately verified graphics-only Mesa package. No macOS measurement or physical KDE switch yet. Idle temperature sentinels are corroborated, protective cap remains in place.

@@ -1,0 +1,29 @@
+{
+  "idle_before": {
+    "samples": 6,
+    "valid_zone": 1,
+    "zone_min": 0,
+    "zone_max": 29884,
+    "zero_key_samples": 30,
+    "minus2849_key_samples": 30,
+    "valid_keys": 12
+  },
+  "gpu_load": {
+    "samples": 38,
+    "valid_zone": 37,
+    "zone_min": 0,
+    "zone_max": 38339,
+    "zero_key_samples": 6,
+    "minus2849_key_samples": 6,
+    "valid_keys": 444
+  },
+  "idle_after": {
+    "samples": 15,
+    "valid_zone": 1,
+    "zone_min": 0,
+    "zone_max": 38650,
+    "zero_key_samples": 84,
+    "minus2849_key_samples": 84,
+    "valid_keys": 12
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "graphics_only": {
+    "prefix": "/opt/m3-gpu-mesa-wsi2",
+    "hashes": {
+      "SHA256SUMS": "4380ac23e3f41cd56d3aa528415b65d17c3e2b7f9513bcf6955124fa0e4af3d9",
+      "lib/libgallium-26.3.0-devel.so": "dc649058213718633e372d40482e6cbe03caad43b3f0d1402c1de90c7c2a941a",
+      "lib/libvulkan_asahi.so": "0572e2cd20ceed32fc82ea92bff2e328d455b04ef0b2f1c214c86e891c0134b7",
+      "lib/asahi_icd.aarch64.json": "8fac346282625c2a7e3a8e974998e5e20f11f74495df187fccae6b45a1d8fbe9"
+    },
+    "video_driver_present": false,
+    "browser_present": false,
+    "renderer": "Apple M3 (G15G C0) Honeykrisp/Zink",
+    "frames": 120,
+    "wall_ms": 666.594,
+    "batch_gpu_ns": 632168041,
+    "checks": [
+      {
+        "pass_index": 0,
+        "pixels": 2073600,
+        "max_error": 0,
+        "bad_channels": 0,
+        "fnv": "e8e6f32d98861b25"
+      },
+      {
+        "pass_index": 1,
+        "pixels": 2073600,
+        "max_error": 0,
+        "bad_channels": 0,
+        "fnv": "183d7c5aef9baf65"
+      },
+      {
+        "pass_index": 2,
+        "pixels": 2073600,
+        "max_error": 0,
+        "bad_channels": 0,
+        "fnv": "3c8274e69ad24f9d"
+      },
+      {
+        "pass_index": 3,
+        "pixels": 2073600,
+        "max_error": 1,
+        "bad_channels": 0,
+        "fnv": "c3437ada7a42895d"
+      }
+    ],
+    "eglinfo_x11_unavailable": true,
+    "physical_kwin_switched": false
+  },
+  "macos": {
+    "status": "source prepared; SDK compilation and runtime not verified",
+    "same_device_required": true
+  },
+  "targeted_kernel_faults": false
+}
