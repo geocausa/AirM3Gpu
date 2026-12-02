@@ -1,0 +1,30 @@
+{
+  "1440": {
+    "frames": 180,
+    "matching": 180,
+    "cpu": {
+      "user_s": 4.295,
+      "system_s": 0.078,
+      "wall_s": 1.663
+    },
+    "hardware": {
+      "user_s": 2.721,
+      "system_s": 0.07,
+      "wall_s": 1.63
+    }
+  },
+  "4k": {
+    "frames": 180,
+    "matching": 180,
+    "cpu": {
+      "user_s": 8.608,
+      "system_s": 0.121,
+      "wall_s": 3.58
+    },
+    "hardware": {
+      "user_s": 6.292,
+      "system_s": 0.155,
+      "wall_s": 3.604
+    }
+  }
+}

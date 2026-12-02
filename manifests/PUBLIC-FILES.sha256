@@ -6,7 +6,7 @@ ff96607cb43a732d63150660cae231a52062231b74ba5d3ebdd3d3504d1d735b  ./.github/work
 30db0ea9165efe09f764dc10df89ac54e926f6d88f369a887c41d1d308439062  ./.github/workflows/e850-xcode15-v4r4-token-jumptable.yml
 d0a92f39d977033ae61d028b3484415892bf1518d36abbf2144514b2b2beba37  ./.github/workflows/e862-xcode16-v4r5-token-wire.yml
 a94f4741e619a496034a1cfd0c0149d93cb3f74c33e024d5d7c2023f4494c605  ./.gitignore
-5e0af172716ecb5a40ddf7e91f9f88eacfc0043126afa56566271391ad4610cd  ./README.md
+b290ea22eb8c29ce8fe8da577453884e62f28dd43a2ea4a5ee8ccef34197068d  ./README.md
 07684deb220b2f8e7ab78ebac9c33ea4e7af61c5642765c7ed48dbbf382aa61e  ./ci/e812_chunk_align_1544.c
 f54fb3fc1bc7897497025477b210ff34e75c52f7a1251889fe327785591ae51d  ./ci/e812_firstbyte_1544.c
 94d8f0305d7c9340ab8e2daa5ebe6956955f42171f88f6ea9467ff4e0b1f57af  ./ci/e812_firstbyte_sweep.c
@@ -246,6 +246,13 @@ d982ad61e098e550c8c26df3953219b5f66b5ad9c2bcdf6a6d3444e54bd16c6a  ./repro/fedora
 2d3948ba54fb3dafb0abb2c71bc01e112ebbb45dfafd12ddc6d6e5f3926c703b  ./repro/fedora-j615-20261202/tests/timestamp.cases
 3f5083da5829b0f6e29b1e96dfdb7e738ea15f1b68f1807da9495883657e7c11  ./repro/fedora-j615-20261202/tests/window-churn.py
 8845093c623c474da64296074516e2b2a4fc5faddd8ecfc19f79dbcdb1d93cff  ./repro/fedora-j615-20261202/tests/wsi-wayland.cases
+bd3f5d38ca67d0068fa7da9440a7011674534a67de6e028716333f125c03068a  ./repro/fedora-j615-avd-20261202/README.md
+04381cc36a6e5f73081aa6dacc5f123ed2bc44c625633a8f9f2532661e334aab  ./repro/fedora-j615-avd-20261202/SHA256SUMS
+3fdf2fd106a98aba1f7736ad9b2d75026164719c762296b41fc34bb686126a2d  ./repro/fedora-j615-avd-20261202/bind-vp9-only-reference.sh
+1b8b07d538f4ba77df68b4d43d9f1ae57a99661b5d53899362f78dc51fed8f74  ./repro/fedora-j615-avd-20261202/experimental/av1-reference-bounds.patch
+b6a86d185ea97eddfc57672bc761defb3c88c88066b3feae25d47d45518f5ef3  ./repro/fedora-j615-avd-20261202/experimental/test-av1-ref-validation.c
+af69b72d9dd3d769e80e8decf0dda073efdab3f44f6b33d08aadc59cfac0fc3b  ./repro/fedora-j615-avd-20261202/vp9-exact-summary.json
+fe85078d62e76a7bbaae22109a3d1790e0299aca80f03047a968ceb87662442f  ./repro/fedora-j615-avd-20261202/vp9-null-benchmark.json
 db42f14ba76582fc0017a196025523c462b522e6c28c227d8f54ed2502fc5920  ./research/g15/G15-23J220-CODEHEAP-BODY-MAPPING.md
 f7c442175d95fe33afe2c254b74345922ba210c23cc25f0e9c45bdcc684dd82b  ./research/g15/G15-23J220-COMPUTE-ABI.md
 76a4ea94444e9ae33d4fed200bc277cbaec6d3fd6d1af2e45df4936337a320ed  ./research/g15/G15-23J220-COMPUTE-REAL-DISPATCH-TRANSFER.md

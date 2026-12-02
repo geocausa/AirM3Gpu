@@ -1,0 +1,62 @@
+--- a/drivers/media/platform/apple/avd/avd-av1.c
++++ b/drivers/media/platform/apple/avd/avd-av1.c
+@@ -439,6 +439,31 @@
+ 	return diff;
+ }
+ 
++/* Intra pictures do not carry inter reference indices. V4L2 clients
++ * may leave those signed entries at -1. Reject invalid inter indices
++ * before any timestamp lookup or job construction. */
++static bool avd_av1_intra_frame(const struct v4l2_ctrl_av1_frame *frame)
++{
++	return frame->frame_type == V4L2_AV1_KEY_FRAME ||
++	       frame->frame_type == V4L2_AV1_INTRA_ONLY_FRAME;
++}
++
++static int avd_av1_validate_ref_indices(const struct v4l2_ctrl_av1_frame *frame)
++{
++	int i;
++
++	if (frame->primary_ref_frame > V4L2_AV1_REFS_PER_FRAME)
++		return -EINVAL;
++	if (avd_av1_intra_frame(frame))
++		return 0;
++	for (i = 0; i < V4L2_AV1_REFS_PER_FRAME; i++)
++		if (frame->ref_frame_idx[i] < 0 ||
++		    frame->ref_frame_idx[i] >= V4L2_AV1_TOTAL_REFS_PER_FRAME)
++			return -EINVAL;
++
++	return 0;
++}
++
+ static bool is_valid_ref_frame(struct avd_ctx *ctx, struct avd_av1_run *run,
+ 			       struct avd_decoded_buffer *dst, int mi_cols,
+ 			       int mi_rows,
+@@ -575,7 +600,7 @@
+ 	int ref_slot = 0;
+ 	int i, j;
+ 	/* point to the first index where the frames equal */
+-	for (i = 0; i < 6; i++) {
++	for (i = 0; !avd_av1_intra_frame(frame) && i < 6; i++) {
+ 		for (j = i + 1; j < 7; j++) {
+ 			if (frame->reference_frame_ts[frame->ref_frame_idx[i]] ==
+ 			    frame->reference_frame_ts[frame->ref_frame_idx[j]]) {
+@@ -802,7 +827,8 @@
+ 
+ 	push(AVD_HDR_FEAT_VP9, "feat_en");
+ 
+-	avd_select_refs(ctx, run, selected_refs);
++	if (!intra_only)
++		avd_select_refs(ctx, run, selected_refs);
+ 	set_ref_hints(ctx, run, selected_refs);
+ 
+ 	push(0, "");
+@@ -1136,6 +1162,8 @@
+ 	if (WARN_ON(!ctrl))
+ 		return -EINVAL;
+ 	run->frame = ctrl->p_cur.p;
++	if (avd_av1_validate_ref_indices(run->frame))
++		return -EINVAL;
+ 
+ 	ctrl = v4l2_ctrl_find(&ctx->ctrl_hdl,
+ 			      V4L2_CID_STATELESS_AV1_TILE_GROUP_ENTRY);
