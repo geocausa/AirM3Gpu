@@ -1,4 +1,4 @@
-aa7b0bfe3477c3e7f860ba056774bb76d82e2f82d5de65f3d394d9d02b3c9583  ./README.md
+93df5a3f9ab54031a4ce7d064befabed88907d3e6bf015883b26efb0bc7744b7  ./README.md
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./av1-va/qualification.json
@@ -74,6 +74,15 @@ f8fcba8df6f99670b7c1dfa37a63752c3b640039a268e420a639c3812fb6cd5a  ./firefox/wsi-
 984489f4dbc7e47f42451b90e4eeebea6ad4405f93125d50b5d289d6c4056a22  ./firefox/wsi-performance/pass-timing/query.cases
 82abb80fb2fe477e92aed0f7c80228d8115c51057e433a7576095ed5ae3b745b  ./firefox/wsi-performance/pass-timing/results.json
 65aa5612786f5026d9e1021b55f35323f12fd763ccc4b52047aa01230d125c9c  ./firefox/wsi-performance/pass-timing/subpass.cases
+279689c1480c096b66c7ce13360cb5bff41207153e8e57e1a332823e4ed43080  ./firefox/wsi-performance/physical-kde/91-m3-gpu-lab
+976760777dba0da7ebedb6d2ad6e31acba0a83596aa807556ee89fd3c6e10c53  ./firefox/wsi-performance/physical-kde/README.md
+d483d0c937bf92aa3996d9581d1979c2833d4d6561978bc80698c38d820b6056  ./firefox/wsi-performance/physical-kde/kde8-collect.sh
+8f0ea52fb09db573031d48a989f0229d3c9017ee815624ef7afb57de93039250  ./firefox/wsi-performance/physical-kde/kde8-load.sh
+da9235f2e68077246263d1440fc50878c168ed838f9c9c77c1022c44c65c1c99  ./firefox/wsi-performance/physical-kde/kwin-dispatch
+b25591ea610addcae284631dd2c1a372b8d0ff9472b3b99894576bec6be554c7  ./firefox/wsi-performance/physical-kde/m3-accelerated
+623cc9ed796e8002fcd5fae7729c9b657ad00f9b5172b02b85f9e0ad15bc3d70  ./firefox/wsi-performance/physical-kde/results.json
+73e30b880c2171c1e414740e762415dba3a8dfc3a0a8eeab792877dffe2a6ebc  ./firefox/wsi-performance/physical-kde/session-admit.sh
+6d95e3db94e13a0cb501325a31fec3dd666ca8c225cb37205f7c661f7a6ea04f  ./firefox/wsi-performance/physical-kde/session-dispatch.sh
 82e570b4d64bb9d8f08b6a5fc6b7bdad869c4e467b9a5a5976b16dde3d1fba54  ./firefox/wsi-performance/results.json
 69d222064ea9609680c13369b72f4dec3dfb7b6a47c086ab122e5fc45b168234  ./firefox/wsi-performance/timing.c
 50a4728729ec20c17048fb0ddef257b013aca767efac5dcb6e2334f42549f805  ./presentation/README.md

@@ -1,0 +1,36 @@
+#!/bin/sh
+if [ "$(id -u)" = 1000 ] && [ "$(uname -r)" = 7.3.4-m3-fedora734-port-probe ]; then
+  case " $(cat /proc/cmdline) " in
+    *" asahi.t8122_pstate_cap=1 "*|*" asahi.t8122_pstate_cap=8 "*)
+      # Retain the qualified compositor stack; newer client libraries are separate.
+      P=/home/workhorse/Projects/m3-gpu/build/mesa-glvnd-prefix
+      case " $(cat /proc/cmdline) " in
+        *" asahi.t8122_pstate_cap=8 m3_gpu_lab.wsi2=1 "*)
+          P=/opt/m3-gpu-mesa-wsi2
+        [ "$(sha256sum "$P/SHA256SUMS" | cut -d' ' -f1)" = 4380ac23e3f41cd56d3aa528415b65d17c3e2b7f9513bcf6955124fa0e4af3d9 ] &&
+        (cd "$P" && sha256sum -c SHA256SUMS --quiet) || exit 1
+          export LD_LIBRARY_PATH="$P/lib"
+          export LIBGL_DRIVERS_PATH="$P/lib/dri"
+          export GBM_BACKENDS_PATH="$P/lib/gbm"
+          export __EGL_VENDOR_LIBRARY_FILENAMES="$P/lib/50_mesa.json"
+          export __GLX_VENDOR_LIBRARY_NAME=mesa
+          export VK_DRIVER_FILES="$P/lib/asahi_icd.aarch64.json"
+          export MESA_LOADER_DRIVER_OVERRIDE=zink
+          export QSG_RHI_BACKEND=opengl
+          export PATH=/usr/local/libexec/m3-gpu-lab:$PATH
+          exec /usr/local/libexec/m3-gpu-lab/kwin_wayland_wrapper "$@" ;;
+      esac
+      [ -r "$P/lib/libEGL_mesa.so.0" ] && [ -r "$P/lib/libvulkan_asahi.so" ] || exit 1
+      export LD_LIBRARY_PATH="$P/lib"
+      export LIBGL_DRIVERS_PATH="$P/lib/dri"
+      export GBM_BACKENDS_PATH="$P/lib/gbm"
+      export __EGL_VENDOR_LIBRARY_FILENAMES="$P/share/glvnd/egl_vendor.d/50_mesa.json"
+      export __GLX_VENDOR_LIBRARY_NAME=mesa
+      export VK_DRIVER_FILES="$P/share/vulkan/icd.d/asahi_icd.aarch64.json"
+      export MESA_LOADER_DRIVER_OVERRIDE=zink
+      export QSG_RHI_BACKEND=opengl
+      export PATH=/usr/local/libexec/m3-gpu-lab:$PATH
+      exec /usr/local/libexec/m3-gpu-lab/kwin_wayland_wrapper "$@" ;;
+  esac
+fi
+exec /usr/bin/kwin_wayland_wrapper "$@"

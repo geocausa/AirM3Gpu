@@ -1,0 +1,35 @@
+{
+  "first_trial": {
+    "result": "rejected; automatic stock recovery verified",
+    "reason": "root-only mode0600 checksum manifest blocked unprivileged generator and KWin dispatcher",
+    "correction": "mode0644 root-owned unchanged contents; unprivileged full hash verification"
+  },
+  "retry": {
+    "result": "admitted",
+    "renderer": "Apple M3 G15G Honeykrisp/Zink",
+    "physical_size": [
+      2880,
+      1800
+    ],
+    "pixel_counts": [
+      1295880,
+      1296000,
+      1196535,
+      1196640
+    ],
+    "compute_values": 4096,
+    "compute_wrong": 0,
+    "render_clear_pixels": 256,
+    "render_wrong": 0,
+    "native_32s_rounds": 3188,
+    "concurrent_60s_rounds": 3086,
+    "valid_concurrent_thermal_samples": 194,
+    "peak_concurrent_die_mc": 49926,
+    "watchdog_countdown_refresh_pass": true,
+    "both_desktop_processes_paired_libraries": true
+  },
+  "stock_default_unchanged": true,
+  "avd_global_firmware_absent": true,
+  "perf_collector_duplicate_invocation": "second invocation refused existing directory; first native workload passed",
+  "macos_measured": false
+}

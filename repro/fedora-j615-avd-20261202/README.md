@@ -83,3 +83,6 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 
 ### Metal comparator and graphics-only deployment staging
 [macOS comparator, thermal and staging](firefox/wsi-performance/macos-thermal-staging/) provides uncompiled native Metal source for the same four-pass workload, read-only idle/load/idle thermal evidence and a separately verified graphics-only Mesa package. No macOS measurement or physical KDE switch yet. Idle temperature sentinels are corroborated, protective cap remains in place.
+
+### Physical KDE trial
+[One-shot physical KDE qualification](firefox/wsi-performance/physical-kde/) records the startup permissions failure, successful automatic stock recovery, corrected retry with hardware KWin/Plasma and full-resolution pixel pattern, 60s concurrent workload and watchdog admission. No persistent stock-default change. Video decoder remains separate.

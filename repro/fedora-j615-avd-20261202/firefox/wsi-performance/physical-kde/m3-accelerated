@@ -1,0 +1,29 @@
+#!/bin/sh
+# Use the validated client Mesa stack only during the isolated M3 candidate boot.
+if [ "$(id -u)" = 1000 ] && [ "$(uname -r)" = 7.3.4-m3-fedora734-port-probe ] && grep -Eq '(^| )asahi\.t8122_pstate_cap=8( |$)' /proc/cmdline; then
+  X=/home/workhorse/Projects/m3-gpu/build/zink-rp-clean-20261202/combined-prefix
+  case " $(cat /proc/cmdline) " in
+    *" m3_gpu_lab.wsi2=1 "*)
+      P=/opt/m3-gpu-mesa-wsi2
+        [ "$(sha256sum "$P/SHA256SUMS" | cut -d' ' -f1)" = 4380ac23e3f41cd56d3aa528415b65d17c3e2b7f9513bcf6955124fa0e4af3d9 ] &&
+        (cd "$P" && sha256sum -c SHA256SUMS --quiet) || exit 1
+      export LD_LIBRARY_PATH="$P/lib"
+      export LIBGL_DRIVERS_PATH="$P/lib/dri"
+      export GBM_BACKENDS_PATH="$P/lib/gbm"
+      export __EGL_VENDOR_LIBRARY_FILENAMES="$P/lib/50_mesa.json"
+      export __GLX_VENDOR_LIBRARY_NAME=mesa
+      export VK_DRIVER_FILES="$P/lib/asahi_icd.aarch64.json"
+      export MESA_LOADER_DRIVER_OVERRIDE=zink
+      export MOZ_ENABLE_WAYLAND=1
+      exec "$@" ;;
+  esac
+  export LD_LIBRARY_PATH="$X/lib"
+  export LIBGL_DRIVERS_PATH="$X/lib/dri"
+  export GBM_BACKENDS_PATH="$X/lib/gbm"
+  export __EGL_VENDOR_LIBRARY_FILENAMES="$X/share/glvnd/egl_vendor.d/50_mesa.json"
+  export __GLX_VENDOR_LIBRARY_NAME=mesa
+  export VK_DRIVER_FILES="$X/share/vulkan/icd.d/asahi_icd.aarch64.json"
+  export MESA_LOADER_DRIVER_OVERRIDE=zink
+  export MOZ_ENABLE_WAYLAND=1
+fi
+exec "$@"
