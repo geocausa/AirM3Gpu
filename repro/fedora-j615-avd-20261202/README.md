@@ -74,3 +74,6 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 
 ### M3-only WSI qualification
 [Refined patch and qualification](firefox/wsi-performance/m3-qualified/) supersede the broad experimental Honeykrisp exception with direct driver/vendor/T8122 scope and pinned Vulkan pair. Eight synchronization-path tests, independent compositor presentation, offline VP9/AV1, 36-window lifetime regression and matched installed GL score349->687 passed. Separate package wsi2; live KDE and stock recovery unchanged. Still not production-ready or a universal driver-ID contract.
+
+### Nested KDE and heavy-scene profiling
+[Nested compositor and terrain qualification](firefox/wsi-performance/kde-heavy-qualification/) records both Mesa stacks driving isolated nested KWin with the same accelerated client, 1188 presentations and 1616 checked swaps without discards/pixel errors. Heavy postprocessing resolution/effects controls identify the remaining complex-scene cost, not a new driver patch. Physical KWin and recovery unchanged.

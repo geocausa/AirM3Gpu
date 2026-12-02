@@ -1,0 +1,293 @@
+{
+  "nested": {
+    "baseline": {
+      "presented": 593,
+      "discarded": 0,
+      "presentations_per_s": 59.39833102730015,
+      "median_interval_ms": 16.6665,
+      "gaps_over25ms": 4,
+      "churn": {
+        "rounds": 6,
+        "windows": 12,
+        "paints": 809,
+        "swaps": 809,
+        "renderers": [
+          "zink Vulkan 1.4(Apple M3 (G15G C0) (MESA_HONEYKRISP))"
+        ],
+        "errors": [],
+        "counts": [
+          {
+            "window": 0,
+            "paints": 64,
+            "swaps": 64
+          },
+          {
+            "window": 1,
+            "paints": 65,
+            "swaps": 65
+          },
+          {
+            "window": 2,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 3,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 4,
+            "paints": 69,
+            "swaps": 69
+          },
+          {
+            "window": 5,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 6,
+            "paints": 67,
+            "swaps": 67
+          },
+          {
+            "window": 7,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 8,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 9,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 10,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 11,
+            "paints": 68,
+            "swaps": 68
+          }
+        ]
+      },
+      "heavy_fps": {
+        "desktop": 60,
+        "terrain": 51
+      },
+      "score": 54,
+      "client_communication_messages": 1
+    },
+    "candidate": {
+      "presented": 595,
+      "discarded": 0,
+      "presentations_per_s": 59.499220900774134,
+      "median_interval_ms": 16.667,
+      "gaps_over25ms": 3,
+      "churn": {
+        "rounds": 6,
+        "windows": 12,
+        "paints": 807,
+        "swaps": 807,
+        "renderers": [
+          "zink Vulkan 1.4(Apple M3 (G15G C0) (MESA_HONEYKRISP))"
+        ],
+        "errors": [],
+        "counts": [
+          {
+            "window": 0,
+            "paints": 65,
+            "swaps": 65
+          },
+          {
+            "window": 1,
+            "paints": 65,
+            "swaps": 65
+          },
+          {
+            "window": 2,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 3,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 4,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 5,
+            "paints": 68,
+            "swaps": 68
+          },
+          {
+            "window": 6,
+            "paints": 66,
+            "swaps": 66
+          },
+          {
+            "window": 7,
+            "paints": 67,
+            "swaps": 67
+          },
+          {
+            "window": 8,
+            "paints": 69,
+            "swaps": 69
+          },
+          {
+            "window": 9,
+            "paints": 69,
+            "swaps": 69
+          },
+          {
+            "window": 10,
+            "paints": 67,
+            "swaps": 67
+          },
+          {
+            "window": 11,
+            "paints": 67,
+            "swaps": 67
+          }
+        ]
+      },
+      "heavy_fps": {
+        "desktop": 60,
+        "terrain": 53
+      },
+      "score": 55,
+      "client_communication_messages": 0
+    }
+  },
+  "heavy": {
+    "off1080": {
+      "size": "1920x1080",
+      "offscreen_buffers": 3,
+      "scenes": [
+        {
+          "options": "duration=4",
+          "fps": 49,
+          "frame_ms": 20.427
+        },
+        {
+          "options": "bloom=false:duration=4",
+          "fps": 85,
+          "frame_ms": 11.795
+        },
+        {
+          "options": "duration=4:tilt-shift=false",
+          "fps": 61,
+          "frame_ms": 16.635
+        },
+        {
+          "options": "bloom=false:duration=4:tilt-shift=false",
+          "fps": 177,
+          "frame_ms": 5.679
+        }
+      ],
+      "valid_die_samples": 16,
+      "invalid_die_samples": 1,
+      "peak_die_c": 38.481
+    },
+    "off540": {
+      "size": "960x540",
+      "offscreen_buffers": 3,
+      "scenes": [
+        {
+          "options": "duration=4",
+          "fps": 67,
+          "frame_ms": 14.973
+        },
+        {
+          "options": "bloom=false:duration=4",
+          "fps": 102,
+          "frame_ms": 9.812
+        },
+        {
+          "options": "duration=4:tilt-shift=false",
+          "fps": 74,
+          "frame_ms": 13.608
+        },
+        {
+          "options": "bloom=false:duration=4:tilt-shift=false",
+          "fps": 228,
+          "frame_ms": 4.401
+        }
+      ],
+      "valid_die_samples": 17,
+      "invalid_die_samples": 0,
+      "peak_die_c": 38.66
+    },
+    "off1620": {
+      "size": "2880x1620",
+      "offscreen_buffers": 3,
+      "scenes": [
+        {
+          "options": "duration=4",
+          "fps": 38,
+          "frame_ms": 26.569
+        },
+        {
+          "options": "bloom=false:duration=4",
+          "fps": 54,
+          "frame_ms": 18.52
+        },
+        {
+          "options": "duration=4:tilt-shift=false",
+          "fps": 48,
+          "frame_ms": 21.002
+        },
+        {
+          "options": "bloom=false:duration=4:tilt-shift=false",
+          "fps": 125,
+          "frame_ms": 8.052
+        }
+      ],
+      "valid_die_samples": 17,
+      "invalid_die_samples": 0,
+      "peak_die_c": 42.094
+    },
+    "window1080": {
+      "size": "1920x1080",
+      "offscreen_buffers": null,
+      "scenes": [
+        {
+          "options": "duration=4",
+          "fps": 43,
+          "frame_ms": 23.616
+        },
+        {
+          "options": "bloom=false:duration=4",
+          "fps": 71,
+          "frame_ms": 14.22
+        },
+        {
+          "options": "duration=4:tilt-shift=false",
+          "fps": 51,
+          "frame_ms": 19.988
+        },
+        {
+          "options": "bloom=false:duration=4:tilt-shift=false",
+          "fps": 147,
+          "frame_ms": 6.827
+        }
+      ],
+      "valid_die_samples": 17,
+      "invalid_die_samples": 0,
+      "peak_die_c": 42.29
+    }
+  },
+  "targeted_kernel_faults": false
+}
