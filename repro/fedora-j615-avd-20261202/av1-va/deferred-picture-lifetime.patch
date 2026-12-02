@@ -1,0 +1,199 @@
+--- a/src/context.c
++++ b/src/context.c
+@@ -507,11 +507,17 @@
+ 	capture_buffer_cleanup(&ctx->captures[index]);
+ }
+ 
+-void v4l2r_flush_surface(struct v4l2r_surface *surface)
+-{
+-	if (surface && surface->ctx && surface->ctx->codec &&
+-	    surface->ctx->codec->flush)
+-		surface->ctx->codec->flush(surface->ctx, surface);
++VAStatus v4l2r_flush_surface(struct v4l2r_surface *surface)
++{
++	struct v4l2r_context *ctx = surface ? surface->ctx : NULL;
++	VAStatus status = VA_STATUS_SUCCESS;
++
++	if (ctx && ctx->codec && ctx->codec->flush) {
++		pthread_mutex_lock(&ctx->picture_mutex);
++		status = ctx->codec->flush(ctx, surface);
++		pthread_mutex_unlock(&ctx->picture_mutex);
++	}
++	return status;
+ }
+ 
+ VAStatus v4l2r_context_bind_surface(struct v4l2r_context *ctx,
+@@ -614,6 +620,7 @@
+ 	ctx->video_fd = -1;
+ 	ctx->media_fd = -1;
+ 	pthread_mutex_init(&ctx->mutex, NULL);
++	pthread_mutex_init(&ctx->picture_mutex, NULL);
+ 	for (unsigned int i = 0; i < V4L2R_OUTPUT_BUFFERS; i++)
+ 		ctx->output[i].request_fd = -1;
+ 
+@@ -784,11 +791,22 @@
+ 	enum v4l2_buf_type type;
+ 	unsigned int iter = 0;
+ 	struct v4l2r_surface *surface;
++	VAStatus drain_status = VA_STATUS_SUCCESS;
+ 
+ 	ctx = V4L2R_CONTEXT_GET(drv, context_id);
+ 	if (!ctx)
+ 		return VA_STATUS_ERROR_INVALID_CONTEXT;
+ 
++	/* A client can destroy its decode context before downstream consumers
++	 * read the final deferred AV1 picture. Submit it before STREAMOFF
++	 * and before detaching its surfaces. */
++	if (ctx->video_fd >= 0 && ctx->codec_priv && ctx->codec &&
++	    ctx->codec->flush) {
++		pthread_mutex_lock(&ctx->picture_mutex);
++		v4l2r_trace("drain deferred picture before context destruction\n");
++		drain_status = ctx->codec->flush(ctx, NULL);
++		pthread_mutex_unlock(&ctx->picture_mutex);
++	}
+ 	if (ctx->video_fd >= 0 && ctx->streaming) {
+ 		v4l2r_wait_completed(ctx, ctx->submitted);
+ 
+@@ -824,18 +842,19 @@
+ 	if (ctx->codec && ctx->codec->uninit && ctx->codec_priv)
+ 		ctx->codec->uninit(ctx);
+ 	free(ctx->codec_priv);
++	pthread_mutex_destroy(&ctx->picture_mutex);
+ 	pthread_mutex_destroy(&ctx->mutex);
+ 
+ 	pthread_mutex_lock(&drv->mutex);
+ 	v4l2r_handles_free(&drv->contexts, context_id);
+ 	pthread_mutex_unlock(&drv->mutex);
+ 
+-	return VA_STATUS_SUCCESS;
++	return drain_status;
+ }
+ 
+ /* --- picture level entrypoints --- */
+ 
+-VAStatus v4l2r_BeginPicture(VADriverContextP va_ctx, VAContextID context_id,
++static VAStatus picture_BeginPicture(VADriverContextP va_ctx, VAContextID context_id,
+ 			    VASurfaceID render_target)
+ {
+ 	struct v4l2r_driver *drv = v4l2r_driver(va_ctx);
+@@ -868,7 +887,7 @@
+ 	return VA_STATUS_SUCCESS;
+ }
+ 
+-VAStatus v4l2r_RenderPicture(VADriverContextP va_ctx, VAContextID context_id,
++static VAStatus picture_RenderPicture(VADriverContextP va_ctx, VAContextID context_id,
+ 			     VABufferID *buffers, int num_buffers)
+ {
+ 	struct v4l2r_driver *drv = v4l2r_driver(va_ctx);
+@@ -897,7 +916,7 @@
+ 	return VA_STATUS_SUCCESS;
+ }
+ 
+-VAStatus v4l2r_EndPicture(VADriverContextP va_ctx, VAContextID context_id)
++static VAStatus picture_EndPicture(VADriverContextP va_ctx, VAContextID context_id)
+ {
+ 	struct v4l2r_driver *drv = v4l2r_driver(va_ctx);
+ 	struct v4l2r_context *ctx;
+@@ -918,3 +937,45 @@
+ 
+ 	return status;
+ }
++
++VAStatus v4l2r_BeginPicture(VADriverContextP va_ctx, VAContextID context_id, VASurfaceID render_target)
++{
++	struct v4l2r_context *ctx = V4L2R_CONTEXT_GET(v4l2r_driver(va_ctx), context_id);
++	VAStatus status;
++	if (!ctx)
++		return VA_STATUS_ERROR_INVALID_CONTEXT;
++	if (!ctx->codec || !ctx->codec->flush)
++		return picture_BeginPicture(va_ctx, context_id, render_target);
++	pthread_mutex_lock(&ctx->picture_mutex);
++	status = picture_BeginPicture(va_ctx, context_id, render_target);
++	pthread_mutex_unlock(&ctx->picture_mutex);
++	return status;
++}
++
++VAStatus v4l2r_RenderPicture(VADriverContextP va_ctx, VAContextID context_id, VABufferID *buffers, int num_buffers)
++{
++	struct v4l2r_context *ctx = V4L2R_CONTEXT_GET(v4l2r_driver(va_ctx), context_id);
++	VAStatus status;
++	if (!ctx)
++		return VA_STATUS_ERROR_INVALID_CONTEXT;
++	if (!ctx->codec || !ctx->codec->flush)
++		return picture_RenderPicture(va_ctx, context_id, buffers, num_buffers);
++	pthread_mutex_lock(&ctx->picture_mutex);
++	status = picture_RenderPicture(va_ctx, context_id, buffers, num_buffers);
++	pthread_mutex_unlock(&ctx->picture_mutex);
++	return status;
++}
++
++VAStatus v4l2r_EndPicture(VADriverContextP va_ctx, VAContextID context_id)
++{
++	struct v4l2r_context *ctx = V4L2R_CONTEXT_GET(v4l2r_driver(va_ctx), context_id);
++	VAStatus status;
++	if (!ctx)
++		return VA_STATUS_ERROR_INVALID_CONTEXT;
++	if (!ctx->codec || !ctx->codec->flush)
++		return picture_EndPicture(va_ctx, context_id);
++	pthread_mutex_lock(&ctx->picture_mutex);
++	status = picture_EndPicture(va_ctx, context_id);
++	pthread_mutex_unlock(&ctx->picture_mutex);
++	return status;
++}
+--- a/src/surface.c
++++ b/src/surface.c
+@@ -169,7 +169,9 @@
+ 		return VA_STATUS_ERROR_INVALID_SURFACE;
+ 
+ 	/* A frame held back for reordering reports rendering until submitted. */
+-	v4l2r_flush_surface(surface);
++	VAStatus flush_status = v4l2r_flush_surface(surface);
++	if (flush_status != VA_STATUS_SUCCESS)
++		return flush_status;
+ 
+ 	if (surface->ctx && surface->capture_index >= 0 &&
+ 	    surface->status == VASurfaceRendering)
+@@ -254,9 +256,9 @@
+  */
+ VAStatus v4l2r_surface_ready(struct v4l2r_surface *surface)
+ {
+-	VAStatus status;
+-
+-	v4l2r_flush_surface(surface);
++	VAStatus status = v4l2r_flush_surface(surface);
++	if (status != VA_STATUS_SUCCESS)
++		return status;
+ 
+ 	if (!surface->ctx || surface->capture_index < 0)
+ 		return VA_STATUS_SUCCESS;
+@@ -616,7 +618,9 @@
+ 	 * conversion) to finish so a consumer that does not vaSyncSurface()
+ 	 * itself (e.g. --vo=dmabuf-wayland) cannot read a partially decoded
+ 	 * frame. No-op for unbound or already-idle surfaces. */
+-	v4l2r_surface_ready(surface);
++	status = v4l2r_surface_ready(surface);
++	if (status != VA_STATUS_SUCCESS)
++		return status;
+ 
+ 	status = v4l2r_surface_prepare(drv, surface, false);
+ 	if (status != VA_STATUS_SUCCESS)
+--- a/src/v4l2_request.h
++++ b/src/v4l2_request.h
+@@ -264,6 +264,8 @@
+ 	struct v4l2r_capture_buffer captures[V4L2R_MAX_CAPTURE_BUFFERS];
+ 	unsigned int nb_captures;
+ 
++	/* Serializes deferred codec state and picture assembly against readers. */
++	pthread_mutex_t picture_mutex;
+ 	struct v4l2r_picture pic;
+ 	bool in_picture;
+ 
+@@ -274,7 +276,7 @@
+ 
+ /* Submit any decode a codec is holding back for this surface (no-op unless
+  * the surface belongs to a context whose codec defers submission). */
+-void v4l2r_flush_surface(struct v4l2r_surface *surface);
++VAStatus v4l2r_flush_surface(struct v4l2r_surface *surface);
+ 
+ struct v4l2r_driver {
+ 	struct v4l2r_handles configs;

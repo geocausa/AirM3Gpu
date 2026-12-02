@@ -1,4 +1,9 @@
-45241e44b2efc628108ef072980c982bf672ee93bc72b9bb2280328819aaf0e2  ./README.md
+cfb8813b5f9aee3668d523ac3486881cd8de779ec75a22e35ade136a0a6d9eff  ./README.md
+6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./av1-va/README.md
+caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./av1-va/deferred-picture-lifetime.patch
+e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./av1-va/qualification.json
+8f5d9f085513c80b0dc88edadd5ab3f94db110ca5b9185df8bb5b58a27bcc545  ./av1-va/source-hashes.json
+f4ec226e15f39e3ab65c76ad2862649102357fee60bc13e06437f9b5f5cfe5b9  ./av1-va/wayland-av1-test.py
 3fdf2fd106a98aba1f7736ad9b2d75026164719c762296b41fc34bb686126a2d  ./bind-vp9-only-reference.sh
 1b8b07d538f4ba77df68b4d43d9f1ae57a99661b5d53899362f78dc51fed8f74  ./experimental/av1-reference-bounds.patch
 d3fdcfefecd639e1758137b44ce2a56724b1e5b6136a470f6bea1771ac03f4c2  ./experimental/av1-va-timing-controls.json

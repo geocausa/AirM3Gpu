@@ -246,8 +246,13 @@ d982ad61e098e550c8c26df3953219b5f66b5ad9c2bcdf6a6d3444e54bd16c6a  ./repro/fedora
 2d3948ba54fb3dafb0abb2c71bc01e112ebbb45dfafd12ddc6d6e5f3926c703b  ./repro/fedora-j615-20261202/tests/timestamp.cases
 3f5083da5829b0f6e29b1e96dfdb7e738ea15f1b68f1807da9495883657e7c11  ./repro/fedora-j615-20261202/tests/window-churn.py
 8845093c623c474da64296074516e2b2a4fc5faddd8ecfc19f79dbcdb1d93cff  ./repro/fedora-j615-20261202/tests/wsi-wayland.cases
-45241e44b2efc628108ef072980c982bf672ee93bc72b9bb2280328819aaf0e2  ./repro/fedora-j615-avd-20261202/README.md
-f6ac01e4e7b74d055d340e56b39e5a1c0a96e8602ccacfb4795df0fdb8c1c765  ./repro/fedora-j615-avd-20261202/SHA256SUMS
+cfb8813b5f9aee3668d523ac3486881cd8de779ec75a22e35ade136a0a6d9eff  ./repro/fedora-j615-avd-20261202/README.md
+368d6c733fea405e644abda00573e5826e94fc30a1b4c4aa1624b47e9efa15d8  ./repro/fedora-j615-avd-20261202/SHA256SUMS
+6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./repro/fedora-j615-avd-20261202/av1-va/README.md
+caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./repro/fedora-j615-avd-20261202/av1-va/deferred-picture-lifetime.patch
+e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./repro/fedora-j615-avd-20261202/av1-va/qualification.json
+8f5d9f085513c80b0dc88edadd5ab3f94db110ca5b9185df8bb5b58a27bcc545  ./repro/fedora-j615-avd-20261202/av1-va/source-hashes.json
+f4ec226e15f39e3ab65c76ad2862649102357fee60bc13e06437f9b5f5cfe5b9  ./repro/fedora-j615-avd-20261202/av1-va/wayland-av1-test.py
 3fdf2fd106a98aba1f7736ad9b2d75026164719c762296b41fc34bb686126a2d  ./repro/fedora-j615-avd-20261202/bind-vp9-only-reference.sh
 1b8b07d538f4ba77df68b4d43d9f1ae57a99661b5d53899362f78dc51fed8f74  ./repro/fedora-j615-avd-20261202/experimental/av1-reference-bounds.patch
 d3fdcfefecd639e1758137b44ce2a56724b1e5b6136a470f6bea1771ac03f4c2  ./repro/fedora-j615-avd-20261202/experimental/av1-va-timing-controls.json
