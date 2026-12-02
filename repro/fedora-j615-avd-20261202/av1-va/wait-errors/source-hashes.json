@@ -1,0 +1,14 @@
+{
+  "src/context.c": {
+    "before": "5e8dca0ef3ea55cdcf4eef98c6594d9784d8244c183d977c2449a4caa7891768",
+    "after": "7dcb6d08bf10ed6c071dd76bdcf95113a54521d72937348c4d447cfc8a755a8c"
+  },
+  "src/decode.c": {
+    "before": "1fc3eb242315f720af1d70a96fe50726445295c6b8fa9f601d288c78365ea4fe",
+    "after": "1a84c70c84c473517b5b6b59b2e492b241e566f9cba2cde39dbe70ffa6da38bb"
+  },
+  "src/surface.c": {
+    "before": "b9c62c03a34ef9e34668531b2105cf18852a5fb8cbd9fccfe1aec5ad11c98f75",
+    "after": "55bda1d552442d98f4d9f1fe47c007eb0277c5898a3be218faa28738286c2d2b"
+  }
+}

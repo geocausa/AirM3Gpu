@@ -1,0 +1,6 @@
+VIDEO /dev/video2 driver=avd caps=04204000 allowed=1
+VIDEO /dev/video1 driver=apple-isp caps=04200001 allowed=0
+VIDEO /dev/video0 driver=apple-msr caps=04204000 allowed=1
+UEVENT /sys/dev/char/81:2/uevent
+MEDIA /dev/media1 allowed=1
+MEDIA /dev/media0 allowed=0

@@ -51,3 +51,7 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 ## AV1 VA-API follow-up (13:47 GMT)
 
 [Deferred picture lifetime correction](av1-va/) fixes the original frame0/1 and final-frame errors. 1272/1272 AV1 frame matches (including 4K60 and 720p10-bit), 690/690 VP9 regression. AV1 decode-only 4K median125.65fps vs software58.14fps on new fixture. Direct Wayland 30-second AV1 diagnostic delivered1800/rendered1799 with QoS feedback disabled; normal QoS still drops frames upstream. Original VP9-only runtime restored after trials, no production AV1 or Firefox deployment claim.
+
+## Additional fail-closed wait and Firefox qualification preparation (14:16 GMT)
+
+[Wait-error propagation candidate](av1-va/wait-errors/) builds and passes extracted-function mock tests; not yet physically tested. [Sandbox qualification harness](firefox/sandbox-qualification/) has a passing live topology-selection model and synthetic evidence-checker controls; actual browser compile/runtime testing still pending. Existing VP9-only runtime retained. No claim of full lifetime correctness.
