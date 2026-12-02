@@ -1,0 +1,16 @@
+--- a/security/sandbox/linux/SandboxFilter.cpp
++++ b/security/sandbox/linux/SandboxFilter.cpp
+@@ -2151,6 +2151,13 @@
+ 
+   ResultExpr EvaluateSyscall(int sysno) const override {
+     switch (sysno) {
++#ifdef DESKTOP
++      // Zink and Honeykrisp use sysconf(_SC_PHYS_PAGES) for heap sizing.
++      // Like the content policy, permit this read-only system information
++      // query in RDD, without relaxing file or device access.
++      case __NR_sysinfo:
++        return Allow();
++#endif
+       case __NR_getrusage:
+         return Allow();
+ 

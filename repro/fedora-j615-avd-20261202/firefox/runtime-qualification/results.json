@@ -1,0 +1,246 @@
+{
+  "sandbox-runtime-4": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 1,
+        "elapsed_seconds": 3.0050146039993706,
+        "rdd_active_samples": 17
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 601,
+        "dropped": 17,
+        "elapsed_seconds": 10.00678507199882,
+        "rdd_active_samples": 60
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 301,
+        "dropped": 16,
+        "elapsed_seconds": 5.004021627000839,
+        "rdd_active_samples": 28
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.0048021219990915,
+        "rdd_active_samples": 27
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "slow_fallbacks": 0,
+    "avd_open_vp9": 3,
+    "avd_open_av1": 0,
+    "active_samples": 150,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "sandbox-runtime-5": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 0,
+        "elapsed_seconds": 3.0041773630000534,
+        "rdd_active_samples": 16
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 1801,
+        "dropped": 9,
+        "elapsed_seconds": 30.009556619999785,
+        "rdd_active_samples": 165
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 301,
+        "dropped": 14,
+        "elapsed_seconds": 5.004028915998788,
+        "rdd_active_samples": 28
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.003012047000084,
+        "rdd_active_samples": 28
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "slow_fallbacks": 0,
+    "avd_open_vp9": 3,
+    "avd_open_av1": 0,
+    "active_samples": 254,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "sandbox-runtime-av1": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 0,
+        "elapsed_seconds": 3.0046110009989206,
+        "rdd_active_samples": 18
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 601,
+        "dropped": 58,
+        "elapsed_seconds": 10.012847268999394,
+        "rdd_active_samples": 40
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 288,
+        "dropped": 138,
+        "elapsed_seconds": 5.003564819999156,
+        "rdd_active_samples": 0
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 300,
+        "dropped": 4,
+        "elapsed_seconds": 5.006471068998508,
+        "rdd_active_samples": 28
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 1,
+    "slow_fallbacks": 1,
+    "avd_open_vp9": 0,
+    "avd_open_av1": 3,
+    "active_samples": 101,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "sandbox-runtime-av1-rolling": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 0,
+        "elapsed_seconds": 3.007784338999045,
+        "rdd_active_samples": 18
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 599,
+        "dropped": 18,
+        "elapsed_seconds": 10.007258125999215,
+        "rdd_active_samples": 57
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 299,
+        "dropped": 13,
+        "elapsed_seconds": 5.0053527540003415,
+        "rdd_active_samples": 31
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 300,
+        "dropped": 3,
+        "elapsed_seconds": 5.005088805999549,
+        "rdd_active_samples": 30
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "slow_fallbacks": 0,
+    "avd_open_vp9": 0,
+    "avd_open_av1": 3,
+    "active_samples": 153,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "sandbox-runtime-vp9-final": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 0,
+        "elapsed_seconds": 3.007526720999522,
+        "rdd_active_samples": 17
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 1801,
+        "dropped": 11,
+        "elapsed_seconds": 30.006614022000576,
+        "rdd_active_samples": 182
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 301,
+        "dropped": 17,
+        "elapsed_seconds": 5.006185206000737,
+        "rdd_active_samples": 30
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.005275510999127,
+        "rdd_active_samples": 29
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "slow_fallbacks": 0,
+    "avd_open_vp9": 3,
+    "avd_open_av1": 0,
+    "active_samples": 278,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "final_binary_sha256": {
+    "firefox": "2c454e76117363a16123f981ff9b4189fdbf31d760db37eeabfd2ece1ed0c6b1",
+    "libxul.so": "076149e5bd6aef7dcf35c7cc8f00f61fcfbc5176589a5cd30a9bbd7c06970d47",
+    "libmozsandbox.so": "d74b87dc3153ea53775cf1b827fd54cf35d66fee4319aec03397b44b8ec28e1b"
+  },
+  "wait_error_candidate_exact_frames": {
+    "VP9": 690,
+    "AV1": 486
+  }
+}

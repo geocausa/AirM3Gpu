@@ -1,0 +1,64 @@
+--- a/dom/media/platforms/ffmpeg/FFmpegDecodeStats.cpp
++++ b/dom/media/platforms/ffmpeg/FFmpegDecodeStats.cpp
+@@ -16,7 +16,18 @@
+ void FFmpegDecodeStats::DecodeStart() { mDecodeStart = TimeStamp::Now(); }
+ 
+ bool FFmpegDecodeStats::IsDecodingSlow() const {
+-  return mDecodedFramesLate > kMaxLateDecodedFrames;
++  return mDecodedFramesLate > kMaxLateDecodedFrames &&
++         mRecentFrameDuration > 0.0 &&
++         mRecentDecodeTime > mRecentFrameDuration;
++}
++
++void FFmpegDecodeStats::AddRecentSample(double aDecodeTime,
++                                        double aFrameDuration) {
++  auto& sample = mRecentSamples[mRecentNext];
++  mRecentDecodeTime += aDecodeTime - sample.mDecodeTime;
++  mRecentFrameDuration += aFrameDuration - sample.mFrameDuration;
++  sample = {aDecodeTime, aFrameDuration};
++  mRecentNext = (mRecentNext + 1) % kRecentSamples;
+ }
+ 
+ void FFmpegDecodeStats::UpdateDecodeTimes(int64_t aDuration) {
+@@ -32,6 +43,7 @@
+ 
+   mAverageFrameDuration.insert(frameDuration);
+   mAverageFrameDecodeTime.insert(decodeTime);
++  AddRecentSample(decodeTime, frameDuration);
+ 
+   FFMPEGV_LOG(
+       "Frame decode takes {:.2f} ms average decode time {:.2f} ms frame "
+--- a/dom/media/platforms/ffmpeg/FFmpegDecodeStats.h
++++ b/dom/media/platforms/ffmpeg/FFmpegDecodeStats.h
+@@ -17,7 +17,8 @@
+ // Tracks per-frame decode timing and detects sustained slow decoding.
+ // A decoder is considered "slow" when more than kMaxLateDecodedFrames frames
+ // have decoded slower than both the current frame duration and the running
+-// average frame duration.
++// average frame duration, and the recent aggregate decode time exceeds
++// the recent frame-duration budget.
+ class FFmpegDecodeStats {
+  public:
+   void DecodeStart();
+@@ -32,6 +33,21 @@
+   CumulativeAverage<double> mAverageFrameDuration;    // in milliseconds
+   CumulativeAverage<double> mAverageFrameDecodeTime;  // in milliseconds
+ 
++  // The lifetime averages above are useful for logging, but a bursty
++  // hardware decoder can accumulate isolated late frames despite meeting
++  // throughput. Compare the bounded recent work and media-time budgets
++  // before treating those late frames as sustained slowness.
++  static constexpr uint32_t kRecentSamples = 64;
++  struct DecodeSample {
++    double mDecodeTime = 0.0;
++    double mFrameDuration = 0.0;
++  };
++  DecodeSample mRecentSamples[kRecentSamples];
++  uint32_t mRecentNext = 0;
++  double mRecentDecodeTime = 0.0;
++  double mRecentFrameDuration = 0.0;
++  void AddRecentSample(double aDecodeTime, double aFrameDuration);
++
+   // How many frames is decoded behind its pts time, i.e. video decode lags.
+   uint32_t mDecodedFramesLate = 0;
+ 

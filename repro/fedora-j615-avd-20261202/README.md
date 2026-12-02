@@ -55,3 +55,7 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 ## Additional fail-closed wait and Firefox qualification preparation (14:16 GMT)
 
 [Wait-error propagation candidate](av1-va/wait-errors/) builds and passes extracted-function mock tests; not yet physically tested. [Sandbox qualification harness](firefox/sandbox-qualification/) has a passing live topology-selection model and synthetic evidence-checker controls; actual browser compile/runtime testing still pending. Existing VP9-only runtime retained. No claim of full lifetime correctness.
+
+## Sandboxed Firefox physical qualification (15:07 GMT)
+
+[Runtime results and two additional Firefox research patches](firefox/runtime-qualification/) document successful hardware VP9 and AV1 playback with RDD filtering intact, exact decoder handles, explicit camera controller denial, and zero software fallback on final combined candidate. AV1 false-slow fallback corrected via a rolling budget gate. Wait-error VA patch now physically tested 690/690 VP9 and 486/486 AV1 exact frames. Scope: isolated generated local media, not a production browser or full conformance/security qualification. Original VP9-only runtime restored; no permanent browser or AV1 install.

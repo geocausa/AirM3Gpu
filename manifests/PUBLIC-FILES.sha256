@@ -246,8 +246,8 @@ d982ad61e098e550c8c26df3953219b5f66b5ad9c2bcdf6a6d3444e54bd16c6a  ./repro/fedora
 2d3948ba54fb3dafb0abb2c71bc01e112ebbb45dfafd12ddc6d6e5f3926c703b  ./repro/fedora-j615-20261202/tests/timestamp.cases
 3f5083da5829b0f6e29b1e96dfdb7e738ea15f1b68f1807da9495883657e7c11  ./repro/fedora-j615-20261202/tests/window-churn.py
 8845093c623c474da64296074516e2b2a4fc5faddd8ecfc19f79dbcdb1d93cff  ./repro/fedora-j615-20261202/tests/wsi-wayland.cases
-ee526e43212aa75101271f33e3babaca30e2e103b79937b82fe6a1da35be687a  ./repro/fedora-j615-avd-20261202/README.md
-2d9751edb30d8f965e0cec532a27d5d21f179833de84215ec1ebae7825974368  ./repro/fedora-j615-avd-20261202/SHA256SUMS
+db6b0ccc61fba39c2db2e4e99617ae321dc20c3996f8a47881ca08c92f7bef92  ./repro/fedora-j615-avd-20261202/README.md
+a082087da67a0e205abe009aaf33b2e1933e93b623f8b12f88810f007787686c  ./repro/fedora-j615-avd-20261202/SHA256SUMS
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./repro/fedora-j615-avd-20261202/av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./repro/fedora-j615-avd-20261202/av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./repro/fedora-j615-avd-20261202/av1-va/qualification.json
@@ -264,6 +264,12 @@ d3fdcfefecd639e1758137b44ce2a56724b1e5b6136a470f6bea1771ac03f4c2  ./repro/fedora
 b57dc82f31a778ed72ee00a66922b677e6d9d1ad1089278722f9eef2b27d0496  ./repro/fedora-j615-avd-20261202/experimental/gst-av1-compare.py
 b6a86d185ea97eddfc57672bc761defb3c88c88066b3feae25d47d45518f5ef3  ./repro/fedora-j615-avd-20261202/experimental/test-av1-ref-validation.c
 59d1241e1eb19d2d5cf82a7ea497ffe70c00b5bd42baafe785a2545b0c895f83  ./repro/fedora-j615-avd-20261202/firefox/README.md
+24e18f3cc3bbc8bf6b552cc12bec8810672e8992d51bc1b82a3c33990936db04  ./repro/fedora-j615-avd-20261202/firefox/runtime-qualification/README.md
+b6dac4b36432a7302d985f472f64f91ed76cfa89ee365ea5203d2442f1258010  ./repro/fedora-j615-avd-20261202/firefox/runtime-qualification/av1-timing-replay.csv
+99be8e9deea8fe01983b84d80dcef5930dadbc7dfed1f75ca7c3c1508cf4764d  ./repro/fedora-j615-avd-20261202/firefox/runtime-qualification/rdd-sysinfo.patch
+c64b95f384e5bdb8fd848fb67bd79d35bf08f6b78e7fcc5eb54e2ccd69244d28  ./repro/fedora-j615-avd-20261202/firefox/runtime-qualification/replay-result.txt
+920f3274b1c988e5a70a1da24923cb9bed8e903b1143439206832e1cbc9f1b7b  ./repro/fedora-j615-avd-20261202/firefox/runtime-qualification/results.json
+2cba925151979f984b2ea7f0513667b950e60c27224a44c751ec6d72cad2b7f5  ./repro/fedora-j615-avd-20261202/firefox/runtime-qualification/rolling-decode-budget.patch
 8498b676f20d186ede7f6b59e06516060376c6ce8e602d042f68143465c1e010  ./repro/fedora-j615-avd-20261202/firefox/sandbox-qualification/README.md
 8da68114bcde2a5124a86331659afdf27930102de5f98f9d89bc4345d79f931e  ./repro/fedora-j615-avd-20261202/firefox/sandbox-qualification/check-evidence.py
 ea0d9040b1d313a858f3161c34e99465b09637f2ae607cf24d621f2b1e5f747d  ./repro/fedora-j615-avd-20261202/firefox/sandbox-qualification/index.html

@@ -1,0 +1,1 @@
+410 observed frames; original fallback=410; candidate fallback=None; sustained slow and degraded-stream controls passed
