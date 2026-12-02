@@ -1,0 +1,340 @@
+{
+  "low_overhead": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 1,
+        "elapsed_seconds": 3.0049317850007355,
+        "callbacks": {
+          "video": {
+            "count": 73,
+            "first": 1634.54,
+            "last": 4551.54,
+            "gaps": 72,
+            "sum": 2917,
+            "max": 83
+          },
+          "animation": {
+            "count": 178,
+            "first": 1601.54,
+            "last": 4584.54,
+            "gaps": 2,
+            "sum": 2983,
+            "max": 33
+          },
+          "presented": 130,
+          "missed": 17,
+          "visibility": "visible",
+          "focused": true
+        },
+        "video_callback_hz": 24.6828933836133,
+        "animation_callback_hz": 59.33623868588669
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 900,
+        "dropped": 7,
+        "elapsed_seconds": 15.005398901999797,
+        "callbacks": {
+          "video": {
+            "count": 374,
+            "first": 5017.54,
+            "last": 20001.54,
+            "gaps": 372,
+            "sum": 14984,
+            "max": 67
+          },
+          "animation": {
+            "count": 895,
+            "first": 5009.34,
+            "last": 20001.54,
+            "gaps": 6,
+            "sum": 14992.2,
+            "max": 34
+          },
+          "presented": 1048,
+          "missed": 525,
+          "visibility": "visible",
+          "focused": true
+        },
+        "video_callback_hz": 24.893219434063,
+        "animation_callback_hz": 59.63100812422459
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 900,
+        "dropped": 2,
+        "elapsed_seconds": 15.004660980999688,
+        "callbacks": {
+          "video": {
+            "count": 372,
+            "first": 20401.54,
+            "last": 35367.54,
+            "gaps": 371,
+            "sum": 14966,
+            "max": 84
+          },
+          "animation": {
+            "count": 898,
+            "first": 20401.54,
+            "last": 35384.54,
+            "gaps": 2,
+            "sum": 14983,
+            "max": 34
+          },
+          "presented": 1970,
+          "missed": 527,
+          "visibility": "visible",
+          "focused": true
+        },
+        "video_callback_hz": 24.78952291861553,
+        "animation_callback_hz": 59.86785023026096
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.004229367999869,
+        "callbacks": {
+          "video": {
+            "count": 123,
+            "first": 36134.54,
+            "last": 41067.54,
+            "gaps": 122,
+            "sum": 4933,
+            "max": 67
+          },
+          "animation": {
+            "count": 302,
+            "first": 36100.7,
+            "last": 41101.54,
+            "gaps": 0,
+            "sum": 5000.840000000004,
+            "max": 17
+          },
+          "presented": 2136,
+          "missed": 26,
+          "visibility": "visible",
+          "focused": true
+        },
+        "video_callback_hz": 24.73140077032232,
+        "animation_callback_hz": 60.18988809879936
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0
+  },
+  "hw_control": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 240,
+        "dropped": 0,
+        "elapsed_seconds": 8.005502146999788,
+        "callbacks": {
+          "video": {
+            "count": 198,
+            "first": 1642.7,
+            "last": 9575.7,
+            "gaps": 196,
+            "sum": 7933.000000000001,
+            "max": 100
+          },
+          "animation": {
+            "count": 478,
+            "first": 1608.7,
+            "last": 9592.7,
+            "gaps": 2,
+            "sum": 7984.000000000001,
+            "max": 34
+          },
+          "presented": 279,
+          "missed": 41,
+          "visibility": "visible",
+          "focused": true
+        },
+        "video_callback_hz": 24.832976175469554,
+        "animation_callback_hz": 59.7444889779559
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 1,
+    "software_initializations": 0
+  },
+  "sw_control": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 240,
+        "dropped": 1,
+        "elapsed_seconds": 8.007303659000172,
+        "callbacks": {
+          "video": {
+            "count": 199,
+            "first": 1573.46,
+            "last": 9556.46,
+            "gaps": 197,
+            "sum": 7982.999999999999,
+            "max": 88.80000000000109
+          },
+          "animation": {
+            "count": 475,
+            "first": 1573.46,
+            "last": 9556.46,
+            "gaps": 2,
+            "sum": 7982.999999999999,
+            "max": 88.80000000000109
+          },
+          "presented": 288,
+          "missed": 50,
+          "visibility": "visible",
+          "focused": true
+        },
+        "video_callback_hz": 24.802705749718154,
+        "animation_callback_hz": 59.3761743705374
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 0,
+    "software_initializations": 1
+  },
+  "native_benchmark": {
+    "vk1080": {
+      "score": 694,
+      "previous": 689,
+      "change_pct": 0.7256894049346929,
+      "scenes": [
+        {
+          "scene": "vertex",
+          "fps": 764,
+          "frame_ms": 1.309
+        },
+        {
+          "scene": "texture",
+          "fps": 729,
+          "frame_ms": 1.372
+        },
+        {
+          "scene": "shading",
+          "fps": 782,
+          "frame_ms": 1.279
+        },
+        {
+          "scene": "effect2d",
+          "fps": 660,
+          "frame_ms": 1.515
+        },
+        {
+          "scene": "desktop",
+          "fps": 576,
+          "frame_ms": 1.736
+        },
+        {
+          "scene": "cube",
+          "fps": 816,
+          "frame_ms": 1.225
+        },
+        {
+          "scene": "clear",
+          "fps": 537,
+          "frame_ms": 1.862
+        }
+      ],
+      "valid_temperature_samples": 34,
+      "invalid_temperature_samples": 1,
+      "temperature_min_c": 32.055,
+      "temperature_max_c": 42.55
+    },
+    "gl1080": {
+      "score": 354,
+      "previous": 359,
+      "change_pct": -1.392757660167132,
+      "scenes": [
+        {
+          "scene": "build",
+          "fps": 472,
+          "frame_ms": 2.12
+        },
+        {
+          "scene": "texture",
+          "fps": 484,
+          "frame_ms": 2.07
+        },
+        {
+          "scene": "shading",
+          "fps": 537,
+          "frame_ms": 1.866
+        },
+        {
+          "scene": "bump",
+          "fps": 510,
+          "frame_ms": 1.962
+        },
+        {
+          "scene": "desktop",
+          "fps": 90,
+          "frame_ms": 11.111
+        },
+        {
+          "scene": "terrain",
+          "fps": 41,
+          "frame_ms": 24.59
+        }
+      ],
+      "valid_temperature_samples": 31,
+      "invalid_temperature_samples": 0,
+      "temperature_min_c": 33.785,
+      "temperature_max_c": 36.335
+    },
+    "gl1080off": {
+      "score": 726,
+      "previous": 713,
+      "change_pct": 1.8232819074333717,
+      "scenes": [
+        {
+          "scene": "build",
+          "fps": 1049,
+          "frame_ms": 0.953
+        },
+        {
+          "scene": "texture",
+          "fps": 1020,
+          "frame_ms": 0.981
+        },
+        {
+          "scene": "shading",
+          "fps": 1051,
+          "frame_ms": 0.952
+        },
+        {
+          "scene": "bump",
+          "fps": 1059,
+          "frame_ms": 0.944
+        },
+        {
+          "scene": "desktop",
+          "fps": 132,
+          "frame_ms": 7.605
+        },
+        {
+          "scene": "terrain",
+          "fps": 56,
+          "frame_ms": 18.069
+        }
+      ],
+      "valid_temperature_samples": 30,
+      "invalid_temperature_samples": 0,
+      "temperature_min_c": 34.786,
+      "temperature_max_c": 38.952
+    }
+  },
+  "drm_vblank_trace_events": 0
+}

@@ -63,3 +63,7 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 ## Separate installed lab candidate (15:22 GMT)
 
 [Installed qualification and endurance results](firefox/installed-qualification/) cover the root-owned separate Firefox/Mesa/VA package, 40s VP9 and 150s AV1 4K60 playback, repeated transitions, matched 60Hz diagnostic control and sandbox/decoder evidence. Original VP9-only kernel runtime restored; no normal-profile or system-browser replacement. Callback cadence discrepancy requires independent compositor/panel verification.
+
+## Presentation cadence and native throughput recheck (16:16 GMT)
+
+[Independent Wayland presentation tests and matched controls](firefox/presentation-cadence/) show accelerated EGL windowed60.0/fullscreen59.3 presentations per second (simple clear workload), browser rAF near60Hz and rVFC near25Hz with both hardware and software VP9 decode. The 25Hz callback is not a GPU refresh cap. Matched native scores Vulkan694, GL window354, GL offscreen726 are within a few percent of prior results. No driver source change or macOS parity claim.

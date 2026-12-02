@@ -1,0 +1,22 @@
+{
+  "window": {
+    "renderer": "zink Vulkan 1.4(Apple M3 (G15G C0) (MESA_HONEYKRISP))",
+    "size": "960 540",
+    "presented": 599,
+    "fps": 60.000076254277516,
+    "median_ms": 16.667,
+    "over_25ms": 0,
+    "refresh_ns": 16666666,
+    "frame_callbacks": 599
+  },
+  "full": {
+    "renderer": "zink Vulkan 1.4(Apple M3 (G15G C0) (MESA_HONEYKRISP))",
+    "size": "1920 1200",
+    "presented": 594,
+    "fps": 59.30004744003795,
+    "median_ms": 16.666,
+    "over_25ms": 6,
+    "refresh_ns": 16666666.0,
+    "frame_callbacks": 594
+  }
+}

@@ -1,4 +1,4 @@
-195a9ae5af2f4fa056eacd83d9b0e102e9004a4ce893ce89fecea7d10203fe90  ./README.md
+e05a7f7cc4938322618ba27a6abfe85bbe4c3a7a8262515d530475624a6ead70  ./README.md
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./av1-va/qualification.json
@@ -22,6 +22,16 @@ b6a86d185ea97eddfc57672bc761defb3c88c88066b3feae25d47d45518f5ef3  ./experimental
 24cdd522339062b3f8ba1158d779013748ccd014beaa3e2b7b1fab9869c7a725  ./firefox/installed-qualification/physical-check.py
 a5ee996b70d8cf13bfa0bd565df13de15a1d3fdbac4712937fe060f59cd7eaad  ./firefox/installed-qualification/results.json
 d770ff17fab38562caa2f4c6292e745ebf3257ed2ba41a85ed671f7f2cbdf40f  ./firefox/installed-qualification/server.py
+12c0bbf90eebc33b91f7ebb19d9bf41db469d0ed320e8957860cd9193602c81d  ./firefox/presentation-cadence/README.md
+9d8d9d6027f86c625965b4408c051d2999ee5226355178269b3291fe3c1eeb33  ./firefox/presentation-cadence/cadence.c
+70ee5027e6daea0296bcef4f8f0c55673c6a07c5e11eeb057716600a238d7741  ./firefox/presentation-cadence/check-evidence.py
+dd76f8ad0d4b28f09cd22376cb0cf611151046335c954bb22c1888278d14d0c6  ./firefox/presentation-cadence/egl-cadence.c
+a0cdb5fc97e391f0bb9595162f0e06c91f5fec78b9e578674172149feaf85bfd  ./firefox/presentation-cadence/egl-summary.json
+5212c547e2b669b9b3957b19b34d07f8ac8a987b45e10f016a110d2431bf395d  ./firefox/presentation-cadence/index.html
+de6bdf2ae6d4d23b483f34370f511a9ec96db43666db6d5cd868c72e3a01bdb9  ./firefox/presentation-cadence/physical-check.py
+dcf65ec93c5fcb68d2566429fb9c39fee6b459f14ec6c5a5255565cb935e039f  ./firefox/presentation-cadence/results.json
+d770ff17fab38562caa2f4c6292e745ebf3257ed2ba41a85ed671f7f2cbdf40f  ./firefox/presentation-cadence/server.py
+cc5f593edf0b1d723af59ecf84cd7f8f57d55eb5b95ad8a846f65244ae362333  ./firefox/presentation-cadence/summary.json
 24e18f3cc3bbc8bf6b552cc12bec8810672e8992d51bc1b82a3c33990936db04  ./firefox/runtime-qualification/README.md
 b6dac4b36432a7302d985f472f64f91ed76cfa89ee365ea5203d2442f1258010  ./firefox/runtime-qualification/av1-timing-replay.csv
 99be8e9deea8fe01983b84d80dcef5930dadbc7dfed1f75ca7c3c1508cf4764d  ./firefox/runtime-qualification/rdd-sysinfo.patch

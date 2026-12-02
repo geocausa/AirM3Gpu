@@ -1,0 +1,30 @@
+{
+  "window": {
+    "presented": 601,
+    "fps": 60.000186000576605,
+    "median_ms": 16.667,
+    "over_25ms": 0,
+    "refresh_ns": 16666666,
+    "sequence_steps": {
+      "0": 600
+    },
+    "flags": {
+      "7": 601
+    },
+    "frame_callbacks": 601
+  },
+  "full": {
+    "presented": 431,
+    "fps": 43.071886979368564,
+    "median_ms": 16.676499999999997,
+    "over_25ms": 168,
+    "refresh_ns": 16666666,
+    "sequence_steps": {
+      "0": 430
+    },
+    "flags": {
+      "7": 431
+    },
+    "frame_callbacks": 431
+  }
+}
