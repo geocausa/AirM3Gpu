@@ -1,0 +1,95 @@
+{
+  "source": {
+    "codec": "vp9",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "frames": 240,
+    "exact_matches": 240,
+    "sha256": "8247a20b3e99f671288466e0f2dc2ce06db3c017aaae95d7e3aa65dab083c88f"
+  },
+  "decode_only": [
+    {
+      "cpu_s": 0.11599999999999999,
+      "wall_s": 2.814,
+      "fps": 85.28784648187633
+    },
+    {
+      "cpu_s": 0.10500000000000001,
+      "wall_s": 2.814,
+      "fps": 85.28784648187633
+    },
+    {
+      "cpu_s": 0.112,
+      "wall_s": 2.814,
+      "fps": 85.28784648187633
+    }
+  ],
+  "median_fps": 85.28784648187633,
+  "panel_off_negative_control": {
+    "mode": "hw-dma",
+    "late": "5000000",
+    "sync": "true",
+    "fullscreen": "false",
+    "elapsed": 4.047529335000036,
+    "buffers": 240,
+    "rendered": 2,
+    "dropped": 238,
+    "caps": "video/x-raw(memory:DMABuf), format=(string)DMA_DRM, width=(int)3840, height=(int)2160, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)2:0:0:0, framerate=(fraction)60/1, drm-format=(string)NV12",
+    "arrival_seconds": 3.9682865120003044
+  },
+  "panel_on_short": [
+    {
+      "mode": "hw-dma",
+      "late": "5000000",
+      "sync": "true",
+      "fullscreen": "false",
+      "elapsed": 4.053062083999976,
+      "buffers": 240,
+      "rendered": 240,
+      "dropped": 0,
+      "caps": "video/x-raw(memory:DMABuf), format=(string)DMA_DRM, width=(int)3840, height=(int)2160, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)2:0:0:0, framerate=(fraction)60/1, drm-format=(string)NV12",
+      "arrival_seconds": 3.9687524370001483
+    },
+    {
+      "mode": "hw-dma",
+      "late": "5000000",
+      "sync": "true",
+      "fullscreen": "true",
+      "elapsed": 4.055923728999915,
+      "buffers": 240,
+      "rendered": 240,
+      "dropped": 0,
+      "caps": "video/x-raw(memory:DMABuf), format=(string)DMA_DRM, width=(int)3840, height=(int)2160, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)2:0:0:0, framerate=(fraction)60/1, drm-format=(string)NV12",
+      "arrival_seconds": 3.9680620520002776
+    },
+    {
+      "mode": "hw-dma",
+      "late": "20000000",
+      "sync": "true",
+      "fullscreen": "true",
+      "elapsed": 4.060845426000014,
+      "buffers": 240,
+      "rendered": 240,
+      "dropped": 0,
+      "caps": "video/x-raw(memory:DMABuf), format=(string)DMA_DRM, width=(int)3840, height=(int)2160, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)2:0:0:0, framerate=(fraction)60/1, drm-format=(string)NV12",
+      "arrival_seconds": 3.9696830879993286
+    }
+  ],
+  "panel_on_endurance": {
+    "mode": "hw-dma",
+    "late": "5000000",
+    "sync": "true",
+    "fullscreen": "true",
+    "elapsed": 60.03933121299997,
+    "buffers": 3600,
+    "rendered": 3598,
+    "dropped": 2,
+    "caps": "video/x-raw(memory:DMABuf), format=(string)DMA_DRM, width=(int)3840, height=(int)2160, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)2:0:0:0, framerate=(fraction)60/1, drm-format=(string)NV12",
+    "arrival_seconds": 59.9559974419999
+  },
+  "health_samples": 30,
+  "peak_die_C": 35.435,
+  "strict_zero_drop_endurance_pass": false,
+  "notes": "Sink accounting and DMA-BUF caps, not an independent optical frame audit. Repeated synthetic clip; panel 2880x1800 at 60 Hz."
+}
