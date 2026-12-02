@@ -1,4 +1,4 @@
-db6b0ccc61fba39c2db2e4e99617ae321dc20c3996f8a47881ca08c92f7bef92  ./README.md
+195a9ae5af2f4fa056eacd83d9b0e102e9004a4ce893ce89fecea7d10203fe90  ./README.md
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./av1-va/qualification.json
@@ -15,6 +15,13 @@ d3fdcfefecd639e1758137b44ce2a56724b1e5b6136a470f6bea1771ac03f4c2  ./experimental
 b57dc82f31a778ed72ee00a66922b677e6d9d1ad1089278722f9eef2b27d0496  ./experimental/gst-av1-compare.py
 b6a86d185ea97eddfc57672bc761defb3c88c88066b3feae25d47d45518f5ef3  ./experimental/test-av1-ref-validation.c
 59d1241e1eb19d2d5cf82a7ea497ffe70c00b5bd42baafe785a2545b0c895f83  ./firefox/README.md
+3febb6cd53883cc368294ca0be467afb1ce85f6ad521965c3ea9d89fafd77dd3  ./firefox/installed-qualification/README.md
+70ee5027e6daea0296bcef4f8f0c55673c6a07c5e11eeb057716600a238d7741  ./firefox/installed-qualification/check-evidence.py
+83165ee5098a4fa505e610b43b4ecdf815e728cdf7792870d9d3dfd7ff47c753  ./firefox/installed-qualification/index.html
+6da62a6fc07093ef9c2757cb5ac981f83ba0e241968bc2dcdb2053d63f0c1180  ./firefox/installed-qualification/lab-env.sh
+24cdd522339062b3f8ba1158d779013748ccd014beaa3e2b7b1fab9869c7a725  ./firefox/installed-qualification/physical-check.py
+a5ee996b70d8cf13bfa0bd565df13de15a1d3fdbac4712937fe060f59cd7eaad  ./firefox/installed-qualification/results.json
+d770ff17fab38562caa2f4c6292e745ebf3257ed2ba41a85ed671f7f2cbdf40f  ./firefox/installed-qualification/server.py
 24e18f3cc3bbc8bf6b552cc12bec8810672e8992d51bc1b82a3c33990936db04  ./firefox/runtime-qualification/README.md
 b6dac4b36432a7302d985f472f64f91ed76cfa89ee365ea5203d2442f1258010  ./firefox/runtime-qualification/av1-timing-replay.csv
 99be8e9deea8fe01983b84d80dcef5930dadbc7dfed1f75ca7c3c1508cf4764d  ./firefox/runtime-qualification/rdd-sysinfo.patch

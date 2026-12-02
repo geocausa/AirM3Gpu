@@ -1,0 +1,302 @@
+{
+  "installed-vp9-1": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 1,
+        "elapsed_seconds": 3.0054262350004137,
+        "active_samples": 16,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 2401,
+        "dropped": 13,
+        "elapsed_seconds": 40.009111072999076,
+        "active_samples": 224,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 600,
+        "dropped": 24,
+        "elapsed_seconds": 10.003771998000957,
+        "active_samples": 61,
+        "callbacks": null
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.004425518998687,
+        "active_samples": 28,
+        "callbacks": null
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "active_samples": 346,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "installed-av1-endurance": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 0,
+        "elapsed_seconds": 3.0052121540011285,
+        "active_samples": 18,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 1807,
+        "dropped": 17,
+        "elapsed_seconds": 30.006772001999707,
+        "active_samples": 180,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 1206,
+        "dropped": 22,
+        "elapsed_seconds": 20.003775192999456,
+        "active_samples": 121,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 1802,
+        "dropped": 27,
+        "elapsed_seconds": 30.007893427000454,
+        "active_samples": 172,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 1201,
+        "dropped": 21,
+        "elapsed_seconds": 20.00526772000012,
+        "active_samples": 116,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 1801,
+        "dropped": 26,
+        "elapsed_seconds": 30.00377347200083,
+        "active_samples": 172,
+        "callbacks": null
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 1200,
+        "dropped": 20,
+        "elapsed_seconds": 20.00589390300047,
+        "active_samples": 122,
+        "callbacks": null
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 300,
+        "dropped": 4,
+        "elapsed_seconds": 5.004696731999502,
+        "active_samples": 31,
+        "callbacks": null
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "active_samples": 954,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "installed-vp9-presentation": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 1,
+        "elapsed_seconds": 3.0061259750000318,
+        "active_samples": 19,
+        "callbacks": {
+          "count": 74,
+          "first": 1643.18,
+          "last": 4612.32,
+          "gaps": 73,
+          "missed": 16,
+          "presented": 130
+        }
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 901,
+        "dropped": 4,
+        "elapsed_seconds": 15.008524269998816,
+        "active_samples": 85,
+        "callbacks": {
+          "count": 375,
+          "first": 5199.48,
+          "last": 20204.56,
+          "gaps": 373,
+          "missed": 527,
+          "presented": 1049
+        }
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 900,
+        "dropped": 17,
+        "elapsed_seconds": 15.00462943599996,
+        "active_samples": 84,
+        "callbacks": {
+          "count": 373,
+          "first": 20364.28,
+          "last": 35283.22,
+          "gaps": 369,
+          "missed": 523,
+          "presented": 1954
+        }
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.004899506000584,
+        "active_samples": 29,
+        "callbacks": {
+          "count": 125,
+          "first": 36031.54,
+          "last": 41005.86,
+          "gaps": 124,
+          "missed": 25,
+          "presented": 2121
+        }
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "active_samples": 235,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "installed-vp9-vsync60": {
+    "stages": [
+      {
+        "height": 720,
+        "fullscreen": false,
+        "frames": 90,
+        "dropped": 1,
+        "elapsed_seconds": 3.0046829570001137,
+        "active_samples": 17,
+        "callbacks": {
+          "count": 75,
+          "first": 1632.52,
+          "last": 4600.26,
+          "gaps": 74,
+          "missed": 17,
+          "presented": 132
+        }
+      },
+      {
+        "height": 2160,
+        "fullscreen": true,
+        "frames": 901,
+        "dropped": 2,
+        "elapsed_seconds": 15.008205052999983,
+        "active_samples": 87,
+        "callbacks": {
+          "count": 374,
+          "first": 5399.1,
+          "last": 20360.04,
+          "gaps": 373,
+          "missed": 524,
+          "presented": 1058
+        }
+      },
+      {
+        "height": 2160,
+        "fullscreen": false,
+        "frames": 900,
+        "dropped": 18,
+        "elapsed_seconds": 15.004081094999492,
+        "active_samples": 84,
+        "callbacks": {
+          "count": 373,
+          "first": 20542.32,
+          "last": 35482.16,
+          "gaps": 370,
+          "missed": 523,
+          "presented": 1965
+        }
+      },
+      {
+        "height": 1440,
+        "fullscreen": true,
+        "frames": 150,
+        "dropped": 0,
+        "elapsed_seconds": 5.004568704000121,
+        "active_samples": 28,
+        "callbacks": {
+          "count": 125,
+          "first": 36335.6,
+          "last": 41309.6,
+          "gaps": 124,
+          "missed": 25,
+          "presented": 2132
+        }
+      }
+    ],
+    "exit": 0,
+    "hardware_initializations": 3,
+    "software_initializations": 0,
+    "active_samples": 231,
+    "seccomp_and_nnp": true,
+    "camera_media_denial": true,
+    "camera_handles_observed": false,
+    "target_kernel_faults": false
+  },
+  "installed_binary_hashes": {
+    "firefox/firefox": "2c454e76117363a16123f981ff9b4189fdbf31d760db37eeabfd2ece1ed0c6b1",
+    "firefox/libxul.so": "076149e5bd6aef7dcf35c7cc8f00f61fcfbc5176589a5cd30a9bbd7c06970d47",
+    "firefox/libmozsandbox.so": "d74b87dc3153ea53775cf1b827fd54cf35d66fee4319aec03397b44b8ec28e1b",
+    "mesa/lib/libgallium-26.3.0-devel.so": "b7b2d1c77d2e95c48a1f5a41deae182983c58fed9f3084c777c66579b6ab1922",
+    "mesa/lib/libvulkan_asahi.so": "0572e2cd20ceed32fc82ea92bff2e328d455b04ef0b2f1c214c86e891c0134b7",
+    "mesa/lib/asahi_drv_video.so": "eb36bcad2f4be3226b63a336c3494f54c05d5a627d72b97555fa68b9d07c6cf5",
+    "mesa/lib/asahi_icd.aarch64.json": "b71a9a051833edf5a08ffb67b7f1719b5f7a038a1ef8ff21a6bb02a36a3accb5",
+    "mesa/lib/50_mesa.json": "cd3881df4227c13ca7f9cfe6c78820f21d5f7a00a41b299214f6f827e63be369"
+  },
+  "package_manifest_sha256": "e9b6accbdc762189e54f9190bc9c6d269bf5d6bbb9300b1fe791b79132ecd7e9",
+  "panel": {
+    "mode": "2880x1800@60",
+    "scale": 1.5,
+    "optical_measurement": false
+  }
+}

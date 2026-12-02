@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8"><title>M3 fullscreen playback regression</title>
+<style>html,body{background:#101010;color:white;font:16px sans-serif;margin:0}#player{background:black;position:relative;width:min(960px,95vw);aspect-ratio:16/9;margin:12px auto;display:grid;place-items:center}#player:fullscreen{width:100vw;height:100vh;margin:0}video{width:100%;height:100%;object-fit:contain}#overlay{position:absolute;bottom:5%;left:5%;width:90%;background:rgba(0,0,0,.45);padding:8px;box-sizing:border-box}#controls{padding:12px}button{padding:10px;margin:5px}#status{white-space:pre-wrap}</style>
+<div id="player"><video id="video" src="sample.webm" muted playsinline loop preload="auto"></video><div id="overlay">M3 GPU lab — generated video / fullscreen transition</div></div>
+<div id="controls"><button id="play">Play</button><button id="full">Toggle fullscreen</button><button id="resize">Resize windowed player</button><pre id="status"></pre></div>
+<script>
+"use strict";
+const video=document.getElementById("video"),player=document.getElementById("player"),overlay=document.getElementById("overlay"),status=document.getElementById("status");
+const events=[];window.labEvents=events;
+function record(type,extra={}){let q=video.getVideoPlaybackQuality();let e={type,t:performance.now(),mediaTime:video.currentTime,decoded:q.totalVideoFrames,dropped:q.droppedVideoFrames,fullscreen:!!document.fullscreenElement,width:player.clientWidth,height:player.clientHeight,...extra};events.push(e);if(events.length>600)events.shift();status.textContent=JSON.stringify(e,null,2);fetch("/event",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e),keepalive:true}).catch(()=>{});}
+for(const ev of ["playing","pause","waiting","stalled","error","loadedmetadata","resize"])video.addEventListener(ev,()=>record(ev,{mediaError:video.error?.code??null}));
+document.addEventListener("fullscreenchange",()=>record("fullscreenchange"));
+document.addEventListener("fullscreenerror",()=>record("fullscreenerror"));
+window.addEventListener("resize",()=>record("window-resize"));
+document.getElementById("play").onclick=()=>video.play().catch(e=>record("play-error",{error:e.name}));
+document.getElementById("full").onclick=async()=>{record("fullscreen-request");try{if(document.fullscreenElement)await document.exitFullscreen();else await player.requestFullscreen();}catch(e){record("fullscreen-reject",{error:e.name});}};
+let small=false;document.getElementById("resize").onclick=()=>{small=!small;player.style.width=small?"640px":"";record("resize-request");};
+setInterval(()=>{overlay.textContent="M3 lab / "+video.currentTime.toFixed(2)+" s";record("sample");},1000);
+</script>
+<script>
+(() => {
+ const v=document.querySelector('video');
+ const el=document.documentElement;
+ let current=null;
+ let request=0;
+ function frame(now,m) {
+   if(!current)return;
+   if(current.last!==null && now-current.last>25)current.gaps++;
+   if(current.presented!==null)current.missed+=Math.max(0,m.presentedFrames-current.presented-1);
+   current.presented=m.presentedFrames;
+   current.first??=now;current.last=now;current.count++;
+   el.dataset.labFrameResult=JSON.stringify(current);
+   request=v.requestVideoFrameCallback(frame);
+ }
+ new MutationObserver(() => {
+   const mode=el.dataset.labFrameCommand;
+   if(request)v.cancelVideoFrameCallback(request);
+   request=0;current=null;
+   if(mode==='start') {
+     current={count:0,first:null,last:null,gaps:0,missed:0,presented:null};
+     el.dataset.labFrameResult=JSON.stringify(current);
+     request=v.requestVideoFrameCallback(frame);
+   }
+ }).observe(el,{attributes:true,attributeFilter:['data-lab-frame-command']});
+})();
+</script>
