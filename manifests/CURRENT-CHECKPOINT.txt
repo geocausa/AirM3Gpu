@@ -1,3 +1,9 @@
+AirM3Gpu canonical checkpoint date: 2026-12-02
+Fedora J615: targeted GPU mapping lifetime + Zink + native Vulkan WSI fixes; two guarded cap8 regression boots passed, selected CTS results only; corrected client launch installed (fresh boot pending).
+Source: repro/fedora-j615-20261202; docs/FEDORA-J615-STABILITY-20261202.md; kernel branch 8fb8de4ac42ab7ac8244588a5919615f91d3607f.
+Unresolved: production review, persistent-boot qualification, real video decoding, performance, full CTS, suspend/battery/daily use.
+
+PRECEDING FEDORA CHECKPOINT:
 AirM3Gpu canonical checkpoint date: 2026-12-01
 Fedora J615: native Vulkan, cap1-8, hardware KDE, 900s segmented display-on concurrent cap8 PASS; stock return verified; selected Vulkan/OpenGL benchmark matrix PASS.
 Source: repro/fedora-j615-20261201; see docs/FEDORA-J615-REPRODUCTION.md and FEDORA-J615-QUALIFICATION.md.

@@ -1,0 +1,120 @@
+--- a/src/asahi/vulkan/hk_cmd_buffer.c
++++ b/src/asahi/vulkan/hk_cmd_buffer.c
+@@ -717,6 +717,10 @@
+    list_for_each_entry_safe(struct hk_cs, cs, &cmd->control_streams, node) {
+       if (cs->type == HK_CS_CDM && last && last->type == HK_CS_CDM &&
+           !last->timestamp.end.handle &&
++          /* Preserve the T8122 start boundary, especially following a
++           * query reset which would otherwise erase the earlier stamp. */
++          !(hk_cmd_buffer_device(cmd)->dev.chip == AGX_CHIP_G15G &&
++            cs->timestamp.start.handle) &&
+           !(last->timestamp.start.handle && cs->g17p_timestamp_query) &&
+           !(last->timestamp.start.handle && cs->timestamp.start.handle)) {
+ 
+--- a/src/asahi/vulkan/hk_sync.c
++++ b/src/asahi/vulkan/hk_sync.c
+@@ -1154,6 +1154,13 @@
+ 
+    if (!src_kinds) {
+       hk_sync_flush_pending_timestamp(cmd);
++      /* T8122 diagnostic: a pending start stamp is consumed only when a
++       * new stream is created. End an already open compute stream first,
++       * including any query resets, rather than stamping its end after
++       * subsequent application dispatches have reused that stream. */
++      if (!st->in_pass &&
++          hk_cmd_buffer_device(cmd)->dev.chip == AGX_CHIP_G15G)
++         hk_cmd_buffer_end_compute(cmd);
+       st->pending_start_ts = req;
+       return;
+    }
+--- a/src/asahi/vulkan/hk_wsi.c
++++ b/src/asahi/vulkan/hk_wsi.c
+@@ -101,6 +101,9 @@
+    pdev->wsi_device.AllocateMemory = hk_wsi_allocate_memory;
+    pdev->wsi_device.supports_scanout = false;
+    pdev->wsi_device.supports_modifiers = true;
++   /* Hardware qualification so far covers native G15G only. */
++   pdev->wsi_device.wayland_requires_render_fence =
++      pdev->dev.chip == AGX_CHIP_G15G && !pdev->dev.is_virtio;
+    pdev->wsi_device.can_present_on_device = hk_wsi_can_present_on_device;
+ 
+    pdev->vk.wsi_device = &pdev->wsi_device;
+--- a/src/vulkan/runtime/vk_sync.c
++++ b/src/vulkan/runtime/vk_sync.c
+@@ -376,11 +376,9 @@
+        !(waits[0].sync->type->features & VK_SYNC_FEATURE_WAIT_ANY))
+       return false;
+ 
+-   /* If we only have one sync type, there's no need to check everything */
+-   if (device->physical->supported_sync_types[1] == NULL) {
+-      assert(waits[0].sync->type == device->physical->supported_sync_types[0]);
+-      return true;
+-   }
++   /* WSI temporary semaphore/fence payloads can use a dummy sync type
++    * even when the physical device advertises only one native type.
++    * Check the actual payload types before dispatching wait_many. */
+ 
+    for (uint32_t i = 0; i < wait_count; i++) {
+       assert_valid_wait(waits[i].sync, waits[i].wait_value, wait_flags);
+--- a/src/vulkan/wsi/wsi_common.h
++++ b/src/vulkan/wsi/wsi_common.h
+@@ -93,6 +93,11 @@
+    bool supports_protected[VK_ICD_WSI_PLATFORM_MAX];
+ 
+    bool supports_modifiers;
++
++   /* The driver needs the submitted render fence completed before Wayland
++    * commits a buffer if neither explicit nor dma-buf semaphore sync is
++    * available. The implicit acquire path must still await buffer release. */
++   bool wayland_requires_render_fence;
+    uint32_t maxImageDimension2D;
+    uint32_t optimalBufferCopyRowPitchAlignment;
+    VkPresentModeKHR override_present_mode;
+--- a/src/vulkan/wsi/wsi_common_wayland.c
++++ b/src/vulkan/wsi/wsi_common_wayland.c
+@@ -3346,6 +3346,17 @@
+    if (chain->retired)
+       return VK_ERROR_OUT_OF_DATE_KHR;
+ 
++   /* Common WSI has already submitted this image's fence. A driver without
++    * implicit render sync must not expose the buffer before completion. */
++   if (wsi_chain->wsi->wayland_requires_render_fence &&
++       !wsi_chain->image_info.explicit_sync &&
++       wsi_chain->dma_buf_semaphore == VK_NULL_HANDLE) {
++      VkResult result = wsi_chain->wsi->WaitForFences(
++         wsi_chain->device, 1, &wsi_chain->fences[image_index], true, ~0ull);
++      if (result != VK_SUCCESS)
++         return result;
++   }
++
+    struct wsi_wl_surface *wsi_wl_surface = chain->wsi_wl_surface;
+    bool mode_fifo = chain->base.present_mode == VK_PRESENT_MODE_FIFO_KHR;
+ 
+--- a/src/gallium/drivers/zink/zink_context.c
++++ b/src/gallium/drivers/zink/zink_context.c
+@@ -6450,7 +6450,24 @@
+    ctx->barrier_set_idx[is_compute] = !ctx->barrier_set_idx[is_compute];
+    ctx->need_barriers[is_compute] = &ctx->update_barriers[is_compute][ctx->barrier_set_idx[is_compute]];
+    bool general_layout = zink_screen(ctx->base.screen)->driver_workarounds.general_layout;
+-   ASSERTED bool check_rp = ctx->in_rp && ctx->dynamic_fb.tc_info.zsbuf_invalidate;
++   /* Threaded-context invalidation is a prediction, not the store operation
++    * recorded for the current Vulkan rendering instance. Resource changes
++    * force begin_rendering() to STORE depth/stencil instead of discarding.
++    * A barrier may safely split such a pass when no resolve is pending.
++    * Retain the original invariant for every other state, in particular a
++    * real DONT_CARE/NONE store or an inline resolve. */
++   const VkRenderingAttachmentInfo *depth = ctx->dynamic_fb.info.pDepthAttachment;
++   const VkRenderingAttachmentInfo *stencil = ctx->dynamic_fb.info.pStencilAttachment;
++   const bool tracked_invalidate = ctx->in_rp && ctx->dynamic_fb.tc_info.zsbuf_invalidate;
++   const bool preserved_zs = tracked_invalidate &&
++                             ctx->dynamic_fb.tc_info.has_resource_changes &&
++                             !ctx->dynamic_fb.tc_info.has_resolve &&
++                             (depth || stencil) &&
++                             (!depth || (depth->storeOp == VK_ATTACHMENT_STORE_OP_STORE &&
++                                         depth->resolveMode == VK_RESOLVE_MODE_NONE)) &&
++                             (!stencil || (stencil->storeOp == VK_ATTACHMENT_STORE_OP_STORE &&
++                                           stencil->resolveMode == VK_RESOLVE_MODE_NONE));
++   ASSERTED bool check_rp = tracked_invalidate && !preserved_zs;
+    set_foreach(need_barriers, he) {
+       struct zink_resource *res = (struct zink_resource *)he->key;
+       if (res->bind_count[is_compute]) {

@@ -1,0 +1,30 @@
+{
+  "src/asahi/vulkan/hk_cmd_buffer.c": {
+    "before": "0153c350585436932fffa24ef8191f5e5f5cc533ae38400625729a517c94d112",
+    "after": "fd4db40932e59ebcaa772e722d4fe8926ea314ec274d462b5cea7ec8e9dd3e15"
+  },
+  "src/asahi/vulkan/hk_sync.c": {
+    "before": "72d99e2e19c1334c6b71f7ab98cc76f37e18c6d3bb7d02f569baf66cc7af8108",
+    "after": "97601a4c44d6a2d3ccd1120a045b07f16b9c0ea6f42875a015b06bc5b1597e87"
+  },
+  "src/asahi/vulkan/hk_wsi.c": {
+    "before": "dc473f96a88c3bb2178b4725e22690385a48e0f4521f2dd4b91de5ab0d0b64fd",
+    "after": "ed00209c456601e4dc5e8d3b8383f69ba727cc0c009db93da04e54b603eb601d"
+  },
+  "src/vulkan/runtime/vk_sync.c": {
+    "before": "5c076d8ee3d02cf961c88f0313ec950d92fdd37699980ef0de8af59f6f8a6aab",
+    "after": "b398f0c7bddf94cce98adb632c6f51761a861d04b1db16faea99dd6fe5876113"
+  },
+  "src/vulkan/wsi/wsi_common.h": {
+    "before": "0fc2fd09333b7bcbfa20b28659efb3dffef2c2b41a9fc22af9ba0a5498d4b79c",
+    "after": "6112d45ec5e9b0d3bf991b54be22fb26f64d4db6556970367b21ea58a7ad1664"
+  },
+  "src/vulkan/wsi/wsi_common_wayland.c": {
+    "before": "28a06c0d185ba412ca43a33e41c3177f9ee02a3faa3a6e964df27451aaaa45d0",
+    "after": "15d5fcfefa745bdebf7f6ad7f6f39526e129e0531f1e62ba7d272a8454e69e06"
+  },
+  "src/gallium/drivers/zink/zink_context.c": {
+    "before": "af68915619c2d167a4298c609073c232ff4f5827c4ec4911cade1def8830bdbf",
+    "after": "f74cc99da053855e2965e82a2b5b0eb9d9e67d04d790951f660c28cb19111b83"
+  }
+}

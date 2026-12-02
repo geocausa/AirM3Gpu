@@ -1,0 +1,21 @@
+#!/bin/sh
+# Private experimental graphics; never used on stock or other users.
+[ "$(id -u)" = 1000 ] || exit 0
+[ "$(uname -r)" = 7.3.4-m3-fedora734-port-probe ] || exit 0
+case " $(cat /proc/cmdline) " in
+  *" asahi.t8122_pstate_cap=8 "*) P=/home/workhorse/Projects/m3-gpu/build/zink-rp-clean-20261202/combined-prefix ;;
+  *" asahi.t8122_pstate_cap=1 "*) P=/home/workhorse/Projects/m3-gpu/build/mesa-glvnd-prefix ;;
+  *) exit 0 ;;
+esac
+[ -r "$P/lib/libEGL_mesa.so.0" ] && [ -r "$P/lib/libgallium-26.3.0-devel.so" ] &&
+[ -r "$P/lib/libvulkan_asahi.so" ] && [ -r "$P/share/vulkan/icd.d/asahi_icd.aarch64.json" ] || exit 1
+cat <<ENV
+LD_LIBRARY_PATH=$P/lib
+LIBGL_DRIVERS_PATH=$P/lib/dri
+GBM_BACKENDS_PATH=$P/lib/gbm
+__EGL_VENDOR_LIBRARY_FILENAMES=$P/share/glvnd/egl_vendor.d/50_mesa.json
+__GLX_VENDOR_LIBRARY_NAME=mesa
+VK_DRIVER_FILES=$P/share/vulkan/icd.d/asahi_icd.aarch64.json
+MESA_LOADER_DRIVER_OVERRIDE=zink
+QSG_RHI_BACKEND=opengl
+ENV

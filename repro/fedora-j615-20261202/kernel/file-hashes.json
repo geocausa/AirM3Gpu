@@ -1,0 +1,14 @@
+{
+  "drivers/gpu/drm/asahi/m3/m3_submit.rs": {
+    "before": "0ef97ce76900e398d8cc22930c8d6292338f739e647d9bb491a98e71263d6334",
+    "after": "a68f14606fd940131cf2e35ce7403a887173f4306ad6e7352af219f2df2f1ee5"
+  },
+  "drivers/gpu/drm/asahi/mmu/bind.rs": {
+    "before": "20e38e3b55ef0029db473601536963dfb18bfecd640718fbf05e217b50d749ac",
+    "after": "d1a6391c91a3758767b5a14962c1fd369b0dd9b95165d51944b9684df181ea4f"
+  },
+  "drivers/gpu/drm/asahi/mmu/lifetime.rs": {
+    "before": "66c0fef3fa6eb6e8ae3ef03dbf35e241ee0ceb067f4a851ac5b719d0f5cb6321",
+    "after": "f7245364e2dfb02bf4f83b6bf5872fca962df902511980514d4462d08af2d044"
+  }
+}

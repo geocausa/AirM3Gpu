@@ -1,0 +1,16 @@
+[Unit]
+Description=Admitted M3 accelerated session health and hardware watchdog guard
+After=m3-fedora-firstboot-restore.service display-manager.service
+Requires=m3-fedora-firstboot-restore.service
+ConditionKernelCommandLine=asahi.t8122_pstate_cap=8
+ConditionPathExists=/var/lib/hostfabric/m3-fedora-firstboot-20261201/state.json
+OnFailure=m3-fedora-firstboot-return.service
+[Service]
+Type=exec
+RuntimeDirectory=m3-gpu-session-guard
+RuntimeDirectoryMode=0700
+ExecStart=/bin/bash -c 'exec /usr/bin/systemd-inhibit --what=sleep --mode=block --who="M3 GPU session qualification" --why="Suspend not qualified" /usr/bin/python3 /var/lib/hostfabric/m3-fedora-firstboot-20261201/session-guard.py "$(cat /var/lib/hostfabric/m3-fedora-firstboot-20261201/session-mode)"'
+TimeoutStartSec=35
+TimeoutStopSec=15
+KillMode=control-group
+ExecStopPost=/bin/bash -c 'if [ "$(systemctl is-system-running 2>/dev/null)" != stopping ]; then systemctl --no-block start m3-fedora-firstboot-return.service; fi'
