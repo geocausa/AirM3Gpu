@@ -1,4 +1,4 @@
-e05a7f7cc4938322618ba27a6abfe85bbe4c3a7a8262515d530475624a6ead70  ./README.md
+c547331cd82b0c2ebea2393d671a3ed988d10020f0b78182cc0c5cf87b903f3b  ./README.md
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./av1-va/qualification.json
@@ -46,6 +46,11 @@ ea0d9040b1d313a858f3161c34e99465b09637f2ae607cf24d621f2b1e5f747d  ./firefox/sand
 d770ff17fab38562caa2f4c6292e745ebf3257ed2ba41a85ed671f7f2cbdf40f  ./firefox/sandbox-qualification/server.py
 cf1352c0a25a793fef401dc96a096679e0d762c0febe8516bff41aa1296756d1  ./firefox/sandbox-qualification/topology-check.c
 9df615c9a02df9176c2e739e16ed4c3b49ec50972e9dd42daddad43a5d3a2454  ./firefox/sandbox-qualification/topology-result.txt
+a85db11a337002b672f6cc5265c9379d2a8be334e63e4f9c2a2c9b09f28781fa  ./firefox/wsi-performance/README.md
+e73c5d7648083897436845efa548d0ab1dfd1b43c473b0f2fce2c7f3a7dc17bc  ./firefox/wsi-performance/forward-test.c
+ed0ed17bd4e5dc0af6bbfa6e6a55e770b490a6f07382e4d170826a5210e3da4a  ./firefox/wsi-performance/honeykrisp-wayland-present.patch
+82e570b4d64bb9d8f08b6a5fc6b7bdad869c4e467b9a5a5976b16dde3d1fba54  ./firefox/wsi-performance/results.json
+69d222064ea9609680c13369b72f4dec3dfb7b6a47c086ab122e5fc45b168234  ./firefox/wsi-performance/timing.c
 50a4728729ec20c17048fb0ddef257b013aca767efac5dcb6e2334f42549f805  ./presentation/README.md
 a519bc839e3cbcf388db1af48cf26cebad88340ce5a87aba10c3a695ee8878e8  ./presentation/results.json
 1ec4aafb52be00a338dc7c244e7a3a326e1081598de0109d513ed046da3a1116  ./presentation/wayland-test.py

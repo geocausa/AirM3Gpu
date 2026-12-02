@@ -67,3 +67,7 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 ## Presentation cadence and native throughput recheck (16:16 GMT)
 
 [Independent Wayland presentation tests and matched controls](firefox/presentation-cadence/) show accelerated EGL windowed60.0/fullscreen59.3 presentations per second (simple clear workload), browser rAF near60Hz and rVFC near25Hz with both hardware and software VP9 decode. The 25Hz callback is not a GPU refresh cap. Matched native scores Vulkan694, GL window354, GL offscreen726 are within a few percent of prior results. No driver source change or macOS parity claim.
+
+## Honeykrisp Wayland performance correction
+
+[WSI profiling and candidate](firefox/wsi-performance/) isolates the missing Honeykrisp exception in Zink's pre-present blocking workaround. Private candidate retains actual Wayland acquire/release fence points. Matched selected six-scene 1080p GL score361->689, simple geometry487->979.5 FPS paired mean,12-window/713-swap pixel-readback regression clean. Candidate not installed into the live desktop/browser; non-explicit-sync fallback, endurance and broader integration review required.

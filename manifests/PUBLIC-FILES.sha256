@@ -246,8 +246,8 @@ d982ad61e098e550c8c26df3953219b5f66b5ad9c2bcdf6a6d3444e54bd16c6a  ./repro/fedora
 2d3948ba54fb3dafb0abb2c71bc01e112ebbb45dfafd12ddc6d6e5f3926c703b  ./repro/fedora-j615-20261202/tests/timestamp.cases
 3f5083da5829b0f6e29b1e96dfdb7e738ea15f1b68f1807da9495883657e7c11  ./repro/fedora-j615-20261202/tests/window-churn.py
 8845093c623c474da64296074516e2b2a4fc5faddd8ecfc19f79dbcdb1d93cff  ./repro/fedora-j615-20261202/tests/wsi-wayland.cases
-e05a7f7cc4938322618ba27a6abfe85bbe4c3a7a8262515d530475624a6ead70  ./repro/fedora-j615-avd-20261202/README.md
-f39baf258939e8f643ee0a502a09168d35d3fe4e73c7ff118ca50c31821441bb  ./repro/fedora-j615-avd-20261202/SHA256SUMS
+c547331cd82b0c2ebea2393d671a3ed988d10020f0b78182cc0c5cf87b903f3b  ./repro/fedora-j615-avd-20261202/README.md
+70fb6bb59f635d330050ad35798686b855452b18a8684ad0c042725c11e67058  ./repro/fedora-j615-avd-20261202/SHA256SUMS
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./repro/fedora-j615-avd-20261202/av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./repro/fedora-j615-avd-20261202/av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./repro/fedora-j615-avd-20261202/av1-va/qualification.json
@@ -295,6 +295,11 @@ ea0d9040b1d313a858f3161c34e99465b09637f2ae607cf24d621f2b1e5f747d  ./repro/fedora
 d770ff17fab38562caa2f4c6292e745ebf3257ed2ba41a85ed671f7f2cbdf40f  ./repro/fedora-j615-avd-20261202/firefox/sandbox-qualification/server.py
 cf1352c0a25a793fef401dc96a096679e0d762c0febe8516bff41aa1296756d1  ./repro/fedora-j615-avd-20261202/firefox/sandbox-qualification/topology-check.c
 9df615c9a02df9176c2e739e16ed4c3b49ec50972e9dd42daddad43a5d3a2454  ./repro/fedora-j615-avd-20261202/firefox/sandbox-qualification/topology-result.txt
+a85db11a337002b672f6cc5265c9379d2a8be334e63e4f9c2a2c9b09f28781fa  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/README.md
+e73c5d7648083897436845efa548d0ab1dfd1b43c473b0f2fce2c7f3a7dc17bc  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/forward-test.c
+ed0ed17bd4e5dc0af6bbfa6e6a55e770b490a6f07382e4d170826a5210e3da4a  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/honeykrisp-wayland-present.patch
+82e570b4d64bb9d8f08b6a5fc6b7bdad869c4e467b9a5a5976b16dde3d1fba54  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/results.json
+69d222064ea9609680c13369b72f4dec3dfb7b6a47c086ab122e5fc45b168234  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/timing.c
 50a4728729ec20c17048fb0ddef257b013aca767efac5dcb6e2334f42549f805  ./repro/fedora-j615-avd-20261202/presentation/README.md
 a519bc839e3cbcf388db1af48cf26cebad88340ce5a87aba10c3a695ee8878e8  ./repro/fedora-j615-avd-20261202/presentation/results.json
 1ec4aafb52be00a338dc7c244e7a3a326e1081598de0109d513ed046da3a1116  ./repro/fedora-j615-avd-20261202/presentation/wayland-test.py

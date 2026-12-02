@@ -1,0 +1,1211 @@
+{
+  "buffer_matrix": {
+    "window1": {
+      "scenes": {
+        "build": {
+          "fps": 480,
+          "frame_ms": 2.088
+        },
+        "terrain": {
+          "fps": 41,
+          "frame_ms": 24.735
+        }
+      },
+      "score": 259,
+      "profile": {},
+      "time": {
+        "wall_s": 8.21,
+        "user_s": 0.42,
+        "sys_s": 0.4,
+        "maxrss_kib": 127744.0,
+        "voluntary": 13231.0,
+        "involuntary": 454.0
+      },
+      "valid_die_samples": 8,
+      "invalid_die_samples": 1,
+      "peak_die_c": 32.887
+    },
+    "window2": {
+      "scenes": {
+        "build": {
+          "fps": 479,
+          "frame_ms": 2.089
+        },
+        "terrain": {
+          "fps": 42,
+          "frame_ms": 24.284
+        }
+      },
+      "score": 259,
+      "profile": {},
+      "time": {
+        "wall_s": 8.2,
+        "user_s": 0.41,
+        "sys_s": 0.47,
+        "maxrss_kib": 127984.0,
+        "voluntary": 13248.0,
+        "involuntary": 172.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 37.773
+    },
+    "off1_1": {
+      "scenes": {
+        "build": {
+          "fps": 560,
+          "frame_ms": 1.786
+        },
+        "terrain": {
+          "fps": 46,
+          "frame_ms": 21.798
+        }
+      },
+      "score": 302,
+      "profile": {},
+      "time": {
+        "wall_s": 8.19,
+        "user_s": 0.37,
+        "sys_s": 0.24,
+        "maxrss_kib": 128896.0,
+        "voluntary": 7967.0,
+        "involuntary": 123.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 36.312
+    },
+    "off1_2": {
+      "scenes": {
+        "build": {
+          "fps": 554,
+          "frame_ms": 1.806
+        },
+        "terrain": {
+          "fps": 46,
+          "frame_ms": 22.091
+        }
+      },
+      "score": 299,
+      "profile": {},
+      "time": {
+        "wall_s": 8.17,
+        "user_s": 0.25,
+        "sys_s": 0.29,
+        "maxrss_kib": 128736.0,
+        "voluntary": 7822.0,
+        "involuntary": 52.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.26
+    },
+    "off3_1": {
+      "scenes": {
+        "build": {
+          "fps": 1047,
+          "frame_ms": 0.955
+        },
+        "terrain": {
+          "fps": 55,
+          "frame_ms": 18.282
+        }
+      },
+      "score": 550,
+      "profile": {},
+      "time": {
+        "wall_s": 8.22,
+        "user_s": 0.57,
+        "sys_s": 0.59,
+        "maxrss_kib": 128352.0,
+        "voluntary": 13928.0,
+        "involuntary": 11.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 36.625
+    },
+    "off3_2": {
+      "scenes": {
+        "build": {
+          "fps": 1048,
+          "frame_ms": 0.954
+        },
+        "terrain": {
+          "fps": 59,
+          "frame_ms": 17.224
+        }
+      },
+      "score": 552,
+      "profile": {},
+      "time": {
+        "wall_s": 8.22,
+        "user_s": 0.47,
+        "sys_s": 0.55,
+        "maxrss_kib": 129680.0,
+        "voluntary": 14060.0,
+        "involuntary": 14.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 37.986
+    },
+    "fifo1": {
+      "scenes": {
+        "build": {
+          "fps": 60,
+          "frame_ms": 16.67
+        },
+        "terrain": {
+          "fps": 36,
+          "frame_ms": 28.377
+        }
+      },
+      "score": 47,
+      "profile": {},
+      "time": {
+        "wall_s": 8.2,
+        "user_s": 0.26,
+        "sys_s": 0.19,
+        "maxrss_kib": 129328.0,
+        "voluntary": 3295.0,
+        "involuntary": 37.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.316
+    },
+    "fifo2": {
+      "scenes": {
+        "build": {
+          "fps": 61,
+          "frame_ms": 16.649
+        },
+        "terrain": {
+          "fps": 39,
+          "frame_ms": 26.21
+        }
+      },
+      "score": 49,
+      "profile": {},
+      "time": {
+        "wall_s": 8.25,
+        "user_s": 0.32,
+        "sys_s": 0.2,
+        "maxrss_kib": 127456.0,
+        "voluntary": 3344.0,
+        "involuntary": 21.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 33.955
+    }
+  },
+  "depth_matrix": {
+    "warmup": {
+      "scenes": {
+        "build": {
+          "fps": 1045,
+          "frame_ms": 0.957
+        },
+        "terrain": {
+          "fps": 55,
+          "frame_ms": 18.214
+        }
+      },
+      "score": 549,
+      "profile": {},
+      "time": {
+        "wall_s": 8.18,
+        "user_s": 0.4,
+        "sys_s": 0.42,
+        "maxrss_kib": 126640.0,
+        "voluntary": 13953.0,
+        "involuntary": 23.0
+      },
+      "valid_die_samples": 8,
+      "invalid_die_samples": 1,
+      "peak_die_c": 35.881
+    },
+    "depth2a": {
+      "scenes": {
+        "build": {
+          "fps": 476,
+          "frame_ms": 2.102
+        },
+        "terrain": {
+          "fps": 43,
+          "frame_ms": 23.575
+        }
+      },
+      "score": 258,
+      "profile": {},
+      "time": {
+        "wall_s": 8.19,
+        "user_s": 0.39,
+        "sys_s": 0.42,
+        "maxrss_kib": 129104.0,
+        "voluntary": 13181.0,
+        "involuntary": 188.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 36.02
+    },
+    "depth1a": {
+      "scenes": {
+        "build": {
+          "fps": 460,
+          "frame_ms": 2.174
+        },
+        "terrain": {
+          "fps": 40,
+          "frame_ms": 25.316
+        }
+      },
+      "score": 249,
+      "profile": {},
+      "time": {
+        "wall_s": 8.21,
+        "user_s": 0.43,
+        "sys_s": 0.42,
+        "maxrss_kib": 128272.0,
+        "voluntary": 12693.0,
+        "involuntary": 99.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.783
+    },
+    "depth3a": {
+      "scenes": {
+        "build": {
+          "fps": 478,
+          "frame_ms": 2.094
+        },
+        "terrain": {
+          "fps": 43,
+          "frame_ms": 23.68
+        }
+      },
+      "score": 259,
+      "profile": {},
+      "time": {
+        "wall_s": 8.21,
+        "user_s": 0.46,
+        "sys_s": 0.43,
+        "maxrss_kib": 128016.0,
+        "voluntary": 13209.0,
+        "involuntary": 65.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 35.511
+    },
+    "depth3b": {
+      "scenes": {
+        "build": {
+          "fps": 481,
+          "frame_ms": 2.083
+        },
+        "terrain": {
+          "fps": 41,
+          "frame_ms": 24.561
+        }
+      },
+      "score": 260,
+      "profile": {},
+      "time": {
+        "wall_s": 8.15,
+        "user_s": 0.38,
+        "sys_s": 0.45,
+        "maxrss_kib": 127232.0,
+        "voluntary": 13309.0,
+        "involuntary": 41.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.694
+    },
+    "depth1b": {
+      "scenes": {
+        "build": {
+          "fps": 459,
+          "frame_ms": 2.181
+        },
+        "terrain": {
+          "fps": 39,
+          "frame_ms": 25.699
+        }
+      },
+      "score": 248,
+      "profile": {},
+      "time": {
+        "wall_s": 8.17,
+        "user_s": 0.39,
+        "sys_s": 0.44,
+        "maxrss_kib": 128720.0,
+        "voluntary": 12701.0,
+        "involuntary": 12.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.501
+    },
+    "depth2b": {
+      "scenes": {
+        "build": {
+          "fps": 481,
+          "frame_ms": 2.08
+        },
+        "terrain": {
+          "fps": 42,
+          "frame_ms": 24.016
+        }
+      },
+      "score": 260,
+      "profile": {},
+      "time": {
+        "wall_s": 8.22,
+        "user_s": 0.46,
+        "sys_s": 0.42,
+        "maxrss_kib": 128144.0,
+        "voluntary": 13232.0,
+        "involuntary": 66.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.635
+    }
+  },
+  "original_client_timing": {
+    "window": {
+      "scenes": {
+        "build": {
+          "fps": 479,
+          "frame_ms": 2.089
+        }
+      },
+      "score": 478,
+      "profile": {
+        "SUBMIT": {
+          "calls": 2398,
+          "total_ns": 115970378,
+          "max_ns": 109553,
+          "nonzero_returns": 0
+        },
+        "VM_BIND": {
+          "calls": 67,
+          "total_ns": 5529261,
+          "max_ns": 801474,
+          "nonzero_returns": 0
+        },
+        "GEM_CREATE": {
+          "calls": 47,
+          "total_ns": 202816,
+          "max_ns": 20267,
+          "nonzero_returns": 0
+        },
+        "GEM_CLOSE": {
+          "calls": 47,
+          "total_ns": 5076881,
+          "max_ns": 1743959,
+          "nonzero_returns": 0
+        },
+        "PRIME_EXPORT": {
+          "calls": 4,
+          "total_ns": 16351,
+          "max_ns": 7833,
+          "nonzero_returns": 0
+        },
+        "SYNC_WAIT": {
+          "calls": 4794,
+          "total_ns": 4063257526,
+          "max_ns": 10613799,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_WAIT": {
+          "calls": 9878,
+          "total_ns": 34600002,
+          "max_ns": 23852,
+          "nonzero_returns": 2393
+        },
+        "SYNC_TRANSFER": {
+          "calls": 9583,
+          "total_ns": 20155500,
+          "max_ns": 30559,
+          "nonzero_returns": 0
+        },
+        "SYNC_SIGNAL": {
+          "calls": 2401,
+          "total_ns": 5318412,
+          "max_ns": 20018,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_SIGNAL": {
+          "calls": 2398,
+          "total_ns": 6407260,
+          "max_ns": 19393,
+          "nonzero_returns": 0
+        },
+        "OTHER_DRM": {
+          "calls": 40848,
+          "total_ns": 93802335,
+          "max_ns": 92678,
+          "nonzero_returns": 0
+        },
+        "PPOLL": {
+          "calls": 2417,
+          "total_ns": 284086507,
+          "max_ns": 3060379,
+          "nonzero_returns": 0
+        }
+      },
+      "time": {
+        "wall_s": 5.06,
+        "user_s": 0.29,
+        "sys_s": 0.4,
+        "maxrss_kib": 76608.0,
+        "voluntary": 14494.0,
+        "involuntary": 11.0
+      },
+      "valid_die_samples": 5,
+      "invalid_die_samples": 1,
+      "peak_die_c": 31.84
+    },
+    "off1": {
+      "scenes": {
+        "build": {
+          "fps": 558,
+          "frame_ms": 1.795
+        }
+      },
+      "score": 557,
+      "profile": {
+        "SUBMIT": {
+          "calls": 2788,
+          "total_ns": 150755231,
+          "max_ns": 88886,
+          "nonzero_returns": 0
+        },
+        "VM_BIND": {
+          "calls": 72,
+          "total_ns": 6592328,
+          "max_ns": 872634,
+          "nonzero_returns": 0
+        },
+        "GEM_CREATE": {
+          "calls": 48,
+          "total_ns": 190949,
+          "max_ns": 8500,
+          "nonzero_returns": 0
+        },
+        "GEM_CLOSE": {
+          "calls": 48,
+          "total_ns": 6310333,
+          "max_ns": 1240553,
+          "nonzero_returns": 0
+        },
+        "PRIME_EXPORT": {
+          "calls": 4,
+          "total_ns": 15393,
+          "max_ns": 6958,
+          "nonzero_returns": 0
+        },
+        "SYNC_WAIT": {
+          "calls": 4,
+          "total_ns": 1827387,
+          "max_ns": 1810160,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_WAIT": {
+          "calls": 2787,
+          "total_ns": 4603627203,
+          "max_ns": 12177045,
+          "nonzero_returns": 0
+        },
+        "SYNC_TRANSFER": {
+          "calls": 3,
+          "total_ns": 6500,
+          "max_ns": 3292,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_SIGNAL": {
+          "calls": 1,
+          "total_ns": 2250,
+          "max_ns": 2250,
+          "nonzero_returns": 0
+        },
+        "OTHER_DRM": {
+          "calls": 5689,
+          "total_ns": 20729107,
+          "max_ns": 87719,
+          "nonzero_returns": 0
+        },
+        "PPOLL": {
+          "calls": 17,
+          "total_ns": 7224838,
+          "max_ns": 6210397,
+          "nonzero_returns": 0
+        }
+      },
+      "time": {
+        "wall_s": 5.06,
+        "user_s": 0.22,
+        "sys_s": 0.22,
+        "maxrss_kib": 76608.0,
+        "voluntary": 8459.0,
+        "involuntary": 12.0
+      },
+      "valid_die_samples": 6,
+      "invalid_die_samples": 0,
+      "peak_die_c": 32.105
+    },
+    "off3": {
+      "scenes": {
+        "build": {
+          "fps": 1053,
+          "frame_ms": 0.95
+        }
+      },
+      "score": 1052,
+      "profile": {
+        "SUBMIT": {
+          "calls": 5265,
+          "total_ns": 261983661,
+          "max_ns": 145962,
+          "nonzero_returns": 0
+        },
+        "VM_BIND": {
+          "calls": 90,
+          "total_ns": 9528569,
+          "max_ns": 904359,
+          "nonzero_returns": 0
+        },
+        "GEM_CREATE": {
+          "calls": 58,
+          "total_ns": 367561,
+          "max_ns": 26976,
+          "nonzero_returns": 0
+        },
+        "GEM_CLOSE": {
+          "calls": 58,
+          "total_ns": 4479106,
+          "max_ns": 1015971,
+          "nonzero_returns": 0
+        },
+        "PRIME_EXPORT": {
+          "calls": 4,
+          "total_ns": 30268,
+          "max_ns": 15625,
+          "nonzero_returns": 0
+        },
+        "SYNC_WAIT": {
+          "calls": 4,
+          "total_ns": 14042,
+          "max_ns": 5083,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_WAIT": {
+          "calls": 5263,
+          "total_ns": 4196719689,
+          "max_ns": 9993364,
+          "nonzero_returns": 0
+        },
+        "SYNC_TRANSFER": {
+          "calls": 3,
+          "total_ns": 5126,
+          "max_ns": 2417,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_SIGNAL": {
+          "calls": 1,
+          "total_ns": 4750,
+          "max_ns": 4750,
+          "nonzero_returns": 0
+        },
+        "OTHER_DRM": {
+          "calls": 10652,
+          "total_ns": 33333398,
+          "max_ns": 133546,
+          "nonzero_returns": 0
+        },
+        "PPOLL": {
+          "calls": 17,
+          "total_ns": 8492911,
+          "max_ns": 6552649,
+          "nonzero_returns": 0
+        }
+      },
+      "time": {
+        "wall_s": 5.07,
+        "user_s": 0.44,
+        "sys_s": 0.41,
+        "maxrss_kib": 75712.0,
+        "voluntary": 15889.0,
+        "involuntary": 11.0
+      },
+      "valid_die_samples": 6,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.577
+    },
+    "fifo": {
+      "scenes": {
+        "build": {
+          "fps": 61,
+          "frame_ms": 16.64
+        }
+      },
+      "score": 60,
+      "profile": {
+        "SUBMIT": {
+          "calls": 303,
+          "total_ns": 16540444,
+          "max_ns": 121028,
+          "nonzero_returns": 0
+        },
+        "VM_BIND": {
+          "calls": 67,
+          "total_ns": 6034149,
+          "max_ns": 908652,
+          "nonzero_returns": 0
+        },
+        "GEM_CREATE": {
+          "calls": 47,
+          "total_ns": 588862,
+          "max_ns": 105071,
+          "nonzero_returns": 0
+        },
+        "GEM_CLOSE": {
+          "calls": 47,
+          "total_ns": 3627001,
+          "max_ns": 962835,
+          "nonzero_returns": 0
+        },
+        "PRIME_EXPORT": {
+          "calls": 4,
+          "total_ns": 29334,
+          "max_ns": 13875,
+          "nonzero_returns": 0
+        },
+        "SYNC_WAIT": {
+          "calls": 604,
+          "total_ns": 1316474023,
+          "max_ns": 11473182,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_WAIT": {
+          "calls": 1203,
+          "total_ns": 4727329,
+          "max_ns": 26935,
+          "nonzero_returns": 298
+        },
+        "SYNC_TRANSFER": {
+          "calls": 1203,
+          "total_ns": 2687956,
+          "max_ns": 21601,
+          "nonzero_returns": 0
+        },
+        "SYNC_SIGNAL": {
+          "calls": 306,
+          "total_ns": 743951,
+          "max_ns": 21185,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_SIGNAL": {
+          "calls": 303,
+          "total_ns": 1331391,
+          "max_ns": 43767,
+          "nonzero_returns": 0
+        },
+        "OTHER_DRM": {
+          "calls": 5233,
+          "total_ns": 14991195,
+          "max_ns": 143046,
+          "nonzero_returns": 0
+        },
+        "PPOLL": {
+          "calls": 622,
+          "total_ns": 3570301941,
+          "max_ns": 13838743,
+          "nonzero_returns": 0
+        }
+      },
+      "time": {
+        "wall_s": 5.09,
+        "user_s": 0.11,
+        "sys_s": 0.09,
+        "maxrss_kib": 76160.0,
+        "voluntary": 2208.0,
+        "involuntary": 23.0
+      },
+      "valid_die_samples": 6,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.7
+    }
+  },
+  "patch_ab": {
+    "baseline1": {
+      "scenes": {
+        "build": {
+          "fps": 501,
+          "frame_ms": 1.998
+        },
+        "terrain": {
+          "fps": 42,
+          "frame_ms": 24.242
+        }
+      },
+      "score": 270,
+      "profile": {},
+      "time": {
+        "wall_s": 8.18,
+        "user_s": 0.43,
+        "sys_s": 0.39,
+        "maxrss_kib": 128432.0,
+        "voluntary": 13713.0,
+        "involuntary": 165.0
+      },
+      "valid_die_samples": 8,
+      "invalid_die_samples": 1,
+      "peak_die_c": 33.348
+    },
+    "candidate1": {
+      "scenes": {
+        "build": {
+          "fps": 981,
+          "frame_ms": 1.02
+        },
+        "terrain": {
+          "fps": 44,
+          "frame_ms": 23.19
+        }
+      },
+      "score": 511,
+      "profile": {},
+      "time": {
+        "wall_s": 8.27,
+        "user_s": 0.64,
+        "sys_s": 0.75,
+        "maxrss_kib": 130240.0,
+        "voluntary": 25126.0,
+        "involuntary": 40.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.382
+    },
+    "candidate2": {
+      "scenes": {
+        "build": {
+          "fps": 978,
+          "frame_ms": 1.023
+        },
+        "terrain": {
+          "fps": 41,
+          "frame_ms": 24.399
+        }
+      },
+      "score": 508,
+      "profile": {},
+      "time": {
+        "wall_s": 8.21,
+        "user_s": 0.61,
+        "sys_s": 0.63,
+        "maxrss_kib": 125776.0,
+        "voluntary": 25036.0,
+        "involuntary": 74.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 35.008
+    },
+    "baseline2": {
+      "scenes": {
+        "build": {
+          "fps": 473,
+          "frame_ms": 2.117
+        },
+        "terrain": {
+          "fps": 41,
+          "frame_ms": 24.474
+        }
+      },
+      "score": 256,
+      "profile": {},
+      "time": {
+        "wall_s": 8.18,
+        "user_s": 0.4,
+        "sys_s": 0.42,
+        "maxrss_kib": 128448.0,
+        "voluntary": 13087.0,
+        "involuntary": 325.0
+      },
+      "valid_die_samples": 9,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.505
+    },
+    "baseline-profile": {
+      "scenes": {
+        "build": {
+          "fps": 488,
+          "frame_ms": 2.053
+        }
+      },
+      "score": 487,
+      "profile": {
+        "SUBMIT": {
+          "calls": 2439,
+          "total_ns": 120298188,
+          "max_ns": 107945,
+          "nonzero_returns": 0
+        },
+        "VM_BIND": {
+          "calls": 67,
+          "total_ns": 5696112,
+          "max_ns": 911693,
+          "nonzero_returns": 0
+        },
+        "GEM_CREATE": {
+          "calls": 47,
+          "total_ns": 193069,
+          "max_ns": 9791,
+          "nonzero_returns": 0
+        },
+        "GEM_CLOSE": {
+          "calls": 47,
+          "total_ns": 3508059,
+          "max_ns": 1260552,
+          "nonzero_returns": 0
+        },
+        "PRIME_EXPORT": {
+          "calls": 4,
+          "total_ns": 18183,
+          "max_ns": 9434,
+          "nonzero_returns": 0
+        },
+        "SYNC_WAIT": {
+          "calls": 4876,
+          "total_ns": 4222449535,
+          "max_ns": 13526737,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_WAIT": {
+          "calls": 10045,
+          "total_ns": 28147263,
+          "max_ns": 40393,
+          "nonzero_returns": 2434
+        },
+        "SYNC_TRANSFER": {
+          "calls": 9747,
+          "total_ns": 16361571,
+          "max_ns": 29976,
+          "nonzero_returns": 0
+        },
+        "SYNC_SIGNAL": {
+          "calls": 2442,
+          "total_ns": 4444350,
+          "max_ns": 18558,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_SIGNAL": {
+          "calls": 2439,
+          "total_ns": 5368310,
+          "max_ns": 13750,
+          "nonzero_returns": 0
+        },
+        "OTHER_DRM": {
+          "calls": 41545,
+          "total_ns": 78492582,
+          "max_ns": 95636,
+          "nonzero_returns": 0
+        },
+        "PPOLL": {
+          "calls": 2463,
+          "total_ns": 222252570,
+          "max_ns": 2838801,
+          "nonzero_returns": 0
+        }
+      },
+      "time": {
+        "wall_s": 5.06,
+        "user_s": 0.25,
+        "sys_s": 0.34,
+        "maxrss_kib": 75856.0,
+        "voluntary": 14736.0,
+        "involuntary": 56.0
+      },
+      "valid_die_samples": 5,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.399
+    },
+    "candidate-profile": {
+      "scenes": {
+        "build": {
+          "fps": 979,
+          "frame_ms": 1.022
+        }
+      },
+      "score": 978,
+      "profile": {
+        "SUBMIT": {
+          "calls": 4896,
+          "total_ns": 219770970,
+          "max_ns": 156796,
+          "nonzero_returns": 0
+        },
+        "VM_BIND": {
+          "calls": 67,
+          "total_ns": 5342705,
+          "max_ns": 819164,
+          "nonzero_returns": 0
+        },
+        "GEM_CREATE": {
+          "calls": 47,
+          "total_ns": 226402,
+          "max_ns": 31060,
+          "nonzero_returns": 0
+        },
+        "GEM_CLOSE": {
+          "calls": 47,
+          "total_ns": 5174283,
+          "max_ns": 1848845,
+          "nonzero_returns": 0
+        },
+        "PRIME_EXPORT": {
+          "calls": 4,
+          "total_ns": 17536,
+          "max_ns": 6417,
+          "nonzero_returns": 0
+        },
+        "SYNC_WAIT": {
+          "calls": 4895,
+          "total_ns": 15327462,
+          "max_ns": 1965291,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_WAIT": {
+          "calls": 24867,
+          "total_ns": 3497055397,
+          "max_ns": 11774610,
+          "nonzero_returns": 9589
+        },
+        "SYNC_TRANSFER": {
+          "calls": 19575,
+          "total_ns": 28333611,
+          "max_ns": 36058,
+          "nonzero_returns": 0
+        },
+        "SYNC_SIGNAL": {
+          "calls": 4,
+          "total_ns": 5976,
+          "max_ns": 1750,
+          "nonzero_returns": 0
+        },
+        "TIMELINE_SIGNAL": {
+          "calls": 1,
+          "total_ns": 1542,
+          "max_ns": 1542,
+          "nonzero_returns": 0
+        },
+        "OTHER_DRM": {
+          "calls": 73522,
+          "total_ns": 146423886,
+          "max_ns": 87719,
+          "nonzero_returns": 0
+        },
+        "PPOLL": {
+          "calls": 9347,
+          "total_ns": 460331880,
+          "max_ns": 3998300,
+          "nonzero_returns": 0
+        }
+      },
+      "time": {
+        "wall_s": 5.06,
+        "user_s": 0.44,
+        "sys_s": 0.68,
+        "maxrss_kib": 72992.0,
+        "voluntary": 29451.0,
+        "involuntary": 79.0
+      },
+      "valid_die_samples": 5,
+      "invalid_die_samples": 0,
+      "peak_die_c": 34.792
+    }
+  },
+  "six_scene": {
+    "baseline-six": {
+      "scenes": {
+        "build": {
+          "fps": 489,
+          "frame_ms": 2.048
+        },
+        "texture": {
+          "fps": 488,
+          "frame_ms": 2.053
+        },
+        "shading": {
+          "fps": 522,
+          "frame_ms": 1.916
+        },
+        "bump": {
+          "fps": 544,
+          "frame_ms": 1.84
+        },
+        "desktop": {
+          "fps": 91,
+          "frame_ms": 11.002
+        },
+        "terrain": {
+          "fps": 41,
+          "frame_ms": 24.405
+        }
+      },
+      "score": 361,
+      "profile": {},
+      "time": {
+        "wall_s": 30.4,
+        "user_s": 1.38,
+        "sys_s": 1.74,
+        "maxrss_kib": 130544.0,
+        "voluntary": 66282.0,
+        "involuntary": 392.0
+      },
+      "valid_die_samples": 29,
+      "invalid_die_samples": 1,
+      "peak_die_c": 34.079
+    },
+    "candidate-six": {
+      "scenes": {
+        "build": {
+          "fps": 984,
+          "frame_ms": 1.017
+        },
+        "texture": {
+          "fps": 969,
+          "frame_ms": 1.033
+        },
+        "shading": {
+          "fps": 1032,
+          "frame_ms": 0.969
+        },
+        "bump": {
+          "fps": 1018,
+          "frame_ms": 0.983
+        },
+        "desktop": {
+          "fps": 97,
+          "frame_ms": 10.415
+        },
+        "terrain": {
+          "fps": 43,
+          "frame_ms": 23.564
+        }
+      },
+      "score": 689,
+      "profile": {},
+      "time": {
+        "wall_s": 30.43,
+        "user_s": 2.28,
+        "sys_s": 2.98,
+        "maxrss_kib": 129344.0,
+        "voluntary": 125439.0,
+        "involuntary": 229.0
+      },
+      "valid_die_samples": 31,
+      "invalid_die_samples": 0,
+      "peak_die_c": 36.177
+    }
+  },
+  "window_churn": {
+    "rounds": 6,
+    "windows": 12,
+    "paints": 713,
+    "swaps": 713,
+    "renderers": [
+      "zink Vulkan 1.4(Apple M3 (G15G C0) (MESA_HONEYKRISP))"
+    ],
+    "errors": [],
+    "counts": [
+      {
+        "window": 0,
+        "paints": 58,
+        "swaps": 58
+      },
+      {
+        "window": 1,
+        "paints": 58,
+        "swaps": 58
+      },
+      {
+        "window": 2,
+        "paints": 61,
+        "swaps": 61
+      },
+      {
+        "window": 3,
+        "paints": 61,
+        "swaps": 61
+      },
+      {
+        "window": 4,
+        "paints": 59,
+        "swaps": 59
+      },
+      {
+        "window": 5,
+        "paints": 59,
+        "swaps": 59
+      },
+      {
+        "window": 6,
+        "paints": 56,
+        "swaps": 56
+      },
+      {
+        "window": 7,
+        "paints": 57,
+        "swaps": 57
+      },
+      {
+        "window": 8,
+        "paints": 62,
+        "swaps": 62
+      },
+      {
+        "window": 9,
+        "paints": 61,
+        "swaps": 61
+      },
+      {
+        "window": 10,
+        "paints": 60,
+        "swaps": 60
+      },
+      {
+        "window": 11,
+        "paints": 61,
+        "swaps": 61
+      }
+    ]
+  },
+  "protocol": {
+    "baseline": {
+      "acquire_points": 60,
+      "release_points": 60
+    },
+    "candidate": {
+      "acquire_points": 60,
+      "release_points": 60
+    }
+  },
+  "hashes": {
+    "source_before": "7f84133ddd7332c06ae5e98c9570e01a05b548ec00f150a02786a6280900b7ea",
+    "source_after": "da658af213a674dcaf87fa460cad49d82ba542c424da2f58340427cf660ae436",
+    "patch": "ed0ed17bd4e5dc0af6bbfa6e6a55e770b490a6f07382e4d170826a5210e3da4a",
+    "candidate_gallium": "117a587a8af22dd17c5ca9868d1c46a9d299b914915f94f26f844ed1b204b47c",
+    "baseline_gallium": "b7b2d1c77d2e95c48a1f5a41deae182983c58fed9f3084c777c66579b6ab1922"
+  },
+  "targeted_kernel_faults": false
+}
