@@ -77,3 +77,6 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 
 ### Nested KDE and heavy-scene profiling
 [Nested compositor and terrain qualification](firefox/wsi-performance/kde-heavy-qualification/) records both Mesa stacks driving isolated nested KWin with the same accelerated client, 1188 presentations and 1616 checked swaps without discards/pixel errors. Heavy postprocessing resolution/effects controls identify the remaining complex-scene cost, not a new driver patch. Physical KWin and recovery unchanged.
+
+### GPU postprocessing timing and selected CTS
+[GPU pass timing and conformance](firefox/wsi-performance/pass-timing/) adds a four-pass surfaceless GL workload with complete CPU-reference pixel checks, plus instrumentation-overhead controls (per-pass timestamps add 7–55% wall time) and 50 selected Vulkan CTS cases (48 pass, 2 unsupported, 0 fail). No speculative driver change or macOS parity claim.
