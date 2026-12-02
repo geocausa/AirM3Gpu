@@ -1,4 +1,4 @@
-c547331cd82b0c2ebea2393d671a3ed988d10020f0b78182cc0c5cf87b903f3b  ./README.md
+6d721dca5a63152390e9b55ee6ccf2a57df61fe6b6f8ed39c243bdd638ceb0e9  ./README.md
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./av1-va/qualification.json
@@ -49,6 +49,11 @@ cf1352c0a25a793fef401dc96a096679e0d762c0febe8516bff41aa1296756d1  ./firefox/sand
 a85db11a337002b672f6cc5265c9379d2a8be334e63e4f9c2a2c9b09f28781fa  ./firefox/wsi-performance/README.md
 e73c5d7648083897436845efa548d0ab1dfd1b43c473b0f2fce2c7f3a7dc17bc  ./firefox/wsi-performance/forward-test.c
 ed0ed17bd4e5dc0af6bbfa6e6a55e770b490a6f07382e4d170826a5210e3da4a  ./firefox/wsi-performance/honeykrisp-wayland-present.patch
+47a8493548edc891a07b79ecd4765b9f6dad124bab9555d01c82b094ceb1c979  ./firefox/wsi-performance/m3-qualified/README.md
+0e51562024458f61af83de87abaf53b86216ee3e59c1e0ca8c917ab754cc2279  ./firefox/wsi-performance/m3-qualified/fallback-matrix.sh
+4d72e8c3f95ab4b0a6685f46cfaa59986cf92daa9235ae6a84b5f5acec529d84  ./firefox/wsi-performance/m3-qualified/gl-churn.py
+f0880ba028932aca6941523ea928f1dec2a1dbf4371a0eb2f45a0e3b7cdcf663  ./firefox/wsi-performance/m3-qualified/honeykrisp-m3-wayland-present.patch
+58357d52cdd1159871d27b9ec37ecd253ef9a325b6fb25aa67aae74f06233b18  ./firefox/wsi-performance/m3-qualified/results.json
 82e570b4d64bb9d8f08b6a5fc6b7bdad869c4e467b9a5a5976b16dde3d1fba54  ./firefox/wsi-performance/results.json
 69d222064ea9609680c13369b72f4dec3dfb7b6a47c086ab122e5fc45b168234  ./firefox/wsi-performance/timing.c
 50a4728729ec20c17048fb0ddef257b013aca767efac5dcb6e2334f42549f805  ./presentation/README.md

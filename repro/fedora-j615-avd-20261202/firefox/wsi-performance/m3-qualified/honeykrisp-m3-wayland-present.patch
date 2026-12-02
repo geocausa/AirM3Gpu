@@ -1,0 +1,20 @@
+--- a/src/gallium/drivers/zink/zink_kopper.c
++++ b/src/gallium/drivers/zink/zink_kopper.c
+@@ -768,7 +768,16 @@
+    cpi->info.pResults = &error;
+ 
+    simple_mtx_lock(screen->queue_lock);
+-   if (screen->driver_workarounds.implicit_sync && cdt->type != KOPPER_WIN32) {
++   /* Honeykrisp uses Mesa's common Wayland WSI, which consumes the
++    * present semaphore and publishes the acquire fence itself. Do not
++    * serialize this path with the non-Mesa driver workaround. Keep the
++    * existing workaround for other window systems and devices. The
++    * fallback contract is hardware-qualified on native T8122 only. */
++   if (screen->driver_workarounds.implicit_sync && cdt->type != KOPPER_WIN32 &&
++       !(cdt->type == KOPPER_WAYLAND &&
++         screen->info.driver_props.driverID == VK_DRIVER_ID_MESA_HONEYKRISP &&
++         screen->info.props.vendorID == VK_VENDOR_ID_MESA &&
++         screen->info.props.deviceID == 0x8122)) {
+       if (!screen->fence) {
+          VkFenceCreateInfo fci = {0};
+          fci.sType = VK_STRUCTURE_TYPE_FENCE_CREATE_INFO;

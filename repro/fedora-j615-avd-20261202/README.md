@@ -71,3 +71,6 @@ The AV1 kernel reference-index candidate now also compiles into the exact Fedora
 ## Honeykrisp Wayland performance correction
 
 [WSI profiling and candidate](firefox/wsi-performance/) isolates the missing Honeykrisp exception in Zink's pre-present blocking workaround. Private candidate retains actual Wayland acquire/release fence points. Matched selected six-scene 1080p GL score361->689, simple geometry487->979.5 FPS paired mean,12-window/713-swap pixel-readback regression clean. Candidate not installed into the live desktop/browser; non-explicit-sync fallback, endurance and broader integration review required.
+
+### M3-only WSI qualification
+[Refined patch and qualification](firefox/wsi-performance/m3-qualified/) supersede the broad experimental Honeykrisp exception with direct driver/vendor/T8122 scope and pinned Vulkan pair. Eight synchronization-path tests, independent compositor presentation, offline VP9/AV1, 36-window lifetime regression and matched installed GL score349->687 passed. Separate package wsi2; live KDE and stock recovery unchanged. Still not production-ready or a universal driver-ID contract.
