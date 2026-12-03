@@ -60,7 +60,8 @@ d297ebc8ee70e47eca8a215e3dc28e27ebfd2ba7e1b26881532e36168002b56c  ./firefox/wsi-
 4d72e8c3f95ab4b0a6685f46cfaa59986cf92daa9235ae6a84b5f5acec529d84  ./firefox/wsi-performance/m3-qualified/gl-churn.py
 f0880ba028932aca6941523ea928f1dec2a1dbf4371a0eb2f45a0e3b7cdcf663  ./firefox/wsi-performance/m3-qualified/honeykrisp-m3-wayland-present.patch
 58357d52cdd1159871d27b9ec37ecd253ef9a325b6fb25aa67aae74f06233b18  ./firefox/wsi-performance/m3-qualified/results.json
-ad0060224e68af5aae55bee3e9e01017bd277ad56e202868a36542aab2d8309c  ./firefox/wsi-performance/macos-thermal-staging/README.md
+85e01d2fe44871e4fdb9b05bd495c21a9d234016801284bea3edea0b2acfc639  ./firefox/wsi-performance/macos-thermal-staging/README.md
+2f8dfd82c96741b8db4474fdcdfd306e4d0ee190f1e9ec050b53dd3ff3c2e481  ./firefox/wsi-performance/macos-thermal-staging/macos-results.json
 f0bfa1a62422d8d4bc2a4e5501631d96c760c5d0f9dbc45978b2088c281f2b94  ./firefox/wsi-performance/macos-thermal-staging/metal-pass-timing.mm
 0827ca8bbe1f3be50c6ae554c182263a90bec34ed5743c9c6e78e99399a4b51d  ./firefox/wsi-performance/macos-thermal-staging/results.json
 7ad86fda85e05dc8d814cb47400c77f6dad668b1386910275aa3ad3d82fa0afd  ./firefox/wsi-performance/macos-thermal-staging/run-macos.sh

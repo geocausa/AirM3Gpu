@@ -247,7 +247,7 @@ d982ad61e098e550c8c26df3953219b5f66b5ad9c2bcdf6a6d3444e54bd16c6a  ./repro/fedora
 3f5083da5829b0f6e29b1e96dfdb7e738ea15f1b68f1807da9495883657e7c11  ./repro/fedora-j615-20261202/tests/window-churn.py
 8845093c623c474da64296074516e2b2a4fc5faddd8ecfc19f79dbcdb1d93cff  ./repro/fedora-j615-20261202/tests/wsi-wayland.cases
 93df5a3f9ab54031a4ce7d064befabed88907d3e6bf015883b26efb0bc7744b7  ./repro/fedora-j615-avd-20261202/README.md
-6173c19f83b42d6ef352795301696d5682b5435c8a5ba39ee5ed28f1fb146e76  ./repro/fedora-j615-avd-20261202/SHA256SUMS
+297e17071bd14d563c3b37c06723fa9cde570860eab689be178a03c0cfe20eb5  ./repro/fedora-j615-avd-20261202/SHA256SUMS
 6debbc02a3f1cfb1b59fa038bd7f5a5592fa7f5ec13b261e155a1ca014ef8cd5  ./repro/fedora-j615-avd-20261202/av1-va/README.md
 caecb56aa8b53ce1a57b0d3131d4879d289fb070b124b01740e48df48f04c5d8  ./repro/fedora-j615-avd-20261202/av1-va/deferred-picture-lifetime.patch
 e50195b18dc1f0e3fdc2bead61b2d9d0142d1e9181e28629acb0ac37e6abf898  ./repro/fedora-j615-avd-20261202/av1-va/qualification.json
@@ -309,7 +309,8 @@ d297ebc8ee70e47eca8a215e3dc28e27ebfd2ba7e1b26881532e36168002b56c  ./repro/fedora
 4d72e8c3f95ab4b0a6685f46cfaa59986cf92daa9235ae6a84b5f5acec529d84  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/m3-qualified/gl-churn.py
 f0880ba028932aca6941523ea928f1dec2a1dbf4371a0eb2f45a0e3b7cdcf663  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/m3-qualified/honeykrisp-m3-wayland-present.patch
 58357d52cdd1159871d27b9ec37ecd253ef9a325b6fb25aa67aae74f06233b18  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/m3-qualified/results.json
-ad0060224e68af5aae55bee3e9e01017bd277ad56e202868a36542aab2d8309c  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/macos-thermal-staging/README.md
+85e01d2fe44871e4fdb9b05bd495c21a9d234016801284bea3edea0b2acfc639  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/macos-thermal-staging/README.md
+2f8dfd82c96741b8db4474fdcdfd306e4d0ee190f1e9ec050b53dd3ff3c2e481  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/macos-thermal-staging/macos-results.json
 f0bfa1a62422d8d4bc2a4e5501631d96c760c5d0f9dbc45978b2088c281f2b94  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/macos-thermal-staging/metal-pass-timing.mm
 0827ca8bbe1f3be50c6ae554c182263a90bec34ed5743c9c6e78e99399a4b51d  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/macos-thermal-staging/results.json
 7ad86fda85e05dc8d814cb47400c77f6dad668b1386910275aa3ad3d82fa0afd  ./repro/fedora-j615-avd-20261202/firefox/wsi-performance/macos-thermal-staging/run-macos.sh

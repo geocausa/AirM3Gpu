@@ -1,0 +1,236 @@
+{
+  "os": "macOS 27.2.1",
+  "renderer": "Apple M3 10-core",
+  "ac_power": true,
+  "runs": [
+    {
+      "run": "1920-1",
+      "width": 1920,
+      "height": 1080,
+      "frames": 120,
+      "wall_ms": 96.303792,
+      "gpu_ms": 80.4185,
+      "checks": [
+        {
+          "index": 0,
+          "pixels": 2073600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "e8e6f32d98861b25"
+        },
+        {
+          "index": 1,
+          "pixels": 2073600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "183d7c5aef9baf65"
+        },
+        {
+          "index": 2,
+          "pixels": 2073600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "3c8274e69ad24f9d"
+        },
+        {
+          "index": 3,
+          "pixels": 2073600,
+          "max_error": 1,
+          "bad_channels": 0,
+          "fnv": "c3437ada7a42895d"
+        }
+      ]
+    },
+    {
+      "run": "1920-2",
+      "width": 1920,
+      "height": 1080,
+      "frames": 120,
+      "wall_ms": 96.438791,
+      "gpu_ms": 79.248583,
+      "checks": [
+        {
+          "index": 0,
+          "pixels": 2073600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "e8e6f32d98861b25"
+        },
+        {
+          "index": 1,
+          "pixels": 2073600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "183d7c5aef9baf65"
+        },
+        {
+          "index": 2,
+          "pixels": 2073600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "3c8274e69ad24f9d"
+        },
+        {
+          "index": 3,
+          "pixels": 2073600,
+          "max_error": 1,
+          "bad_channels": 0,
+          "fnv": "c3437ada7a42895d"
+        }
+      ]
+    },
+    {
+      "run": "2880-1",
+      "width": 2880,
+      "height": 1620,
+      "frames": 120,
+      "wall_ms": 141.756083,
+      "gpu_ms": 126.085167,
+      "checks": [
+        {
+          "index": 0,
+          "pixels": 4665600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "e7a86e6246b31125"
+        },
+        {
+          "index": 1,
+          "pixels": 4665600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "84fcbf03f7ab9f85"
+        },
+        {
+          "index": 2,
+          "pixels": 4665600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "33710f2e26c8766d"
+        },
+        {
+          "index": 3,
+          "pixels": 4665600,
+          "max_error": 1,
+          "bad_channels": 0,
+          "fnv": "cb6108aab441160d"
+        }
+      ]
+    },
+    {
+      "run": "2880-2",
+      "width": 2880,
+      "height": 1620,
+      "frames": 120,
+      "wall_ms": 142.602125,
+      "gpu_ms": 125.99575,
+      "checks": [
+        {
+          "index": 0,
+          "pixels": 4665600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "e7a86e6246b31125"
+        },
+        {
+          "index": 1,
+          "pixels": 4665600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "84fcbf03f7ab9f85"
+        },
+        {
+          "index": 2,
+          "pixels": 4665600,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "33710f2e26c8766d"
+        },
+        {
+          "index": 3,
+          "pixels": 4665600,
+          "max_error": 1,
+          "bad_channels": 0,
+          "fnv": "cb6108aab441160d"
+        }
+      ]
+    },
+    {
+      "run": "960-1",
+      "width": 960,
+      "height": 540,
+      "frames": 120,
+      "wall_ms": 62.142792,
+      "gpu_ms": 39.314,
+      "checks": [
+        {
+          "index": 0,
+          "pixels": 518400,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "b7c7572b18eb2125"
+        },
+        {
+          "index": 1,
+          "pixels": 518400,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "c48d518b4ccc8045"
+        },
+        {
+          "index": 2,
+          "pixels": 518400,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "7a5af8cafb925c0d"
+        },
+        {
+          "index": 3,
+          "pixels": 518400,
+          "max_error": 1,
+          "bad_channels": 0,
+          "fnv": "19cab9527caa736d"
+        }
+      ]
+    },
+    {
+      "run": "960-2",
+      "width": 960,
+      "height": 540,
+      "frames": 120,
+      "wall_ms": 50.4485,
+      "gpu_ms": 33.87775,
+      "checks": [
+        {
+          "index": 0,
+          "pixels": 518400,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "b7c7572b18eb2125"
+        },
+        {
+          "index": 1,
+          "pixels": 518400,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "c48d518b4ccc8045"
+        },
+        {
+          "index": 2,
+          "pixels": 518400,
+          "max_error": 0,
+          "bad_channels": 0,
+          "fnv": "7a5af8cafb925c0d"
+        },
+        {
+          "index": 3,
+          "pixels": 518400,
+          "max_error": 1,
+          "bad_channels": 0,
+          "fnv": "19cab9527caa736d"
+        }
+      ]
+    }
+  ],
+  "limitations": "Short batch tests; no fixed clocks or synchronized thermal sampling. Different API command encoding and scheduling."
+}
